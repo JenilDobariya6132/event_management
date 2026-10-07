@@ -7,6 +7,9 @@ import '../config/theme.dart';
 import '../providers/vendor_provider.dart';
 import '../widgets/vendor_card.dart';
 import 'vendor_details_screen.dart';
+import 'custom_package_screen.dart';
+import 'my_custom_packages_screen.dart';
+import '../providers/custom_package_provider.dart';
 
 class ExploreScreen extends StatefulWidget {
   const ExploreScreen({super.key});
@@ -78,6 +81,38 @@ class _ExploreScreenState extends State<ExploreScreen> {
       ),
       body: Column(
         children: [
+          // ─ Customize Package CTA banner (explore screen) ─
+          GestureDetector(
+            onTap: () {
+              Provider.of<CustomPackageProvider>(context, listen: false).startNewPackage();
+              Navigator.of(context).push(
+                MaterialPageRoute(builder: (_) => const MyCustomPackagesScreen()),
+              );
+            },
+            child: Container(
+              margin: const EdgeInsets.fromLTRB(16, 12, 16, 0),
+              padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+              decoration: BoxDecoration(
+                gradient: const LinearGradient(colors: [Color(0xFF2A3328), Color(0xFF4E6245)]),
+                borderRadius: BorderRadius.circular(16),
+                boxShadow: AppTheme.goldGlowShadow,
+              ),
+              child: Row(
+                children: [
+                  const Icon(Icons.card_giftcard_rounded, color: AppTheme.accent, size: 22),
+                  const SizedBox(width: 10),
+                  Expanded(
+                    child: Text(
+                      '✨ Build a Custom Wedding Package — 20+ categories',
+                      style: GoogleFonts.poppins(fontSize: 12, fontWeight: FontWeight.w600, color: Colors.white),
+                    ),
+                  ),
+                  const Icon(Icons.arrow_forward_ios_rounded, color: AppTheme.accent, size: 14),
+                ],
+              ),
+            ),
+          ),
+
           // Search & Filter Header Box
           Container(
             color: Colors.white,

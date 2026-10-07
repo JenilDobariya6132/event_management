@@ -9,6 +9,8 @@ import 'favorites_screen.dart';
 import 'bookings_screen.dart';
 import 'login_screen.dart';
 import 'vendor_dashboard_screen.dart';
+import 'vendor/vendor_main_screen.dart';
+import 'register_screen.dart';
 
 class ProfileScreen extends StatelessWidget {
   const ProfileScreen({super.key});
@@ -65,13 +67,21 @@ class ProfileScreen extends StatelessWidget {
 
             const SizedBox(height: 32),
 
-            // Vendor Dashboard Quick Button (if user is vendor)
-            if (user?.role == 'vendor') ...[
+            // Role-Based Vendor Portal Button
+            if (user?.role.toLowerCase() == 'vendor')
               Card(
                 color: AppTheme.primary,
+                shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
                 child: ListTile(
-                  leading: const Icon(Icons.storefront, color: Colors.white),
-                  title: const Text("Vendor Business Dashboard", style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold)),
+                  leading: const Icon(Icons.storefront_rounded, color: Color(0xFFD4AF37), size: 28),
+                  title: const Text(
+                    "Vendor Studio Portal",
+                    style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold, fontSize: 16),
+                  ),
+                  subtitle: const Text(
+                    "Manage booking inquiries, quotations & services",
+                    style: TextStyle(color: Colors.white70, fontSize: 12),
+                  ),
                   trailing: const Icon(Icons.arrow_forward_ios, color: Colors.white, size: 16),
                   onTap: () {
                     Navigator.of(context).push(
@@ -79,9 +89,33 @@ class ProfileScreen extends StatelessWidget {
                     );
                   },
                 ),
+              )
+            else
+              Card(
+                color: AppTheme.roseLight,
+                shape: RoundedRectangleBorder(
+                  borderRadius: BorderRadius.circular(16),
+                  side: BorderSide(color: AppTheme.primary.withValues(alpha: 0.15)),
+                ),
+                child: ListTile(
+                  leading: const Icon(Icons.business_center_rounded, color: AppTheme.primary, size: 28),
+                  title: const Text(
+                    "Become a Partner Vendor",
+                    style: TextStyle(color: AppTheme.primary, fontWeight: FontWeight.bold, fontSize: 15),
+                  ),
+                  subtitle: const Text(
+                    "List your venue or wedding services & receive customer bookings",
+                    style: TextStyle(color: AppTheme.textMuted, fontSize: 11),
+                  ),
+                  trailing: const Icon(Icons.arrow_forward_ios, color: AppTheme.primary, size: 16),
+                  onTap: () {
+                    Navigator.of(context).push(
+                      MaterialPageRoute(builder: (_) => const RegisterScreen()),
+                    );
+                  },
+                ),
               ),
-              const SizedBox(height: 16),
-            ],
+            const SizedBox(height: 16),
 
             // Profile Options Menu
             Card(

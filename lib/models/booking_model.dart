@@ -57,4 +57,23 @@ class BookingModel {
       createdAt: json['created_at'],
     );
   }
+
+  Map<String, dynamic> toJson() => {
+        'id': id,
+        'booking_number': bookingNumber,
+        'customer_id': customerId,
+        'vendor_id': vendorId,
+        'business_name': businessName,
+        'category_name': categoryName,
+        'customer_name': customerName,
+        'customer_phone': customerPhone,
+        'wedding_date': weddingDate,
+        'venue_location': venueLocation,
+        'guest_count': guestCount,
+        'special_requirements': specialRequirements,
+        'total_price': totalPrice,
+        'status': status,
+        'payment_status': paymentStatus,
+        'created_at': createdAt,
+      };
 }

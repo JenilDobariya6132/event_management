@@ -10,6 +10,9 @@ import 'wedding_budget_screen.dart';
 import 'wedding_checklist_screen.dart';
 import 'guest_management_screen.dart';
 import 'wedding_booking_dashboard_screen.dart';
+import 'custom_package_screen.dart';
+import 'my_custom_packages_screen.dart';
+import '../providers/custom_package_provider.dart';
 
 class MyWeddingDashboardScreen extends StatefulWidget {
   const MyWeddingDashboardScreen({super.key});
@@ -230,6 +233,25 @@ class _MyWeddingDashboardScreenState extends State<MyWeddingDashboardScreen> {
                     onTap: () {
                       Navigator.of(context).push(
                         MaterialPageRoute(builder: (_) => const GuestManagementScreen()),
+                      );
+                    },
+                  ),
+                  const SizedBox(height: 12),
+
+                  // Tool 4: Customize Package Tile
+                  Consumer<CustomPackageProvider>(
+                    builder: (_, pkgProvider, __) {
+                      final count = pkgProvider.packages.length;
+                      return _buildToolCard(
+                        context: context,
+                        icon: Icons.card_giftcard_rounded,
+                        title: "Customize Wedding Package",
+                        subtitle: count > 0 ? '$count custom package(s) — tap to manage' : "Build your own package from 20+ categories",
+                        onTap: () {
+                          Navigator.of(context).push(
+                            MaterialPageRoute(builder: (_) => const MyCustomPackagesScreen()),
+                          );
+                        },
                       );
                     },
                   ),

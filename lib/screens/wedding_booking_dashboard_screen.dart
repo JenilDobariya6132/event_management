@@ -72,19 +72,30 @@ class _WeddingBookingDashboardScreenState extends State<WeddingBookingDashboardS
     // Filter Bookings according to selected tab
     final filteredBookings = bookings.where((b) {
       if (_selectedFilter == 'All') return true;
-      if (_selectedFilter == 'Confirmed') return b.status.toLowerCase() == 'confirmed';
-      if (_selectedFilter == 'Pending') return b.status.toLowerCase() == 'pending';
-      if (_selectedFilter == 'Paid') return b.paymentStatus.toLowerCase() == 'paid';
+      final st = b.status.toLowerCase();
+      final paySt = b.paymentStatus.toLowerCase();
+      final cat = (b.categoryName ?? '').toLowerCase();
+      final bus = (b.businessName ?? '').toLowerCase();
+
+      if (_selectedFilter == 'Confirmed') {
+        return st == 'confirmed' || st == 'accepted';
+      }
+      if (_selectedFilter == 'Pending') {
+        return st == 'pending';
+      }
+      if (_selectedFilter == 'Paid') {
+        return paySt == 'paid' || paySt == 'completed' || paySt == 'partial';
+      }
       if (_selectedFilter == 'Venues & Resorts') {
-        final cat = (b.categoryName ?? '').toLowerCase();
-        return cat.contains('venue') || cat.contains('resort') || cat.contains('palace');
+        return cat.contains('venue') || cat.contains('resort') || cat.contains('palace') ||
+               bus.contains('venue') || bus.contains('resort') || bus.contains('palace') || bus.contains('tent') || bus.contains('oberoi');
       }
       if (_selectedFilter == 'Photographers') {
-        return (b.categoryName ?? '').toLowerCase().contains('photo');
+        return cat.contains('photo') || bus.contains('photo') || bus.contains('radhik') || bus.contains('stories');
       }
       if (_selectedFilter == 'Makeup & Decor') {
-        final cat = (b.categoryName ?? '').toLowerCase();
-        return cat.contains('makeup') || cat.contains('decor');
+        return cat.contains('makeup') || cat.contains('decor') || cat.contains('cater') ||
+               bus.contains('makeup') || bus.contains('decor') || bus.contains('glow') || bus.contains('flora');
       }
       return true;
     }).toList();

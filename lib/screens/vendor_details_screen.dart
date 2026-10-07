@@ -8,6 +8,7 @@ import '../config/theme.dart';
 import '../providers/vendor_provider.dart';
 import '../providers/booking_provider.dart';
 import '../widgets/rating_stars.dart';
+import '../services/booking_service.dart';
 import 'payment_screen.dart';
 
 class VendorDetailsScreen extends StatefulWidget {
@@ -41,90 +42,212 @@ class _VendorDetailsScreenState extends State<VendorDetailsScreen> with SingleTi
   }
 
   void _showBookingModal(BuildContext context, double packagePrice, int? packageId) {
-    final dateController = TextEditingController(text: DateTime.now().add(const Duration(days: 60)).toString().split(' ')[0]);
+    final dateController = TextEditingController(
+      text: DateFormat('yyyy-MM-dd').format(DateTime.now().add(const Duration(days: 60))),
+    );
     final locationController = TextEditingController(text: 'Udaipur Palace Lawns');
-    final guestsController = TextEditingController(text: '200');
+    final guestsController = TextEditingController(text: '250');
     final notesController = TextEditingController();
+
+    String availabilityStatus = 'idle';
+    String statusReason = '';
 
     showModalBottomSheet(
       context: context,
       isScrollControlled: true,
       shape: const RoundedRectangleBorder(borderRadius: BorderRadius.vertical(top: Radius.circular(20))),
       builder: (context) {
-        return Padding(
-          padding: EdgeInsets.only(
-            bottom: MediaQuery.of(context).viewInsets.bottom + 20,
-            top: 20,
-            left: 20,
-            right: 20,
-          ),
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              const Text("Book Service / Package", style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold, color: AppTheme.primary)),
-              const SizedBox(height: 16),
-              TextField(
-                controller: dateController,
-                decoration: const InputDecoration(labelText: "Wedding Event Date (YYYY-MM-DD)"),
-              ),
-              const SizedBox(height: 12),
-              TextField(
-                controller: locationController,
-                decoration: const InputDecoration(labelText: "Venue Address / Location"),
-              ),
-              const SizedBox(height: 12),
-              TextField(
-                controller: guestsController,
-                keyboardType: TextInputType.number,
-                decoration: const InputDecoration(labelText: "Expected Guest Count"),
-              ),
-              const SizedBox(height: 12),
-              TextField(
-                controller: notesController,
-                decoration: const InputDecoration(labelText: "Special Requirements / Notes"),
-              ),
-              const SizedBox(height: 20),
-              SizedBox(
-                width: double.infinity,
-                height: 48,
-                child: ElevatedButton(
-                  onPressed: () async {
-                    Navigator.pop(context);
-                    final bookingProvider = Provider.of<BookingProvider>(context, listen: false);
-                    final res = await bookingProvider.createBooking(
-                      vendorId: widget.vendorId,
-                      packageId: packageId,
-                      weddingDate: dateController.text,
-                      venueLocation: locationController.text,
-                      guestCount: int.tryParse(guestsController.text) ?? 100,
-                      specialRequirements: notesController.text,
-                      totalPrice: packagePrice,
-                    );
+        return StatefulBuilder(
+          builder: (context, setModalState) {
+            Future<void> checkDate(String dateStr) async {
+              if (dateStr.isEmpty) return;
+              setModalState(() {
+                availabilityStatus = 'checking';
+              });
+              final res = await BookingService.checkAvailability(widget.vendorId, dateStr);
+              if (res['data'] != null) {
+                final isAvail = res['data']['is_available'] == true;
+                final st = res['data']['status'] ?? (isAvail ? 'available' : 'booked');
+                setModalState(() {
+                  availabilityStatus = st;
+                  statusReason = res['data']['reason'] ?? '';
+                });
+              } else {
+                setModalState(() {
+                  availabilityStatus = 'available';
+                  statusReason = 'Date is open for booking';
+                });
+              }
+            }
 
-                    if (!context.mounted) return;
-
-                    if (res['success'] == true) {
-                      final bookingId = res['data']['booking_id'];
-                      ScaffoldMessenger.of(context).showSnackBar(
-                        const SnackBar(content: Text("Booking request created! Proceed to payment."), backgroundColor: AppTheme.success),
-                      );
-                      Navigator.of(context).push(
-                        MaterialPageRoute(
-                          builder: (_) => PaymentScreen(
-                            bookingId: bookingId,
-                            amount: packagePrice,
-                            title: "Wedding Booking Advance",
+            return Padding(
+              padding: EdgeInsets.only(
+                bottom: MediaQuery.of(context).viewInsets.bottom + 20,
+                top: 20,
+                left: 20,
+                right: 20,
+              ),
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  const Text("Book Service / Package", style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold, color: AppTheme.primary)),
+                  const SizedBox(height: 16),
+                  Row(
+                    children: [
+                      Expanded(
+                        child: TextField(
+                          controller: dateController,
+                          readOnly: true,
+                          decoration: const InputDecoration(
+                            labelText: "Wedding Event Date",
+                            hintText: "YYYY-MM-DD",
+                            prefixIcon: Icon(Icons.calendar_month_rounded, color: AppTheme.primary),
                           ),
+                          onTap: () async {
+                            final picked = await showDatePicker(
+                              context: context,
+                              initialDate: DateTime.now().add(const Duration(days: 30)),
+                              firstDate: DateTime.now(),
+                              lastDate: DateTime.now().add(const Duration(days: 730)),
+                            );
+                            if (picked != null) {
+                              final formatted = DateFormat('yyyy-MM-dd').format(picked);
+                              dateController.text = formatted;
+                              checkDate(formatted);
+                            }
+                          },
                         ),
-                      );
-                    }
-                  },
-                  child: const Text("Proceed to Payment"),
-                ),
-              )
-            ],
-          ),
+                      ),
+                      const SizedBox(width: 8),
+                      OutlinedButton(
+                        onPressed: () => checkDate(dateController.text),
+                        style: OutlinedButton.styleFrom(
+                          padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 16),
+                        ),
+                        child: const Text("Check Date"),
+                      ),
+                    ],
+                  ),
+                  const SizedBox(height: 10),
+                  if (availabilityStatus == 'checking')
+                    const Padding(
+                      padding: EdgeInsets.symmetric(vertical: 4),
+                      child: Row(
+                        children: [
+                          SizedBox(width: 14, height: 14, child: CircularProgressIndicator(strokeWidth: 2)),
+                          SizedBox(width: 8),
+                          Text("Checking venue/vendor calendar...", style: TextStyle(fontSize: 12, color: AppTheme.textMuted)),
+                        ],
+                      ),
+                    )
+                  else if (availabilityStatus == 'available')
+                    Container(
+                      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+                      decoration: BoxDecoration(
+                        color: AppTheme.roseLight,
+                        borderRadius: BorderRadius.circular(10),
+                        border: Border.all(color: AppTheme.success.withValues(alpha: 0.3)),
+                      ),
+                      child: Row(
+                        children: [
+                          const Icon(Icons.check_circle_rounded, color: AppTheme.success, size: 16),
+                          const SizedBox(width: 8),
+                          Expanded(
+                            child: Text(
+                              statusReason.isNotEmpty ? statusReason : "Available for booking on this date!",
+                              style: const TextStyle(fontSize: 12, color: AppTheme.success, fontWeight: FontWeight.bold),
+                            ),
+                          ),
+                        ],
+                      ),
+                    )
+                  else if (availabilityStatus == 'booked' || availabilityStatus == 'blocked')
+                    Container(
+                      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+                      decoration: BoxDecoration(
+                        color: Colors.red.shade50,
+                        borderRadius: BorderRadius.circular(10),
+                        border: Border.all(color: AppTheme.error.withValues(alpha: 0.3)),
+                      ),
+                      child: Row(
+                        children: [
+                          const Icon(Icons.cancel_rounded, color: AppTheme.error, size: 16),
+                          const SizedBox(width: 8),
+                          Expanded(
+                            child: Text(
+                              statusReason.isNotEmpty ? statusReason : "Already booked on this date. Pick another date.",
+                              style: const TextStyle(fontSize: 12, color: AppTheme.error, fontWeight: FontWeight.bold),
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  const SizedBox(height: 12),
+                  TextField(
+                    controller: locationController,
+                    decoration: const InputDecoration(labelText: "Venue Address / Location", prefixIcon: Icon(Icons.location_on_outlined)),
+                  ),
+                  const SizedBox(height: 12),
+                  TextField(
+                    controller: guestsController,
+                    keyboardType: TextInputType.number,
+                    decoration: const InputDecoration(labelText: "Expected Guest Count", prefixIcon: Icon(Icons.people_outline)),
+                  ),
+                  const SizedBox(height: 12),
+                  TextField(
+                    controller: notesController,
+                    decoration: const InputDecoration(labelText: "Special Requirements / Notes", prefixIcon: Icon(Icons.note_alt_outlined)),
+                  ),
+                  const SizedBox(height: 20),
+                  SizedBox(
+                    width: double.infinity,
+                    height: 48,
+                    child: ElevatedButton(
+                      onPressed: availabilityStatus == 'booked' || availabilityStatus == 'blocked'
+                          ? null
+                          : () async {
+                              Navigator.pop(context);
+                              final bookingProvider = Provider.of<BookingProvider>(context, listen: false);
+                              final res = await bookingProvider.createBooking(
+                                vendorId: widget.vendorId,
+                                packageId: packageId,
+                                weddingDate: dateController.text,
+                                venueLocation: locationController.text,
+                                guestCount: int.tryParse(guestsController.text) ?? 100,
+                                specialRequirements: notesController.text,
+                                totalPrice: packagePrice,
+                              );
+
+                              if (!context.mounted) return;
+
+                              if (res['success'] == true) {
+                                final bookingId = res['data']['booking_id'];
+                                ScaffoldMessenger.of(context).showSnackBar(
+                                  const SnackBar(content: Text("Booking request created! Proceed to payment."), backgroundColor: AppTheme.success),
+                                );
+                                Navigator.of(context).push(
+                                  MaterialPageRoute(
+                                    builder: (_) => PaymentScreen(
+                                      bookingId: bookingId,
+                                      amount: packagePrice,
+                                      title: "Wedding Booking Advance",
+                                    ),
+                                  ),
+                                );
+                              }
+                            },
+                      child: Text(
+                        availabilityStatus == 'booked' || availabilityStatus == 'blocked'
+                            ? "Date Unavailable"
+                            : "Proceed to Payment",
+                      ),
+                    ),
+                  )
+                ],
+              ),
+            );
+          },
         );
       },
     );

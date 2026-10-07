@@ -21,6 +21,11 @@ class AppTheme {
   static const Color warning = Color(0xFFC07020);        // Warm Amber
   static const Color error = Color(0xFFC5221F);          // Deep Ruby Red
 
+  // Aliases for vendor theme compatibility
+  static const Color primaryColor = primary;
+  static const Color backgroundColor = background;
+  static const Color textPrimaryColor = textDark;
+
   // Luxurious Sage & Olive Gradients
   static const LinearGradient primaryGradient = LinearGradient(
     colors: [Color(0xFF333C30), Color(0xFF222920)],

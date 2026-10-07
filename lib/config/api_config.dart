@@ -18,6 +18,9 @@ class ApiConfig {
   static String get baseUrl => "http://$host/wedding_api/api/";
   static String get adminUrl => "http://$host/wedding_api/admin/";
 
+  // Payment Gateway Keys
+  static const String razorpayKeyId = "rzp_test_wedding_key_12345";
+
   // API Endpoints
   static String get register => "${baseUrl}auth/register.php";
   static String get login => "${baseUrl}auth/login.php";
@@ -27,6 +30,7 @@ class ApiConfig {
   static String get vendors => "${baseUrl}vendors/index.php";
   static String get vendorDetails => "${baseUrl}vendors/details.php";
   static String get vendorManage => "${baseUrl}vendors/manage.php";
+  static String get checkAvailability => "${baseUrl}vendors/check_availability.php";
   static String get destinations => "${baseUrl}destinations/index.php";
 
   static String get weddings => "${baseUrl}weddings/index.php";
@@ -40,6 +44,41 @@ class ApiConfig {
   static String get reviews => "${baseUrl}reviews/index.php";
   static String get notifications => "${baseUrl}notifications/index.php";
   static String get banners => "${baseUrl}banners/index.php";
+
+  // Custom Package APIs
+  static String get createCustomPackage => "${baseUrl}custom_packages/create_custom_package.php";
+  static String get updateCustomPackage => "${baseUrl}custom_packages/update_custom_package.php";
+  static String get deleteCustomPackage => "${baseUrl}custom_packages/delete_custom_package.php";
+  static String get getCustomPackages => "${baseUrl}custom_packages/get_custom_packages.php";
+  static String get getCustomPackageDetails => "${baseUrl}custom_packages/get_custom_package_details.php";
+  static String get addPackageService => "${baseUrl}custom_packages/add_package_service.php";
+  static String get removePackageService => "${baseUrl}custom_packages/remove_package_service.php";
+  static String get calculatePackageTotal => "${baseUrl}custom_packages/calculate_package_total.php";
+  static String get requestPackageQuote => "${baseUrl}custom_packages/request_package_quote.php";
+  static String get vendorPackageQuote => "${baseUrl}custom_packages/vendor_package_quote.php";
+  static String get acceptPackageQuote => "${baseUrl}custom_packages/accept_package_quote.php";
+  static String get rejectPackageQuote => "${baseUrl}custom_packages/reject_package_quote.php";
+  static String get confirmCustomPackage => "${baseUrl}custom_packages/confirm_custom_package.php";
+
+  // ── Vendor Module APIs ───────────────────────────────────────────────
+  static String get vendorRegister => "${baseUrl}vendor/vendor_register.php";
+  static String get vendorLogin    => "${baseUrl}vendor/vendor_login.php";
+  static String get vendorProfile  => "${baseUrl}vendor/vendor_profile.php";
+  static String get vendorServices => "${baseUrl}vendor/vendor_services.php";
+  static String get vendorPackages => "${baseUrl}vendor/vendor_packages.php";
+  static String get vendorBookings => "${baseUrl}vendor/vendor_bookings.php";
+  static String get vendorBookingDetails => "${baseUrl}vendor/vendor_booking_details.php";
+  static String get updateBookingStatus => "${baseUrl}vendor/update_booking_status.php";
+  static String get vendorCustomRequests => "${baseUrl}vendor/vendor_custom_requests.php";
+  static String get vendorQuotations   => "${baseUrl}vendor/vendor_quotations.php";
+  static String get quotationResponse  => "${baseUrl}vendor/quotation_response.php";
+  static String get vendorEarnings     => "${baseUrl}vendor/vendor_earnings.php";
+  static String get vendorAvailability => "${baseUrl}vendor/vendor_availability.php";
+  static String get vendorReviews      => "${baseUrl}vendor/vendor_reviews.php";
+  static String get vendorOffers       => "${baseUrl}vendor/vendor_offers.php";
+  static String get vendorMessages     => "${baseUrl}vendor/vendor_messages.php";
+  static String get vendorStaff        => "${baseUrl}vendor/vendor_staff.php";
+  static String get vendorReports      => "${baseUrl}vendor/vendor_reports.php";
 
   // Standard API Headers
   static Map<String, String> getHeaders([String? token]) {

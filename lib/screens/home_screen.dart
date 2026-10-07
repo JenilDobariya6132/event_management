@@ -19,6 +19,11 @@ import 'vendor_details_screen.dart';
 import 'destination_wedding_screen.dart';
 import 'destination_details_screen.dart';
 import 'explore_screen.dart';
+import 'custom_package_screen.dart';
+import 'my_custom_packages_screen.dart';
+import '../providers/custom_package_provider.dart';
+import 'vendor_dashboard_screen.dart';
+import 'vendor/vendor_main_screen.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -145,25 +150,46 @@ class _HomeScreenState extends State<HomeScreen> {
                               ),
                             ],
                           ),
-                          Container(
-                            decoration: BoxDecoration(
-                              color: Colors.white.withValues(alpha: 0.12),
-                              borderRadius: BorderRadius.circular(14),
-                              border: Border.all(color: AppTheme.accent.withValues(alpha: 0.3), width: 1),
-                            ),
-                            child: IconButton(
-                              icon: const Icon(Icons.notifications_none_rounded, size: 24, color: AppTheme.accentLight),
-                              onPressed: () {
-                                Navigator.of(context).push(
-                                  MaterialPageRoute(builder: (_) => const NotificationsScreen()),
-                                );
-                              },
-                            ),
+                          Row(
+                            children: [
+                              Container(
+                                decoration: BoxDecoration(
+                                  color: Colors.white.withValues(alpha: 0.12),
+                                  borderRadius: BorderRadius.circular(14),
+                                  border: Border.all(color: AppTheme.accent.withValues(alpha: 0.3), width: 1),
+                                ),
+                                child: IconButton(
+                                  tooltip: 'Vendor Studio Portal',
+                                  icon: const Icon(Icons.storefront_rounded, size: 22, color: Color(0xFFE5C158)),
+                                  onPressed: () {
+                                    Navigator.of(context).push(
+                                      MaterialPageRoute(builder: (_) => const VendorDashboardScreen()),
+                                    );
+                                  },
+                                ),
+                              ),
+                              const SizedBox(width: 8),
+                              Container(
+                                decoration: BoxDecoration(
+                                  color: Colors.white.withValues(alpha: 0.12),
+                                  borderRadius: BorderRadius.circular(14),
+                                  border: Border.all(color: AppTheme.accent.withValues(alpha: 0.3), width: 1),
+                                ),
+                                child: IconButton(
+                                  icon: const Icon(Icons.notifications_none_rounded, size: 24, color: AppTheme.accentLight),
+                                  onPressed: () {
+                                    Navigator.of(context).push(
+                                      MaterialPageRoute(builder: (_) => const NotificationsScreen()),
+                                    );
+                                  },
+                                ),
+                              ),
+                            ],
                           ),
                         ],
                       ),
 
-                      const SizedBox(height: 20),
+                      const SizedBox(height: 16),
 
                       // Luxury Search Input Bar
                       GestureDetector(
@@ -173,7 +199,7 @@ class _HomeScreenState extends State<HomeScreen> {
                           );
                         },
                         child: Container(
-                          padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 14),
+                          padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 13),
                           decoration: BoxDecoration(
                             color: Colors.white,
                             borderRadius: BorderRadius.circular(16),
@@ -210,93 +236,188 @@ class _HomeScreenState extends State<HomeScreen> {
                           ),
                         ),
                       ),
+
+                      const SizedBox(height: 14),
+
+                      // Quick Feature Shortcuts Row
+                      Row(
+                        children: [
+                          Expanded(
+                            child: InkWell(
+                              onTap: () {
+                                Provider.of<CustomPackageProvider>(context, listen: false).startNewPackage();
+                                Navigator.of(context).push(
+                                  MaterialPageRoute(builder: (_) => const CustomPackageScreen()),
+                                );
+                              },
+                              child: Container(
+                                padding: const EdgeInsets.symmetric(vertical: 10, horizontal: 12),
+                                decoration: BoxDecoration(
+                                  gradient: AppTheme.goldGradient,
+                                  borderRadius: BorderRadius.circular(14),
+                                  boxShadow: AppTheme.goldGlowShadow,
+                                ),
+                                child: Row(
+                                  mainAxisAlignment: MainAxisAlignment.center,
+                                  children: [
+                                    const Icon(Icons.auto_awesome_rounded, color: AppTheme.primaryDark, size: 18),
+                                    const SizedBox(width: 6),
+                                    Text(
+                                      "Build Package",
+                                      style: GoogleFonts.poppins(
+                                        fontSize: 12,
+                                        fontWeight: FontWeight.bold,
+                                        color: AppTheme.primaryDark,
+                                      ),
+                                    ),
+                                  ],
+                                ),
+                              ),
+                            ),
+                          ),
+                          const SizedBox(width: 10),
+                          Expanded(
+                            child: InkWell(
+                              onTap: () {
+                                Navigator.of(context).push(
+                                  MaterialPageRoute(builder: (_) => const MyCustomPackagesScreen()),
+                                );
+                              },
+                              child: Container(
+                                padding: const EdgeInsets.symmetric(vertical: 10, horizontal: 12),
+                                decoration: BoxDecoration(
+                                  color: Colors.white.withValues(alpha: 0.15),
+                                  borderRadius: BorderRadius.circular(14),
+                                  border: Border.all(color: AppTheme.accentLight.withValues(alpha: 0.4)),
+                                ),
+                                child: Row(
+                                  mainAxisAlignment: MainAxisAlignment.center,
+                                  children: [
+                                    const Icon(Icons.inventory_2_outlined, color: Colors.white, size: 18),
+                                    const SizedBox(width: 6),
+                                    Text(
+                                      "My Packages",
+                                      style: GoogleFonts.poppins(
+                                        fontSize: 12,
+                                        fontWeight: FontWeight.w600,
+                                        color: Colors.white,
+                                      ),
+                                    ),
+                                  ],
+                                ),
+                              ),
+                            ),
+                          ),
+                        ],
+                      ),
                     ],
                   ),
                 ),
 
                 const SizedBox(height: 20),
 
-                // Promotional Banner Carousel
-                if (vendorProvider.banners.isNotEmpty)
-                  SizedBox(
-                    height: 170,
-                    child: PageView.builder(
-                      itemCount: vendorProvider.banners.length,
-                      controller: PageController(viewportFraction: 0.92),
-                      itemBuilder: (context, index) {
-                        final banner = vendorProvider.banners[index];
-                        return Container(
-                          margin: const EdgeInsets.symmetric(horizontal: 6, vertical: 4),
-                          decoration: BoxDecoration(
-                            borderRadius: BorderRadius.circular(20),
-                            border: Border.all(color: AppTheme.accent.withValues(alpha: 0.3), width: 1),
-                            boxShadow: AppTheme.luxuryShadow,
-                          ),
-                          child: ClipRRect(
-                            borderRadius: BorderRadius.circular(20),
-                            child: Stack(
-                              children: [
-                                CachedNetworkImage(
-                                  imageUrl: banner.imageUrl,
-                                  height: 170,
-                                  width: double.infinity,
-                                  fit: BoxFit.cover,
-                                ),
-                                Container(
-                                  decoration: BoxDecoration(
-                                    gradient: LinearGradient(
-                                      begin: Alignment.centerLeft,
-                                      end: Alignment.centerRight,
-                                      colors: [
-                                        AppTheme.primaryDark.withValues(alpha: 0.85),
-                                        Colors.transparent,
-                                      ],
-                                    ),
-                                  ),
-                                ),
-                                Positioned(
-                                  left: 20,
-                                  bottom: 24,
-                                  right: 130,
-                                  child: Column(
-                                    crossAxisAlignment: CrossAxisAlignment.start,
+                // ── Customize Wedding Package Hero Feature Banner ─────────────────
+                Padding(
+                  padding: const EdgeInsets.symmetric(horizontal: 16),
+                  child: Container(
+                    padding: const EdgeInsets.all(20),
+                    decoration: BoxDecoration(
+                      gradient: const LinearGradient(
+                        colors: [Color(0xFF222920), Color(0xFF333C30), Color(0xFF4B5747)],
+                        begin: Alignment.topLeft,
+                        end: Alignment.bottomRight,
+                      ),
+                      borderRadius: BorderRadius.circular(24),
+                      border: Border.all(color: AppTheme.accentLight.withValues(alpha: 0.3), width: 1.5),
+                      boxShadow: AppTheme.luxuryShadow,
+                    ),
+                    child: Column(
+                      children: [
+                        Row(
+                          children: [
+                            Container(
+                              width: 56,
+                              height: 56,
+                              decoration: BoxDecoration(
+                                gradient: AppTheme.goldGradient,
+                                shape: BoxShape.circle,
+                                boxShadow: AppTheme.goldGlowShadow,
+                              ),
+                              child: const Icon(Icons.style_rounded, color: AppTheme.primaryDark, size: 28),
+                            ),
+                            const SizedBox(width: 16),
+                            Expanded(
+                              child: Column(
+                                crossAxisAlignment: CrossAxisAlignment.start,
+                                children: [
+                                  Row(
                                     children: [
                                       Text(
-                                        banner.title,
-                                        style: GoogleFonts.playfairDisplay(
-                                          color: Colors.white,
-                                          fontSize: 18,
-                                          fontWeight: FontWeight.bold,
-                                        ),
+                                        '✨ Customize Your Package',
+                                        style: GoogleFonts.playfairDisplay(fontSize: 17, fontWeight: FontWeight.bold, color: Colors.white),
                                       ),
-                                      const SizedBox(height: 8),
-                                      Container(
-                                        padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
-                                        decoration: BoxDecoration(
-                                          gradient: AppTheme.goldGradient,
-                                          borderRadius: BorderRadius.circular(12),
-                                          boxShadow: AppTheme.goldGlowShadow,
-                                        ),
-                                        child: Text(
-                                          "EXPLORE NOW",
-                                          style: GoogleFonts.poppins(
-                                            fontSize: 11,
-                                            fontWeight: FontWeight.bold,
-                                            color: AppTheme.primary,
-                                            letterSpacing: 0.5,
-                                          ),
-                                        ),
-                                      )
                                     ],
                                   ),
-                                )
-                              ],
+                                  const SizedBox(height: 4),
+                                  Text(
+                                    'Select Venue, Catering, Photography, Makeup & 16+ categories with live budget tracking!',
+                                    style: GoogleFonts.poppins(fontSize: 11, color: Colors.white.withValues(alpha: 0.8), height: 1.3),
+                                  ),
+                                ],
+                              ),
                             ),
-                          ),
-                        );
-                      },
+                          ],
+                        ),
+                        const SizedBox(height: 16),
+                        Row(
+                          children: [
+                            Expanded(
+                              child: ElevatedButton.icon(
+                                style: ElevatedButton.styleFrom(
+                                  backgroundColor: AppTheme.roseLight,
+                                  foregroundColor: AppTheme.primaryDark,
+                                  padding: const EdgeInsets.symmetric(vertical: 12),
+                                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
+                                  elevation: 2,
+                                ),
+                                icon: const Icon(Icons.add_circle_outline_rounded, size: 18, color: AppTheme.primaryDark),
+                                label: Text(
+                                  "Build Package Now",
+                                  style: GoogleFonts.poppins(fontSize: 12, fontWeight: FontWeight.bold),
+                                ),
+                                onPressed: () {
+                                  Provider.of<CustomPackageProvider>(context, listen: false).startNewPackage();
+                                  Navigator.of(context).push(
+                                    MaterialPageRoute(builder: (_) => const CustomPackageScreen()),
+                                  );
+                                },
+                              ),
+                            ),
+                            const SizedBox(width: 10),
+                            OutlinedButton.icon(
+                              style: OutlinedButton.styleFrom(
+                                side: BorderSide(color: AppTheme.accentLight.withValues(alpha: 0.6)),
+                                foregroundColor: Colors.white,
+                                padding: const EdgeInsets.symmetric(vertical: 12, horizontal: 14),
+                                shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
+                              ),
+                              icon: const Icon(Icons.folder_special_outlined, size: 18, color: AppTheme.accentLight),
+                              label: Text(
+                                "My Packages",
+                                style: GoogleFonts.poppins(fontSize: 12, fontWeight: FontWeight.w600, color: Colors.white),
+                              ),
+                              onPressed: () {
+                                Navigator.of(context).push(
+                                  MaterialPageRoute(builder: (_) => const MyCustomPackagesScreen()),
+                                );
+                              },
+                            ),
+                          ],
+                        ),
+                      ],
                     ),
                   ),
+                ),
 
                 const SizedBox(height: 24),
 

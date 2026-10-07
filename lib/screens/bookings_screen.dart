@@ -22,6 +22,9 @@ class _BookingsScreenState extends State<BookingsScreen> with SingleTickerProvid
   void initState() {
     super.initState();
     _tabController = TabController(length: 5, vsync: this);
+    _tabController.addListener(() {
+      if (mounted) setState(() {});
+    });
     WidgetsBinding.instance.addPostFrameCallback((_) {
       Provider.of<BookingProvider>(context, listen: false).fetchBookings();
     });
@@ -37,6 +40,17 @@ class _BookingsScreenState extends State<BookingsScreen> with SingleTickerProvid
   Widget build(BuildContext context) {
     final bookingProvider = Provider.of<BookingProvider>(context);
     final currencyFormatter = NumberFormat.currency(locale: 'en_IN', symbol: '₹', decimalDigits: 0);
+
+    final selectedTab = ['All', 'Pending', 'Confirmed', 'Completed', 'Cancelled'][_tabController.index];
+    final displayBookings = bookingProvider.bookings.where((b) {
+      if (selectedTab == 'All') return true;
+      final st = b.status.toLowerCase();
+      if (selectedTab == 'Confirmed') return st == 'confirmed' || st == 'accepted';
+      if (selectedTab == 'Pending') return st == 'pending';
+      if (selectedTab == 'Completed') return st == 'completed' || st == 'paid';
+      if (selectedTab == 'Cancelled') return st == 'cancelled' || st == 'rejected';
+      return true;
+    }).toList();
 
     return Scaffold(
       appBar: AppBar(
@@ -73,13 +87,13 @@ class _BookingsScreenState extends State<BookingsScreen> with SingleTickerProvid
       ),
       body: bookingProvider.isLoading
           ? const Center(child: CircularProgressIndicator())
-          : bookingProvider.bookings.isEmpty
-              ? const Center(child: Text("No bookings recorded yet."))
+          : displayBookings.isEmpty
+              ? Center(child: Text("No $selectedTab bookings recorded yet."))
               : ListView.builder(
                   padding: const EdgeInsets.all(16),
-                  itemCount: bookingProvider.bookings.length,
+                  itemCount: displayBookings.length,
                   itemBuilder: (context, index) {
-                    final b = bookingProvider.bookings[index];
+                    final b = displayBookings[index];
                     return Card(
                       margin: const EdgeInsets.only(bottom: 14),
                       child: Padding(

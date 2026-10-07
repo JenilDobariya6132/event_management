@@ -8,6 +8,8 @@ import '../models/vendor_model.dart';
 import '../models/package_model.dart';
 import '../models/review_model.dart';
 import '../models/banner_model.dart';
+import '../models/vendor_booking_model.dart';
+import '../services/booking_service.dart';
 import '../services/api_service.dart';
 
 class VendorProvider with ChangeNotifier {
@@ -18,6 +20,12 @@ class VendorProvider with ChangeNotifier {
   List<VendorModel> _favorites = [];
   List<BannerModel> _banners = [];
   List<OfferModel> _offers = [];
+
+  // Vendor Bookings State
+  List<VendorBookingModel> _vendorBookings = [];
+  VendorBookingModel? _selectedVendorBooking;
+  bool _isBookingLoading = false;
+  String? _bookingError;
 
   // Selected Vendor Details State
   VendorModel? _selectedVendor;
@@ -37,6 +45,11 @@ class VendorProvider with ChangeNotifier {
   List<BannerModel> get banners => _banners;
   List<OfferModel> get offers => _offers;
 
+  List<VendorBookingModel> get vendorBookings => _vendorBookings;
+  VendorBookingModel? get selectedVendorBooking => _selectedVendorBooking;
+  bool get isBookingLoading => _isBookingLoading;
+  String? get bookingError => _bookingError;
+
   VendorModel? get selectedVendor => _selectedVendor;
   List<PackageModel> get selectedPackages => _selectedPackages;
   List<ReviewModel> get selectedReviews => _selectedReviews;
@@ -44,6 +57,84 @@ class VendorProvider with ChangeNotifier {
   bool get isLoading => _isLoading;
   String get selectedCity => _selectedCity;
   int get selectedCategoryFilter => _selectedCategoryFilter;
+
+  // ── Vendor Booking Operations ─────────────────────────────────────────
+  Future<void> fetchVendorBookings({String? status, String? token}) async {
+    _isBookingLoading = true;
+    _bookingError = null;
+    notifyListeners();
+
+    final res = await BookingService.fetchVendorBookings(status: status, token: token);
+    if (res['success'] == true && res['data'] != null) {
+      _vendorBookings = res['data'] as List<VendorBookingModel>;
+    } else {
+      _bookingError = res['message'] ?? 'Failed to load bookings';
+      if (res['data'] is List<VendorBookingModel>) {
+        _vendorBookings = res['data'] as List<VendorBookingModel>;
+      }
+    }
+
+    _isBookingLoading = false;
+    notifyListeners();
+  }
+
+  Future<void> fetchVendorBookingDetails(int bookingId, {String? token}) async {
+    _isBookingLoading = true;
+    _bookingError = null;
+    notifyListeners();
+
+    final res = await BookingService.fetchVendorBookingDetails(bookingId, token: token);
+    if (res['success'] == true && res['data'] is VendorBookingModel) {
+      _selectedVendorBooking = res['data'] as VendorBookingModel;
+    } else {
+      _bookingError = res['message'] ?? 'Failed to load booking details';
+      if (res['data'] is VendorBookingModel) {
+        _selectedVendorBooking = res['data'] as VendorBookingModel;
+      }
+    }
+
+    _isBookingLoading = false;
+    notifyListeners();
+  }
+
+  Future<bool> updateBookingStatus(
+    int bookingId,
+    String status, {
+    String? notes,
+    String? cancelReason,
+    String? token,
+  }) async {
+    _isBookingLoading = true;
+    notifyListeners();
+
+    final res = await BookingService.updateBookingStatus(
+      bookingId: bookingId,
+      status: status,
+      notes: notes,
+      cancelReason: cancelReason,
+      token: token,
+    );
+
+    if (res['success'] == true) {
+      // Re-fetch details & refresh list
+      await fetchVendorBookingDetails(bookingId, token: token);
+      await fetchVendorBookings(token: token);
+      _isBookingLoading = false;
+      notifyListeners();
+      return true;
+    } else {
+      _bookingError = res['message'] ?? 'Failed to update booking status';
+      _isBookingLoading = false;
+      notifyListeners();
+      return false;
+    }
+  }
+
+  void clearSelectedBooking() {
+    _selectedVendorBooking = null;
+    _bookingError = null;
+    notifyListeners();
+  }
 
   Future<void> fetchCategories() async {
     final res = await ApiService.get(ApiConfig.categories);
