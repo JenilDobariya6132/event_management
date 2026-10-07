@@ -422,29 +422,54 @@ class _DestinationDetailsScreenState extends State<DestinationDetailsScreen> wit
                               ),
                             ],
                           ),
-                          ElevatedButton.icon(
-                            onPressed: () {
-                              Navigator.of(context).push(
-                                MaterialPageRoute(
-                                  builder: (_) => PaymentScreen(
-                                    bookingId: item.id,
-                                    amount: item.startingPrice,
-                                    title: "${item.name} Booking",
-                                  ),
+                          Row(
+                            children: [
+                              OutlinedButton.icon(
+                                onPressed: () {
+                                  Navigator.of(context).push(
+                                    MaterialPageRoute(
+                                      builder: (_) => VenueDetailsScreen(venue: item),
+                                    ),
+                                  );
+                                },
+                                icon: const Icon(Icons.event_available, size: 14),
+                                label: Text(
+                                  "Check Dates",
+                                  style: GoogleFonts.poppins(fontSize: 11, fontWeight: FontWeight.w600),
                                 ),
-                              );
-                            },
-                            icon: const Icon(Icons.bookmark_add, size: 16),
-                            label: Text(
-                              "Book Venue",
-                              style: GoogleFonts.poppins(fontSize: 12, fontWeight: FontWeight.bold),
-                            ),
-                            style: ElevatedButton.styleFrom(
-                              backgroundColor: AppTheme.primary,
-                              foregroundColor: Colors.white,
-                              shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
-                              padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
-                            ),
+                                style: OutlinedButton.styleFrom(
+                                  foregroundColor: AppTheme.primary,
+                                  side: BorderSide(color: AppTheme.primary.withValues(alpha: 0.5)),
+                                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
+                                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 8),
+                                ),
+                              ),
+                              const SizedBox(width: 6),
+                              ElevatedButton.icon(
+                                onPressed: () {
+                                  Navigator.of(context).push(
+                                    MaterialPageRoute(
+                                      builder: (_) => PaymentScreen(
+                                        bookingId: item.id,
+                                        amount: item.startingPrice,
+                                        title: "${item.name} Booking",
+                                      ),
+                                    ),
+                                  );
+                                },
+                                icon: const Icon(Icons.bookmark_add, size: 14),
+                                label: Text(
+                                  "Book Venue",
+                                  style: GoogleFonts.poppins(fontSize: 11, fontWeight: FontWeight.bold),
+                                ),
+                                style: ElevatedButton.styleFrom(
+                                  backgroundColor: AppTheme.primary,
+                                  foregroundColor: Colors.white,
+                                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
+                                  padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
+                                ),
+                              ),
+                            ],
                           ),
                         ],
                       ),

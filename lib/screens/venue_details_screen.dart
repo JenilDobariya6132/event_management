@@ -7,6 +7,7 @@ import 'package:google_fonts/google_fonts.dart';
 import 'package:intl/intl.dart';
 import '../config/theme.dart';
 import '../models/destination_model.dart';
+import '../widgets/resort_availability_card.dart';
 import 'payment_screen.dart';
 
 class VenueDetailsScreen extends StatefulWidget {
@@ -345,6 +346,14 @@ class _VenueDetailsScreenState extends State<VenueDetailsScreen> {
                           fontSize: 13,
                           height: 1.6,
                         ),
+                      ),
+                      const SizedBox(height: 24),
+
+                      // Live Resort Date Availability Checker Card
+                      ResortAvailabilityCard(
+                        resortId: widget.venue.id,
+                        resortName: widget.venue.name,
+                        startingPrice: widget.venue.startingPrice,
                       ),
                       const SizedBox(height: 24),
 
