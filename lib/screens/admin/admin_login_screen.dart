@@ -192,11 +192,7 @@ class _AdminLoginScreenState extends State<AdminLoginScreen>
                           borderRadius: BorderRadius.circular(12),
                           border: Border.all(color: AppTheme.accentLight.withValues(alpha: 0.4)),
                         ),
-                        child: Text(
-                          '🔑 Demo: admin@wedding.com / Password123',
-                          style: GoogleFonts.poppins(fontSize: 12, color: AppTheme.accentLight),
-                          textAlign: TextAlign.center,
-                        ),
+                        
                       ),
                       const SizedBox(height: 32),
                     ],
