@@ -339,14 +339,14 @@ CREATE TABLE IF NOT EXISTS `banners` (
 -- Hash: $2y$10$4n9/dF7E41WpXg.R09G51uG98b3cQ.J52uLw45xS1R1u3y8E71f3m
 
 INSERT INTO `users` (`id`, `full_name`, `email`, `password_hash`, `phone`, `role`, `profile_image`, `status`) VALUES
-(1, 'Admin User', 'admin@wedding.com', '$2y$10$e0MYzXyjpJS7Pd0RVvHwHeFv3k8vS4D4sX4Ww9R/O/8u0s7E9mK.m', '9876543210', 'admin', 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400', 'active'),
-(2, 'Aarav Sharma', 'aarav@gmail.com', '$2y$10$e0MYzXyjpJS7Pd0RVvHwHeFv3k8vS4D4sX4Ww9R/O/8u0s7E9mK.m', '9876543211', 'customer', 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400', 'active'),
-(3, 'Grand Palace Venue', 'grandpalace@vendor.com', '$2y$10$e0MYzXyjpJS7Pd0RVvHwHeFv3k8vS4D4sX4Ww9R/O/8u0s7E9mK.m', '9876543212', 'vendor', 'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=400', 'active'),
-(4, 'Royal Royal Caterers', 'royalcatering@vendor.com', '$2y$10$e0MYzXyjpJS7Pd0RVvHwHeFv3k8vS4D4sX4Ww9R/O/8u0s7E9mK.m', '9876543213', 'vendor', 'https://images.unsplash.com/photo-1555244162-803834f70033?w=400', 'active'),
-(5, 'Glamour Studio Makeup', 'glamour@vendor.com', '$2y$10$e0MYzXyjpJS7Pd0RVvHwHeFv3k8vS4D4sX4Ww9R/O/8u0s7E9mK.m', '9876543214', 'vendor', 'https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=400', 'active'),
-(6, 'Candid Moments Photography', 'candid@vendor.com', '$2y$10$e0MYzXyjpJS7Pd0RVvHwHeFv3k8vS4D4sX4Ww9R/O/8u0s7E9mK.m', '9876543215', 'vendor', 'https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=400', 'active'),
-(7, 'BeatBlaster DJ Services', 'beatblaster@vendor.com', '$2y$10$e0MYzXyjpJS7Pd0RVvHwHeFv3k8vS4D4sX4Ww9R/O/8u0s7E9mK.m', '9876543216', 'vendor', 'https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=400', 'active'),
-(8, 'Dream Floral Decorators', 'dreamdecor@vendor.com', '$2y$10$e0MYzXyjpJS7Pd0RVvHwHeFv3k8vS4D4sX4Ww9R/O/8u0s7E9mK.m', '9876543217', 'vendor', 'https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=400', 'active');
+(1, 'Admin User', 'admin@wedding.com', '$2y$10$6D8gi0bkMfLThQMFMq3.zeWaoEZl3S99f3l.AKZLACx1kuUCd4Wmu', '9876543210', 'admin', 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400', 'active'),
+(2, 'Aarav Sharma', 'aarav@gmail.com', '$2y$10$6D8gi0bkMfLThQMFMq3.zeWaoEZl3S99f3l.AKZLACx1kuUCd4Wmu', '9876543211', 'customer', 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400', 'active'),
+(3, 'Grand Palace Venue', 'grandpalace@vendor.com', '$2y$10$6D8gi0bkMfLThQMFMq3.zeWaoEZl3S99f3l.AKZLACx1kuUCd4Wmu', '9876543212', 'vendor', 'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=400', 'active'),
+(4, 'Royal Royal Caterers', 'royalcatering@vendor.com', '$2y$10$6D8gi0bkMfLThQMFMq3.zeWaoEZl3S99f3l.AKZLACx1kuUCd4Wmu', '9876543213', 'vendor', 'https://images.unsplash.com/photo-1555244162-803834f70033?w=400', 'active'),
+(5, 'Glamour Studio Makeup', 'glamour@vendor.com', '$2y$10$6D8gi0bkMfLThQMFMq3.zeWaoEZl3S99f3l.AKZLACx1kuUCd4Wmu', '9876543214', 'vendor', 'https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=400', 'active'),
+(6, 'Candid Moments Photography', 'candid@vendor.com', '$2y$10$6D8gi0bkMfLThQMFMq3.zeWaoEZl3S99f3l.AKZLACx1kuUCd4Wmu', '9876543215', 'vendor', 'https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=400', 'active'),
+(7, 'BeatBlaster DJ Services', 'beatblaster@vendor.com', '$2y$10$6D8gi0bkMfLThQMFMq3.zeWaoEZl3S99f3l.AKZLACx1kuUCd4Wmu', '9876543216', 'vendor', 'https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=400', 'active'),
+(8, 'Dream Floral Decorators', 'dreamdecor@vendor.com', '$2y$10$6D8gi0bkMfLThQMFMq3.zeWaoEZl3S99f3l.AKZLACx1kuUCd4Wmu', '9876543217', 'vendor', 'https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=400', 'active');
 
 INSERT INTO `admins` (`user_id`, `role_title`) VALUES (1, 'Super Admin');
 
@@ -511,7 +511,7 @@ INSERT INTO `notifications` (`user_id`, `title`, `message`, `type`) VALUES
 (2, 'Wedding Checklist Reminder', '3 pending tasks due in the next 15 days.', 'reminder');
 
 -- Seed Banners
-INSERT INTO `banners` (`title`, `image_url`, `link_type`, `link_id`, `display_order`) VALUES
+INSERT INTO `banners` (`id`, `title`, `image_url`, `link_type`, `link_id`, `display_order`) VALUES
 (1, 'Royal Palace Weddings in Udaipur', 'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=1000', 'category', 1, 1),
 (2, 'Flat 20% Off Destination Beach Packages', 'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=1000', 'destination', 1, 2),
 (3, 'Top Celebrity Bridal Makeup Artists', 'https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=1000', 'category', 4, 3);

@@ -5,7 +5,7 @@ class Database {
     private $host = "localhost";
     private $db_name = "wedding_management";
     private $username = "root";
-    private $password = "";
+    private $password = "Jenil@2007";
     public $conn;
 
     public function getConnection() {

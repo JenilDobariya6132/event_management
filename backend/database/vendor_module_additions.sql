@@ -10,17 +10,17 @@ USE `wedding_management`;
 -- 1. Extend vendors table with additional columns
 -- -------------------------------------------------------
 ALTER TABLE `vendors`
-  ADD COLUMN IF NOT EXISTS `owner_name` VARCHAR(100) DEFAULT NULL AFTER `user_id`,
-  ADD COLUMN IF NOT EXISTS `experience_years` INT DEFAULT 0 AFTER `description`,
-  ADD COLUMN IF NOT EXISTS `logo_url` VARCHAR(255) DEFAULT NULL AFTER `experience_years`,
-  ADD COLUMN IF NOT EXISTS `website` VARCHAR(255) DEFAULT NULL AFTER `logo_url`,
-  ADD COLUMN IF NOT EXISTS `facebook` VARCHAR(255) DEFAULT NULL AFTER `website`,
-  ADD COLUMN IF NOT EXISTS `instagram` VARCHAR(255) DEFAULT NULL AFTER `facebook`,
-  ADD COLUMN IF NOT EXISTS `youtube` VARCHAR(255) DEFAULT NULL AFTER `instagram`,
-  ADD COLUMN IF NOT EXISTS `working_hours` VARCHAR(100) DEFAULT '9:00 AM - 6:00 PM' AFTER `youtube`,
-  ADD COLUMN IF NOT EXISTS `is_published` TINYINT(1) DEFAULT 0 AFTER `working_hours`,
-  ADD COLUMN IF NOT EXISTS `suspended_reason` TEXT DEFAULT NULL AFTER `is_published`,
-  ADD COLUMN IF NOT EXISTS `admin_notes` TEXT DEFAULT NULL AFTER `suspended_reason`;
+  ADD COLUMN `owner_name` VARCHAR(100) DEFAULT NULL AFTER `user_id`,
+  ADD COLUMN `experience_years` INT DEFAULT 0 AFTER `description`,
+  ADD COLUMN `logo_url` VARCHAR(255) DEFAULT NULL AFTER `experience_years`,
+  ADD COLUMN `website` VARCHAR(255) DEFAULT NULL AFTER `logo_url`,
+  ADD COLUMN `facebook` VARCHAR(255) DEFAULT NULL AFTER `website`,
+  ADD COLUMN `instagram` VARCHAR(255) DEFAULT NULL AFTER `facebook`,
+  ADD COLUMN `youtube` VARCHAR(255) DEFAULT NULL AFTER `instagram`,
+  ADD COLUMN `working_hours` VARCHAR(100) DEFAULT '9:00 AM - 6:00 PM' AFTER `youtube`,
+  ADD COLUMN `is_published` TINYINT(1) DEFAULT 0 AFTER `working_hours`,
+  ADD COLUMN `suspended_reason` TEXT DEFAULT NULL AFTER `is_published`,
+  ADD COLUMN `admin_notes` TEXT DEFAULT NULL AFTER `suspended_reason`;
 
 -- Update status enum to include 'suspended'
 ALTER TABLE `vendors` MODIFY COLUMN `status` ENUM('pending','approved','rejected','suspended') NOT NULL DEFAULT 'pending';
@@ -181,20 +181,20 @@ CREATE TABLE IF NOT EXISTS `vendor_messages` (
 -- 9. Review Responses (vendor replies to reviews)
 -- -------------------------------------------------------
 ALTER TABLE `reviews`
-  ADD COLUMN IF NOT EXISTS `vendor_reply` TEXT DEFAULT NULL AFTER `comment`,
-  ADD COLUMN IF NOT EXISTS `vendor_replied_at` TIMESTAMP DEFAULT NULL AFTER `vendor_reply`;
+  ADD COLUMN `vendor_reply` TEXT DEFAULT NULL AFTER `comment`,
+  ADD COLUMN `vendor_replied_at` TIMESTAMP DEFAULT NULL AFTER `vendor_reply`;
 
 -- -------------------------------------------------------
 -- 10. Extend bookings table with vendor-side fields
 -- -------------------------------------------------------
 ALTER TABLE `bookings`
-  ADD COLUMN IF NOT EXISTS `custom_package_id` INT DEFAULT NULL AFTER `destination_package_id`,
-  ADD COLUMN IF NOT EXISTS `service_listing_id` INT DEFAULT NULL AFTER `custom_package_id`,
-  ADD COLUMN IF NOT EXISTS `package_listing_id` INT DEFAULT NULL AFTER `service_listing_id`,
-  ADD COLUMN IF NOT EXISTS `advance_paid` DECIMAL(10,2) DEFAULT 0.00 AFTER `total_price`,
-  ADD COLUMN IF NOT EXISTS `cancellation_reason` TEXT DEFAULT NULL AFTER `advance_paid`,
-  ADD COLUMN IF NOT EXISTS `vendor_notes` TEXT DEFAULT NULL AFTER `cancellation_reason`,
-  ADD COLUMN IF NOT EXISTS `completed_at` TIMESTAMP DEFAULT NULL AFTER `vendor_notes`;
+  ADD COLUMN `custom_package_id` INT DEFAULT NULL AFTER `destination_package_id`,
+  ADD COLUMN `service_listing_id` INT DEFAULT NULL AFTER `custom_package_id`,
+  ADD COLUMN `package_listing_id` INT DEFAULT NULL AFTER `service_listing_id`,
+  ADD COLUMN `advance_paid` DECIMAL(10,2) DEFAULT 0.00 AFTER `total_price`,
+  ADD COLUMN `cancellation_reason` TEXT DEFAULT NULL AFTER `advance_paid`,
+  ADD COLUMN `vendor_notes` TEXT DEFAULT NULL AFTER `cancellation_reason`,
+  ADD COLUMN `completed_at` TIMESTAMP DEFAULT NULL AFTER `vendor_notes`;
 
 -- -------------------------------------------------------
 -- 11. Extend custom_package_services to link vendors
@@ -217,8 +217,8 @@ CREATE TABLE IF NOT EXISTS `custom_package_services` (
 
 -- Add vendor_quotation_id to custom_package_services if not exists
 ALTER TABLE `custom_package_services`
-  ADD COLUMN IF NOT EXISTS `quotation_id` INT DEFAULT NULL AFTER `status`,
-  ADD COLUMN IF NOT EXISTS `vendor_notes` TEXT DEFAULT NULL AFTER `quotation_id`;
+  ADD COLUMN `quotation_id` INT DEFAULT NULL AFTER `status`,
+  ADD COLUMN `vendor_notes` TEXT DEFAULT NULL AFTER `quotation_id`;
 
 -- -------------------------------------------------------
 -- 12. Custom Packages main table (if not exists from base)
@@ -253,14 +253,14 @@ CREATE TABLE IF NOT EXISTS `custom_packages` (
 -- -------------------------------------------------------
 -- INDEXES for performance
 -- -------------------------------------------------------
-CREATE INDEX IF NOT EXISTS `idx_quotations_vendor` ON `quotations`(`vendor_id`);
-CREATE INDEX IF NOT EXISTS `idx_quotations_customer` ON `quotations`(`customer_id`);
-CREATE INDEX IF NOT EXISTS `idx_quotations_status` ON `quotations`(`status`);
-CREATE INDEX IF NOT EXISTS `idx_messages_vendor` ON `vendor_messages`(`vendor_id`);
-CREATE INDEX IF NOT EXISTS `idx_messages_receiver` ON `vendor_messages`(`receiver_id`);
-CREATE INDEX IF NOT EXISTS `idx_vendor_offers_vendor` ON `vendor_offers`(`vendor_id`);
-CREATE INDEX IF NOT EXISTS `idx_vendor_service_listings_vendor` ON `vendor_service_listings`(`vendor_id`);
-CREATE INDEX IF NOT EXISTS `idx_vendor_package_listings_vendor` ON `vendor_package_listings`(`vendor_id`);
-CREATE INDEX IF NOT EXISTS `idx_vendor_staff_vendor` ON `vendor_staff`(`vendor_id`);
-CREATE INDEX IF NOT EXISTS `idx_custom_pkg_services_vendor` ON `custom_package_services`(`vendor_id`);
-CREATE INDEX IF NOT EXISTS `idx_custom_pkg_services_pkg` ON `custom_package_services`(`package_id`);
+CREATE INDEX `idx_quotations_vendor` ON `quotations`(`vendor_id`);
+CREATE INDEX `idx_quotations_customer` ON `quotations`(`customer_id`);
+CREATE INDEX `idx_quotations_status` ON `quotations`(`status`);
+CREATE INDEX `idx_messages_vendor` ON `vendor_messages`(`vendor_id`);
+CREATE INDEX `idx_messages_receiver` ON `vendor_messages`(`receiver_id`);
+CREATE INDEX `idx_vendor_offers_vendor` ON `vendor_offers`(`vendor_id`);
+CREATE INDEX `idx_vendor_service_listings_vendor` ON `vendor_service_listings`(`vendor_id`);
+CREATE INDEX `idx_vendor_package_listings_vendor` ON `vendor_package_listings`(`vendor_id`);
+CREATE INDEX `idx_vendor_staff_vendor` ON `vendor_staff`(`vendor_id`);
+CREATE INDEX `idx_custom_pkg_services_vendor` ON `custom_package_services`(`vendor_id`);
+CREATE INDEX `idx_custom_pkg_services_pkg` ON `custom_package_services`(`package_id`);
