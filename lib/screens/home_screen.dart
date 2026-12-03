@@ -110,45 +110,53 @@ class _HomeScreenState extends State<HomeScreen> {
                       Row(
                         mainAxisAlignment: MainAxisAlignment.spaceBetween,
                         children: [
-                          Row(
-                            children: [
-                              Container(
-                                padding: const EdgeInsets.all(2),
-                                decoration: BoxDecoration(
-                                  gradient: AppTheme.goldGradient,
-                                  shape: BoxShape.circle,
-                                ),
-                                child: CircleAvatar(
-                                  radius: 24,
-                                  backgroundColor: AppTheme.roseLight,
-                                  backgroundImage: CachedNetworkImageProvider(
-                                    user?.profileImage ?? 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400',
+                          Flexible(
+                            child: Row(
+                              children: [
+                                Container(
+                                  padding: const EdgeInsets.all(2),
+                                  decoration: BoxDecoration(
+                                    gradient: AppTheme.goldGradient,
+                                    shape: BoxShape.circle,
                                   ),
-                                ),
-                              ),
-                              const SizedBox(width: 14),
-                              Column(
-                                crossAxisAlignment: CrossAxisAlignment.start,
-                                children: [
-                                  Text(
-                                    "Namaste, ${user?.fullName ?? 'Royal Guest'} ✨",
-                                    style: GoogleFonts.playfairDisplay(
-                                      fontSize: 18,
-                                      fontWeight: FontWeight.bold,
-                                      color: Colors.white,
+                                  child: CircleAvatar(
+                                    radius: 24,
+                                    backgroundColor: AppTheme.roseLight,
+                                    backgroundImage: CachedNetworkImageProvider(
+                                      user?.profileImage ?? 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400',
                                     ),
                                   ),
-                                  const SizedBox(height: 2),
-                                  Text(
-                                    "Planning Your Dream Royal Wedding",
-                                    style: GoogleFonts.poppins(
-                                      fontSize: 12,
-                                      color: AppTheme.accentLight.withValues(alpha: 0.85),
-                                    ),
+                                ),
+                                const SizedBox(width: 14),
+                                Expanded(
+                                  child: Column(
+                                    crossAxisAlignment: CrossAxisAlignment.start,
+                                    children: [
+                                      Text(
+                                        "Namaste, ${user?.fullName ?? 'Royal Guest'} ✨",
+                                        maxLines: 1,
+                                        overflow: TextOverflow.ellipsis,
+                                        style: GoogleFonts.playfairDisplay(
+                                          fontSize: 18,
+                                          fontWeight: FontWeight.bold,
+                                          color: Colors.white,
+                                        ),
+                                      ),
+                                      const SizedBox(height: 2),
+                                      Text(
+                                        "Planning Your Dream Royal Wedding",
+                                        maxLines: 1,
+                                        overflow: TextOverflow.ellipsis,
+                                        style: GoogleFonts.poppins(
+                                          fontSize: 12,
+                                          color: AppTheme.accentLight.withValues(alpha: 0.85),
+                                        ),
+                                      ),
+                                    ],
                                   ),
-                                ],
-                              ),
-                            ],
+                                ),
+                              ],
+                            ),
                           ),
                           Row(
                             children: [
@@ -350,13 +358,11 @@ class _HomeScreenState extends State<HomeScreen> {
                               child: Column(
                                 crossAxisAlignment: CrossAxisAlignment.start,
                                 children: [
-                                  Row(
-                                    children: [
-                                      Text(
-                                        '✨ Customize Your Package',
-                                        style: GoogleFonts.playfairDisplay(fontSize: 17, fontWeight: FontWeight.bold, color: Colors.white),
-                                      ),
-                                    ],
+                                  Text(
+                                    '✨ Customize Your Package',
+                                    maxLines: 2,
+                                    overflow: TextOverflow.ellipsis,
+                                    style: GoogleFonts.playfairDisplay(fontSize: 17, fontWeight: FontWeight.bold, color: Colors.white),
                                   ),
                                   const SizedBox(height: 4),
                                   Text(

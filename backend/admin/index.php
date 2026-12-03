@@ -1,6 +1,7 @@
 <?php
 // backend/admin/index.php
 
+require_once __DIR__ . "/auth_guard.php";
 require_once __DIR__ . "/../config/database.php";
 require_once __DIR__ . "/../config/config.php";
 
@@ -34,12 +35,18 @@ $recentBookings = $db->query("SELECT b.*, u.full_name as customer_name, v.busine
             <a href="categories.php">🏷️ Categories</a>
             <a href="bookings.php">📅 Bookings</a>
         </nav>
+
+        <div class="sidebar-user">
+            <div class="name"><?= htmlspecialchars($admin['full_name']) ?></div>
+            <div class="role"><?= htmlspecialchars($admin['role_title']) ?></div>
+        </div>
+        <a href="logout.php" class="btn btn-danger btn-sm logout-btn">Logout</a>
     </div>
 
     <div class="main-wrapper">
         <header>
             <h1>Dashboard Overview</h1>
-            <div>Welcome, <strong>Super Admin</strong></div>
+            <div>Welcome, <strong><?= htmlspecialchars($admin['full_name']) ?></strong></div>
         </header>
 
         <div class="content">

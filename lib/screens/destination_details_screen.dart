@@ -401,72 +401,76 @@ class _DestinationDetailsScreenState extends State<DestinationDetailsScreen> wit
                       ),
                       const SizedBox(height: 12),
 
-                      // Price & Action Row
-                      Row(
-                        mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                      // Price & Action Row — fixed mobile overflow
+                      Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          Column(
-                            crossAxisAlignment: CrossAxisAlignment.start,
+                          Row(
                             children: [
                               Text(
-                                "Starting From",
+                                "Starting From  ",
                                 style: GoogleFonts.poppins(fontSize: 10, color: AppTheme.textMuted),
                               ),
                               Text(
                                 "${currencyFormatter.format(item.startingPrice)} / day",
                                 style: GoogleFonts.poppins(
-                                  fontSize: 14,
+                                  fontSize: 13,
                                   fontWeight: FontWeight.bold,
                                   color: AppTheme.accent,
                                 ),
                               ),
                             ],
                           ),
+                          const SizedBox(height: 8),
                           Row(
                             children: [
-                              OutlinedButton.icon(
-                                onPressed: () {
-                                  Navigator.of(context).push(
-                                    MaterialPageRoute(
-                                      builder: (_) => VenueDetailsScreen(venue: item),
-                                    ),
-                                  );
-                                },
-                                icon: const Icon(Icons.event_available, size: 14),
-                                label: Text(
-                                  "Check Dates",
-                                  style: GoogleFonts.poppins(fontSize: 11, fontWeight: FontWeight.w600),
-                                ),
-                                style: OutlinedButton.styleFrom(
-                                  foregroundColor: AppTheme.primary,
-                                  side: BorderSide(color: AppTheme.primary.withValues(alpha: 0.5)),
-                                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
-                                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 8),
+                              Expanded(
+                                child: OutlinedButton.icon(
+                                  onPressed: () {
+                                    Navigator.of(context).push(
+                                      MaterialPageRoute(
+                                        builder: (_) => VenueDetailsScreen(venue: item),
+                                      ),
+                                    );
+                                  },
+                                  icon: const Icon(Icons.event_available, size: 14),
+                                  label: Text(
+                                    "Check Dates",
+                                    style: GoogleFonts.poppins(fontSize: 11, fontWeight: FontWeight.w600),
+                                  ),
+                                  style: OutlinedButton.styleFrom(
+                                    foregroundColor: AppTheme.primary,
+                                    side: BorderSide(color: AppTheme.primary.withValues(alpha: 0.5)),
+                                    shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
+                                    padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 8),
+                                  ),
                                 ),
                               ),
-                              const SizedBox(width: 6),
-                              ElevatedButton.icon(
-                                onPressed: () {
-                                  Navigator.of(context).push(
-                                    MaterialPageRoute(
-                                      builder: (_) => PaymentScreen(
-                                        bookingId: item.id,
-                                        amount: item.startingPrice,
-                                        title: "${item.name} Booking",
+                              const SizedBox(width: 8),
+                              Expanded(
+                                child: ElevatedButton.icon(
+                                  onPressed: () {
+                                    Navigator.of(context).push(
+                                      MaterialPageRoute(
+                                        builder: (_) => PaymentScreen(
+                                          bookingId: item.id,
+                                          amount: item.startingPrice,
+                                          title: "${item.name} Booking",
+                                        ),
                                       ),
-                                    ),
-                                  );
-                                },
-                                icon: const Icon(Icons.bookmark_add, size: 14),
-                                label: Text(
-                                  "Book Venue",
-                                  style: GoogleFonts.poppins(fontSize: 11, fontWeight: FontWeight.bold),
-                                ),
-                                style: ElevatedButton.styleFrom(
-                                  backgroundColor: AppTheme.primary,
-                                  foregroundColor: Colors.white,
-                                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
-                                  padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
+                                    );
+                                  },
+                                  icon: const Icon(Icons.bookmark_add, size: 14),
+                                  label: Text(
+                                    "Book Venue",
+                                    style: GoogleFonts.poppins(fontSize: 11, fontWeight: FontWeight.bold),
+                                  ),
+                                  style: ElevatedButton.styleFrom(
+                                    backgroundColor: AppTheme.primary,
+                                    foregroundColor: Colors.white,
+                                    shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
+                                    padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
+                                  ),
                                 ),
                               ),
                             ],

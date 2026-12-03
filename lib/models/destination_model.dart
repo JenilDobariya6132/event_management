@@ -702,11 +702,10 @@ class DestinationModel {
           imageUrl:
               'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRlpBHpTaLR8grd9oPEFWDEexXZa-23bhR_nviY885xg&s=10',
           galleryImages: [
-            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGT6hgn7Frv0sELi1hosb2-gFPntxizN2NZ5OC1mzU-Q&s=10',
-            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwPV15s0h6zPeBHsjNgMLlo5bAcbBgxQsBQlI49ZSWRA&s=10',
-            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFEjZ_IOs0MKYqyADiyExXuLzo3xxWtjYP99ouYs9XLQ&s=10',
-            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSo6mybGQg02VeGPm6fVf2L9tfm0PsY0_hF-xT3UsTNg&s=10',
-            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRS3oI96X_rUINplc684CEzYZSSRE0zOoVjuPfuO9Sj4g&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwr0GeFX0-glNwo3JzNbtk60q7AKJtfONSG3S1U69Ttg&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpOLC1NgoemkaH9J_xu5Hbfw_ICHRZg-r2KpPFBuwndw&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRXtAjkpKecqv-Xnb15rePRq_VxuwUM6Xcc0GcwW9YLA&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRHW0EuAkHfhoxJKVXU5rtebgIYXqbKZxWqm7moJbMzQ&s=10',
           ],
           description:
               'Sprawling luxury tented resort right next to Narmada river with royal dining halls, swimming pool, and grand mandap lawn for 500+ guests.',
@@ -727,13 +726,12 @@ class DestinationModel {
           totalReviews: 98,
           startingPrice: 42000.0,
           imageUrl:
-              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaSpbVuXOVF_Q9ItLIYRGJRfpn_XEBBaocVvcWvGJ2Dw&s=10',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrusts9Ou629tKB4q5OwhlT0nCZJG0MO1VD5pUy5ZPnQ&s=10',
           galleryImages: [
-            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTg3BkR_B7Z-RZVd4kQbetM57s4_ge00wJyaVo5I_l7kA&s=10',
-            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTB-XTJIE-Y7LTAXzMqtrO0p2YVibjlY5uhB2dxhQcMGw&s=10',
-            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2EYDzDX0oVra3mxCo9Hmjql2rzqoiEc12D_nYCiMoyA&s=10',
-            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFBj8O3ZghcNfsCHPXFI_5sn60095MA1xOM4V-YQmpFA&s=10',
-            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWHvYYOJSFRmY3_0Pq_QLy_4xltDnbv-71-zE4P-U-vw&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFEjZ_IOs0MKYqyADiyExXuLzo3xxWtjYP99ouYs9XLQ&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuTywUUXXh0A93peE1ErnCndbgBeEm2IlUXK-wlCV3jQ&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScaZaxfsNdGh4DxKBeOvhdWq_QjDnbWoQcfg9mhm2y-g&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaMGkUSzM4HVA5TNTx-i4wyhdhLrp7qNttT3-tcThygg&s=10',
           ],
           description:
               'Eco-luxury villa resort surrounded by Vindhyachal mountains featuring sunset cocktail terrace and open amphitheater.',
@@ -753,13 +751,13 @@ class DestinationModel {
           totalReviews: 86,
           startingPrice: 40000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuoCCaaKtOEjKJxPy8l1tmi5TFxBAevBT8Ye1fL37fjA&s=10',
           galleryImages: [
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-            'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800',
-            'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-            'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZc4bsXv5-YTlWMhPjsfqczEdRdb0H1nVkYEL3SlicjA&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOuu-Z-jVFHFzOohCzigB_rxGTXPbFBA1o6PW6SogtCA&s',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsfe-2P77u7UsEKphKIihZIJqLVSZuNAP1EikR6lREBg&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmHVZt8-iRS2KrVzKJYMQFzlREVppNv6OYd_9pOQbc4A&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJgx96eXdDENc6wRvuCeUkH6WnmOHnsKIE8_kJ2JXVaQ&s=10',
           ],
           description:
               'Beautifully designed luxury cottages surrounded by nature and mountain views. Ideal for serene pre-wedding & wedding events.',
@@ -780,13 +778,13 @@ class DestinationModel {
           totalReviews: 74,
           startingPrice: 46000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrV_M5vDUyU3AndpxAbJacxq-_REBvkxTj26fi0uNSvg&s=10',
           galleryImages: [
-            'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800',
-            'https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=800',
-            'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800',
-            'https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?w=800',
-            'https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?w=800',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPaPEreTEhk0ijv6mgYjzwS9t2NKFL2_0N5Azf3e9A2Q&s',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbBLDywWGdQO5sEsbH7c8d5moUi-oLk68MaXbtrynlIw&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQI7odMUS1AlYbLQ8jYBgX0OU_4tVDAOzBLpT4WyR54VQ&s',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQ9YpbDwpvOSGXUekS-XxpwqrF2pFiowj7qTecNh_jSA&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGa0FiZZpeSr7HN1GZjhTW4x0zO8XBgGbp_42PtNEWjg&s=10',
           ],
           description:
               'Tranquil luxury resort beside the majesty of the Statue of Unity with private villas, swimming pool, and grand banquet hall.',
@@ -795,188 +793,6 @@ class DestinationModel {
             'Grand Banquet',
             'Infinity Pool',
             'Valet Parking',
-          ],
-        ),
-        DestinationVenue(
-          id: 905,
-          name: 'Soil to Soul Resort',
-          category: 'Wellness & Nature Resort',
-          location: 'Tilakwada, Statue of Unity Road, Kevadia, Gujarat',
-          rating: 4.8,
-          totalReviews: 65,
-          startingPrice: 48000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
-            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800',
-            'https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800',
-          ],
-          description:
-              'A peaceful wellness & luxury resort surrounded by nature, featuring lush organic gardens and serene mandap lawns.',
-          amenities: [
-            'Organic Dining',
-            'Wellness Spa',
-            'Open Mandap Lawn',
-            'Eco Tents',
-          ],
-        ),
-        DestinationVenue(
-          id: 906,
-          name: 'River View Tent Resort',
-          category: 'Riverfront Tent Resort',
-          location: 'Rajpipla Gora Road, Garudeshwar, Kevadia, Gujarat',
-          rating: 4.7,
-          totalReviews: 58,
-          startingPrice: 45000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
-            'https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800',
-            'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800',
-            'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-            'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800',
-          ],
-          description:
-              'Perfect resort with Narmada river views near Statue of Unity, offering luxury tented villas and riverfront lawns.',
-          amenities: [
-            'Narmada Riverfront View',
-            'Luxury Tents',
-            'Cultural Deck',
-            'Bonfire Night',
-          ],
-        ),
-        DestinationVenue(
-          id: 907,
-          name: 'Vivanta Hotel Ekta Nagar',
-          category: '5-Star Luxury Hotel',
-          location: 'Ekta Nagar, Kevadia, Gujarat 393151',
-          rating: 4.9,
-          totalReviews: 112,
-          startingPrice: 65000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-          ],
-          description:
-              'Premium luxury hotel with Narmada river view near Statue of Unity, offering state-of-the-art ballrooms and guest suites.',
-          amenities: [
-            'Grand Ballroom',
-            'Luxury Guest Suites',
-            'Infinity Pool',
-            'Fine Dining',
-          ],
-        ),
-        DestinationVenue(
-          id: 908,
-          name: 'Rama Hills Unity Resort',
-          category: 'Hillside Luxury Resort',
-          location: 'Kevadiya Rd, Vavdi, Rajpipla, Kevadia, Gujarat',
-          rating: 4.7,
-          totalReviews: 52,
-          startingPrice: 38000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800',
-            'https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800',
-            'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800',
-            'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-            'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800',
-          ],
-          description:
-              'Nestled amidst Vindhyachal hills with breathtaking panoramic views, grand sangeet lawns, and hilltop mandaps.',
-          amenities: [
-            'Hilltop Deck',
-            'Sangeet Lawns',
-            'Panoramic View Rooms',
-            'Multicuisine Restaurant',
-          ],
-        ),
-        DestinationVenue(
-          id: 909,
-          name: 'Luxuriaa Inn Resort',
-          category: 'Luxury Boutique Resort',
-          location: 'Bypass Road, Ekta Nagar, Kevadiya, Gujarat 393151',
-          rating: 4.7,
-          totalReviews: 44,
-          startingPrice: 40000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
-            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800',
-            'https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800',
-            'https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800',
-          ],
-          description:
-              'Modern luxury resort situated on the Ekta Nagar bypass, featuring contemporary banquet halls and poolside celebration lawns.',
-          amenities: [
-            'Poolside Lawn',
-            'Banquet Hall',
-            'Modern Suites',
-            '24/7 Room Service',
-          ],
-        ),
-        DestinationVenue(
-          id: 910,
-          name: 'Hotel Sai Inn',
-          category: 'Boutique Hotel & Banquets',
-          location: 'Gurudeshwar Bypass Road, Kevadia, Gujarat',
-          rating: 4.6,
-          totalReviews: 39,
-          startingPrice: 32000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800',
-            'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800',
-            'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-            'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800',
-            'https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=800',
-          ],
-          description:
-              'Popular venue offering luxury suites, courtyard mandap, and fine dining for intimate destination weddings.',
-          amenities: [
-            'Courtyard Lawn',
-            'AC Banquet',
-            'Deluxe Rooms',
-            'Valet Parking',
-          ],
-        ),
-        DestinationVenue(
-          id: 911,
-          name: 'Hotel Valley',
-          category: 'Valley Resort & Banquets',
-          location: 'Statue Of Unity Highway 56, Kevadia, Gujarat 391120',
-          rating: 4.6,
-          totalReviews: 35,
-          startingPrice: 28000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800',
-            'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-            'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800',
-            'https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=800',
-            'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800',
-          ],
-          description:
-              'Peaceful valley resort near Statue of Unity with open lawns, comfortable accommodation, and global cuisine catering.',
-          amenities: [
-            'Open Valley Lawn',
-            'Banquet Room',
-            'Free Parking',
-            'Restaurant',
           ],
         ),
       ];
@@ -992,13 +808,13 @@ class DestinationModel {
           totalReviews: 185,
           startingPrice: 58000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1R9qYgzksPJIvT50FZR7m74rU6oeby2FswghgdvYZdA&s=10',
           galleryImages: [
-            'https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?w=800',
-            'https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?w=800',
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrEp-6LNALw5U9cflhBee-56DORr93ggG1F_SDLyjPnw&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsweEiP9Au2IMljPAOXATcPcjaT_-3xZA6kGa52kGcXA&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNTK8YKUjgkkA25gTDGplAPt8IfYFbMvUPa0evAJeIXA&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5OW2zzgPe0kV6LuGZIu08PeNq8_mD76OAbVPBkNzw9w&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8dImKtNWcrxEe0aU_aberSfLfdGBo6tg2G22pssHAvA&s=10',
           ],
           description:
               'Premier luxury desert tent city with Darbari & Rajwadi suites, grand garba grounds, full-moon night mandaps, and authentic Kutchi cultural stage.',
@@ -1019,13 +835,13 @@ class DestinationModel {
           totalReviews: 142,
           startingPrice: 54000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt14C2R8DC2hJiRxg6sRDodwhL9KdLI_PSqqS6n8lWqA&s',
           galleryImages: [
-            'https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?w=800',
-            'https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?w=800',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
-            'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800',
-            'https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFsWRFXtoSUH_CPcQseAZL6R6y_JjLWqzH-xT55bL0PA&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSm-jTq2n3F_HH_vwLZukwSFOd4GS8e7eDLeY44TdI9jw&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCuxPRKlv3i5JyXm9XywNsevNLfY-RkaT9V38oSyEg3Q&s',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSak02RZE9w8KgCxtL5cL1tm8r-Q2L8RpgKaRwWmG0-gw&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsAEE5Pa0ZwjX0IlKhy-9Ont6otBnWLFR3OOy-8u6DqA&s=10',
           ],
           description:
               'Luxury redefined featuring traditional Rajwadi AC Bhungas and Swiss-style tents right at the entrance of the White Rann salt desert.',
@@ -1037,32 +853,6 @@ class DestinationModel {
           ],
         ),
         DestinationVenue(
-          id: 1003,
-          name: 'White Rann Resort Dhordo',
-          category: '5-Star Desert Resort',
-          location: 'Dhordo, White Rann, Kutch, Gujarat',
-          rating: 4.8,
-          totalReviews: 110,
-          startingPrice: 50000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-            'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800',
-            'https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800',
-            'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-          ],
-          description:
-              'Premium white desert resort featuring moonlit mandaps, Swiss cottages, Kutchi folk amphitheater, and camel cart entries.',
-          amenities: [
-            'Moonlit Desert Mandap',
-            'Swiss Cottages',
-            'Cultural Stage',
-            'Camel Procession',
-          ],
-        ),
-        DestinationVenue(
           id: 1004,
           name: 'Rann Visamo Village Resort',
           category: 'Luxury Heritage Village Retreat',
@@ -1071,13 +861,13 @@ class DestinationModel {
           totalReviews: 88,
           startingPrice: 44000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfOqCB8_iq80XFIJqihwfU_1mVcr9O5SBYxzvRL9yV_Q&s=10',
           galleryImages: [
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
-            'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800',
-            'https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMENS73Vk-tyCDagtSGdGB4quZKb0x-3Kw9kiTA61szA&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmsjXaoDEIHvFUgCtcWlT8C8alCcblE8IHwSoCKwXOOQ&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtHK8R8Rgo4R7ydIonKZkkNtBRnzVFQJXZXH56MLRXLg&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9Mu0zae9k8dLkMCsBkPchGPqGs2eD8etrG_kcp-Rz9g&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8uJb0hDhlLRcMI8XUWgT-MaGPiQKpoeJQQvowNknfSw&s=10',
           ],
           description:
               'Specialized luxury desert retreat offering refined traditional Bhunga stay, sunset terrace, and authentic Kutchi dining banquet.',
@@ -1097,13 +887,13 @@ class DestinationModel {
           totalReviews: 76,
           startingPrice: 38000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShX2M3uqnZADXA3MGVCeVfsF4DnU8_qLejgvFbTIa-VQ&s=10',
           galleryImages: [
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
-            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800',
-            'https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800',
-            'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBPeO3LOFlwdfXgqu2RzI77Gnas7bkwH_NbdA9nimnmg&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFz2SP7S9cetaxPgm-4gOoe2EnvCqb_K8LlEMxXJqgWw&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTL4psBFNtvo3K0UAO4P7V_zMeOUYZcC1nndQUqavC_nw&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTL4psBFNtvo3K0UAO4P7V_zMeOUYZcC1nndQUqavC_nw&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2c2IIiVVJ85nGRpFe2NdvrCuXoO9dDUBEFITsPngfsQ&s=10',
           ],
           description:
               'Vibrant desert resort featuring traditional mud cottages, open-air wedding lawns, and cultural sangeet night setups.',
@@ -1112,136 +902,6 @@ class DestinationModel {
             'Sangeet Lawn',
             'Folk Music Ensemble',
             'Free Parking',
-          ],
-        ),
-        DestinationVenue(
-          id: 1006,
-          name: 'Rann Kandhi Resort',
-          category: 'Cultural Desert Resort',
-          location: 'Gorewali Village, Kutch, Gujarat',
-          rating: 4.7,
-          totalReviews: 64,
-          startingPrice: 36000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
-            'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-            'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800',
-            'https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=800',
-          ],
-          description:
-              'Serene desert resort noted for authentic Kutchi hospitality, vibrant sangeet decor, and handcrafted Mandap structures.',
-          amenities: [
-            'Handcrafted Mandap',
-            'Kutchi Buffet',
-            'Cultural Garba Lawn',
-            'AC Tents',
-          ],
-        ),
-        DestinationVenue(
-          id: 1007,
-          name: 'Rann Bhumi Villa & Resort',
-          category: 'Luxury Desert Villa',
-          location: 'Hodka Village, Kutch, Gujarat',
-          rating: 4.8,
-          totalReviews: 59,
-          startingPrice: 42000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800',
-            'https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800',
-            'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800',
-            'https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800',
-            'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800',
-          ],
-          description:
-              'Exclusive villa stay in Hodka offering modern 5-star comforts merged with Kutchi art, private courtyards, and dune views.',
-          amenities: [
-            'Private Villas',
-            'Poolside Lounge',
-            'Dune View Deck',
-            'Valet Parking',
-          ],
-        ),
-        DestinationVenue(
-          id: 1008,
-          name: 'Rann Chandni Resort',
-          category: 'Eco Heritage Resort',
-          location: 'Hodka, Kutch, Gujarat',
-          rating: 4.6,
-          totalReviews: 51,
-          startingPrice: 35000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800',
-            'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800',
-            'https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800',
-            'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-            'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800',
-          ],
-          description:
-              'Charming desert resort in Hodka village featuring moonlit courtyard celebrations, traditional craft workshops, and open amphitheater.',
-          amenities: [
-            'Moonlit Courtyard',
-            'Amphitheater',
-            'Traditional Bhungas',
-            'Multi-Catering',
-          ],
-        ),
-        DestinationVenue(
-          id: 1009,
-          name: 'Kutch Classic Rider Camp',
-          category: 'Adventure & Desert Camp',
-          location: 'Gorewali, Kutch, Gujarat',
-          rating: 4.6,
-          totalReviews: 43,
-          startingPrice: 32000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800',
-            'https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800',
-            'https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?w=800',
-            'https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?w=800',
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-          ],
-          description:
-              'Unique desert camping and resort experience offering camel rides, bonfire sangeet, and traditional Kutchi feast.',
-          amenities: [
-            'Bonfire Sangeet',
-            'Luxury Camping Tents',
-            'Camel Safari',
-            'Buffet Hall',
-          ],
-        ),
-        DestinationVenue(
-          id: 1010,
-          name: 'White Desert Eco Homestay',
-          category: 'Boutique Eco Resort',
-          location: 'Dhordo Gate, Kutch, Gujarat',
-          rating: 4.7,
-          totalReviews: 38,
-          startingPrice: 30000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
-            'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800',
-          ],
-          description:
-              'Intimate boutique resort offering private Kutchi cottages, starlit mandap setups, and organic local cuisine.',
-          amenities: [
-            'Private Cottages',
-            'Starlit Mandap',
-            'Organic Dining',
-            'Free Wifi',
           ],
         ),
       ];
@@ -1256,13 +916,13 @@ class DestinationModel {
           totalReviews: 78,
           startingPrice: 42000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjVPY1WR_tqH28RWi1RtXSPJZIVCDurnpXZnOSeByl9g&s=10',
           galleryImages: [
-            'https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?w=800',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_3tt7ZI520pJbsPPcb6J3HvwaZKhbZAegaWjo6dTbgg&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT95XyxDq6TveaFnJWYOIx4WXyGESzab00CKqmWonNtTA&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHu9ARoa1zHkguZN5CYnQOctc9GrauotjF6Gu1Fm_h2Q&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5jttkBm8nwV8PGM-TnWF5GNIqp9WEGthNutgwG0Ghpg&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRsFVtMps_8BHOhTReFVHa1bbvlslueO64EKpEB63BLg&s=10',
           ],
           description:
               'Luxury eco-conscious jungle resort nestled in mango orchards and teak forests with open-air floral mandaps.',
@@ -1282,13 +942,13 @@ class DestinationModel {
           totalReviews: 54,
           startingPrice: 60000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR46fW-HoulUQJtEIUxKx2PUM06PWIlxTeSv6KQiY-9TQ&s=10',
           galleryImages: [
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?w=800',
-            'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800',
-            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800',
-            'https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaUSebsJYo3gHuKUPxzSVGijfZic-d5EnZMp-xM0c_6Q&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYejBrlZurJz5b-djjt_2WiBbGkA7TzFp7TSipBbJWQw&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQH1SsAAMmQ3ZOF6nVcIEt0tSvoSUQbzO8QCgQleNKS9w&s',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHQedvYbVvjlNDss12ObJjuZ_eXwThhWa0RdLSLxr4ZQ&s',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvJAxoHUZMjq2EJIV3tXc8HuOmQTy7KTYg_Vh5oD-ctA&s',
           ],
           description:
               'Ultra-luxury safari lodge crafted with local stone and wood, perfect for boutique wilderness weddings.',
@@ -1311,13 +971,13 @@ class DestinationModel {
           totalReviews: 145,
           startingPrice: 48000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKDwobIqbT4I4R8xAIOdAlHOrG2rRSyFvwPtAwcORvbg&s=10',
           galleryImages: [
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800',
-            'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSTlVRLa7JuklcEQWWPM4OxJvzWxrEkbOp-OhNs7gF0A&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3u-4BTEToPUnP2ypHB58aiLIczpoDipVqaPWuIVWjJQ&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWjHPjRLhFuYcIDGZv-bGw8WyGyxIgEGyjgW484SS6zw&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTy1EHJ2VXwoppVdm0RwAdIVXYbekbreK_ZWqWPK3_yGg&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvmM8JMt9mx5w4R9tS9LoaZpvJ4pxKKDO47cyf646M1g&s=10',
           ],
           description:
               'Premier 5-star eco-luxury resort spread across lush green acres near Dwarkadhish Temple, offering grand event lawns, wellness spa, and pure vegetarian feast catering.',
@@ -1330,32 +990,6 @@ class DestinationModel {
           ],
         ),
         DestinationVenue(
-          id: 1202,
-          name: 'Hawthorn Suites by Wyndham Dwarka',
-          category: '5-Star Oceanfront Resort',
-          location: 'Arabian Sea Coast, Dwarka, Gujarat 361335',
-          rating: 4.8,
-          totalReviews: 120,
-          startingPrice: 45000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800',
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-            'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800',
-          ],
-          description:
-              'Sprawling 5-star eco-resort overlooking the Arabian Sea with oceanfront mandap lawns, luxury villas, and Vedic ceremony stages.',
-          amenities: [
-            'Arabian Sea Mandap Lawn',
-            'Luxury Villas',
-            'Vedic Ceremony Stage',
-            'Pure Veg Gourmet Kitchen',
-          ],
-        ),
-        DestinationVenue(
           id: 1203,
           name: 'VITS Devbhumi Hotel & Resort',
           category: '4-Star Luxury Resort',
@@ -1364,13 +998,13 @@ class DestinationModel {
           totalReviews: 98,
           startingPrice: 38000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5-h3-6Vo9nL8stfVQRwkHrNPvzYHnbq8xsPNAfGeXPQ&s=10',
           galleryImages: [
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800',
-            'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-            'https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800',
-            'https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUNlwwuwiz5tpviUJ2_eALaFwIuUpY4BO0P4FcBy8fKA&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHe1apbAXNspMChn-2a879q-Bqj26y-X4xN1Duclp-7w&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA-F7EbFpHLdmEJjrjpiwQAQyyd0kYKU4ADZccbJ4NLQ&s=10 ',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRCKRRWsSxv4-Tdo0od3QCzuB3i4aAFF6TXJAmyRTeqw&s',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTViLubxpmD6yu0FQ3hYmCTLhA4QIB9fi2xRtmbGGSpOA&s=10',
           ],
           description:
               'Popular luxury resort featuring traditional Gujarati architecture, wellness spa, ocean view banquets, and shehnai welcome.',
@@ -1382,162 +1016,6 @@ class DestinationModel {
           ],
         ),
         DestinationVenue(
-          id: 1204,
-          name: 'Lemon Tree Premier, Dwarka',
-          category: '4-Star Premium Hotel',
-          location: 'Iscon Gate, Dwarka, Gujarat 361335',
-          rating: 4.7,
-          totalReviews: 88,
-          startingPrice: 36000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-          ],
-          description:
-              'Modern 4-star premium hotel near Dwarkadhish Temple featuring stylish celebration halls, poolside deck, and international vegetarian dining.',
-          amenities: [
-            'Celebration Banquet',
-            'Poolside Deck',
-            'Pure Veg Kitchen',
-            'Executive Suites',
-          ],
-        ),
-        DestinationVenue(
-          id: 1205,
-          name: 'The Grand Ladhukara, Dwarka',
-          category: 'Luxury Heritage Hotel',
-          location: 'Near Reliance Green, Dwarka, Gujarat 361335',
-          rating: 4.8,
-          totalReviews: 76,
-          startingPrice: 40000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800',
-            'https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800',
-            'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800',
-          ],
-          description:
-              'Elegant heritage-inspired luxury hotel & banquets with crystal chandelier ballrooms and traditional royal Gujarati welcome.',
-          amenities: [
-            'Chandelier Ballroom',
-            'Heritage Courtyard',
-            'Royal Thali Dining',
-            'Free Wifi',
-          ],
-        ),
-        DestinationVenue(
-          id: 1206,
-          name: 'Dwarkadhish Ocean Beach Resort',
-          category: 'Coastal Beach Resort',
-          location: 'Temple Beach Road, Dwarka, Gujarat 361335',
-          rating: 4.6,
-          totalReviews: 65,
-          startingPrice: 32000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
-            'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800',
-            'https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?w=800',
-            'https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800',
-            'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800',
-          ],
-          description:
-              'Serene beach resort right on the Arabian Sea front featuring sunset mandap lawns, sea breeze decks, and temple blessing stages.',
-          amenities: [
-            'Arabian Sea Beach View',
-            'Sunset Mandap Lawn',
-            '100 Guest Rooms',
-            'Mandap Catering',
-          ],
-        ),
-        DestinationVenue(
-          id: 1207,
-          name: 'Goverdhan Greens Eco Resort',
-          category: 'Eco Heritage Resort',
-          location: 'Baradia, Highway 8, Dwarka, Gujarat 361335',
-          rating: 4.6,
-          totalReviews: 58,
-          startingPrice: 30000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800',
-            'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800',
-          ],
-          description:
-              'Sprawling eco-resort featuring organic farming, open amphitheater for sangeet nights, and traditional Kutchi & Kathiyawadi dining.',
-          amenities: [
-            'Organic Farming Grounds',
-            'Amphitheater Sangeet Stage',
-            'Eco Cottages',
-            'Buffet Hall',
-          ],
-        ),
-        DestinationVenue(
-          id: 1208,
-          name: 'Encity Hotel & Banquets',
-          category: '4-Star Boutique Hotel',
-          location: 'Near Shivrajpur Beach Rd, Dwarka 361335',
-          rating: 4.6,
-          totalReviews: 50,
-          startingPrice: 28000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800',
-            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800',
-            'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-            'https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800',
-            'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800',
-          ],
-          description:
-              'Contemporary boutique hotel offering glass-walled banquet halls, bridal suites, and proximity to Blue Flag Shivrajpur Beach.',
-          amenities: [
-            'Glass Banquet Hall',
-            'Bridal Suite',
-            'Free Parking',
-            'Restaurant',
-          ],
-        ),
-        DestinationVenue(
-          id: 1209,
-          name: 'Mercure Dwarka Resort',
-          category: '4-Star Coastal Resort',
-          location: 'Dwarka Bypass Road, Gujarat 361335',
-          rating: 4.7,
-          totalReviews: 60,
-          startingPrice: 35000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-            'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800',
-          ],
-          description:
-              'Premium Accor hotel property offering coastal views, luxury guest rooms, and spacious celebratory lawns.',
-          amenities: [
-            'Celebration Lawn',
-            'Pure Veg Dining',
-            'Luxury Rooms',
-            'Airport Shuttle',
-          ],
-        ),
-        DestinationVenue(
           id: 1210,
           name: 'Shivrajpur Beach Resort & Camping',
           category: 'Coastal Sunset Beach Resort',
@@ -1546,13 +1024,13 @@ class DestinationModel {
           totalReviews: 54,
           startingPrice: 34000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO_y32B_Rr6MVmxM0cnYL05mkGUJdKV4z-wzAwUInK9w&s=10',
           galleryImages: [
-            'https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?w=800',
-            'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScnyP8yUwoEIjtGtE0DYd5iNx0Xy2fC238LOpl2vUTXQ&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxI1kZ9yoY44Uh5j24i2Yf4q9iZAz1JnBvlKdoB7H96Q&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh9-sUoitowuob7X7P_w1L2zdrVsPLw80gOCyzItawCA&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtJiz66Iq1xO7B71dtEsAdq7exyF3IyM0e4kkU3l1YXw&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJzFn6cnA0Vhbz4WVEAC3LBDwUPkt387814vpI05xAyg&s=10',
           ],
           description:
               'Exclusive beach resort & luxury tent setup right at Blue Flag Shivrajpur Beach, perfect for white sand sunset mandap vows.',
@@ -1575,13 +1053,13 @@ class DestinationModel {
           totalReviews: 195,
           startingPrice: 150000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP7KA-_QcRq9jJpqF-B4PUry-IWe1i8oUiGpqs_ymBnA&s=10',
           galleryImages: [
-            'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmwgGLeevYuaUi2d9qfvRwfmPa0fdicLuNb-RVezfT0A&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQh3k033QzVVwUSa-W--LmlToX2IqSCedU6vT6J9qEZaA&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTj9330Ds8EEoQ_PYG_sa5A4A26C9jXZWJuFAmXgG2uhQ&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgUAj9S2REbCMYT12FgvEQ4zluZwNnCLWxHIsHdSayEw&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReABl1hz-punKks6Xf86sO57ijjvhFD9fnKaUPA4QfDA&s=10',
           ],
           description:
               'Grandest royal palace estate in Gujarat featuring majestic Indo-Saracenic architecture, marble courtyards, and royal elephant procession pathways for up to 3000 guests.',
@@ -1602,13 +1080,13 @@ class DestinationModel {
           totalReviews: 128,
           startingPrice: 65000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLX0v3WXMGdJ6UlK7zd8CyZkuQolily-jwGK_00BiDlQ&s=10',
           galleryImages: [
-            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgkWNWVZgiodBMJqtgaUraBtDreQSZIag0nnktV90jxA&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_GZf8714kCNQso2LdHeQKF3sYp25xs6VhAG0DFHGUdA&s',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7KVUvq1QBq0KGaQvyH2Vob2OvCKRMkB__NJUnwA9oew&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy3i-Kh6H-jmCD2wlb2psAnEhJxFG4fF3sRtsUwSMLQA&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRtzeEGFnpnQ4TH0Ub6p8HaecGIxODtGKKUaWNGS7NtA&s=10',
           ],
           description:
               'Iconic 5-star IHCL luxury hotel offering pillarless grand ballrooms, manicured pool lawns, and exquisite fine-dining catering.',
@@ -1628,13 +1106,13 @@ class DestinationModel {
           totalReviews: 115,
           startingPrice: 60000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj8Of1NbYrDVGoYEKBVXKqE5q9a39n-sZJUVWxDo3xaA&s=10',
           galleryImages: [
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800',
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800',
-            'https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPPOXLiYcsHoRqs2yyyD05qyOvKnUdxANmUqSQQo9dQA&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK4nZunmD30Mfbu_YAwFQFWdFC3u2UFpRseY51_aD36Q&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxIJEaYQ9Tmon7VRKp4oySCp2jwYG1k1x2PmVk7O10BQ&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSL1uiU4eBDQGCufxsUOaE4yoWCryvyagjjTxl1bTuY6g&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTX6it3xbWmIvPbtl8Yv_7EN21SOEMetM-ZiN6S-UFnw&s',
           ],
           description:
               'Modern luxury 5-star hotel in Subhanpura featuring elegant chandeliers, contemporary banquet halls, and international culinary team.',
@@ -1654,13 +1132,13 @@ class DestinationModel {
           totalReviews: 104,
           startingPrice: 58000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpb3O8uTE6Fy-HMM9aAdWrxe5mEuAOKogqsgKW4D4kVg&s=10',
           galleryImages: [
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-            'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800',
-            'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3L0jg1y4z_Q_xZ4rspCdqs9j5kGvCCOW2Igg4d8bs9g&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFit0vgVQPQurHo_X0jwCiKPOK3GFv_v8QOajIsL5l1g&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpM-eOkSqRBq1z9iSLR3Ocl2OYyV7czmuWa7Y8tC5BNg&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcauGfeS8UZQ-jxryJLRToUi0n9A2P_KwvPql-YLKNqw&shttps://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcauGfeS8UZQ-jxryJLRToUi0n9A2P_KwvPql-YLKNqw&s',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTimu1axIs13pC_6ASp9ZE7rkoRsNd78iRp-nNbYZwrgw&s=10',
           ],
           description:
               'Prestigious 5-star hotel by ITC offering royal Gujarati hospitality, grand celebratory halls, and signature royal feast dining.',
@@ -1671,270 +1149,9 @@ class DestinationModel {
             'Luxury Suites',
           ],
         ),
-        DestinationVenue(
-          id: 1305,
-          name: 'Hyatt Place Vadodara',
-          category: '5-Star Luxury Hotel',
-          location: 'Vasna-Bhayli Main Rd, Nilamber Palma, Vadodara 391410',
-          rating: 4.8,
-          totalReviews: 92,
-          startingPrice: 55000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
-            'https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800',
-          ],
-          description:
-              'Ultra-modern 5-star hotel featuring lush open garden lawns, glass-walled banquet spaces, and signature luxury suites.',
-          amenities: [
-            'Open Garden Lawn',
-            'Glass Banquet',
-            'Infinity Pool',
-            '24/7 Butler Service',
-          ],
-        ),
-        DestinationVenue(
-          id: 1306,
-          name: 'Fairfield by Marriott Vadodara',
-          category: '5-Star Luxury Business Hotel',
-          location: 'Alkapuri, Vadodara, Gujarat 390007',
-          rating: 4.7,
-          totalReviews: 80,
-          startingPrice: 48000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
-            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800',
-            'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800',
-            'https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800',
-            'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800',
-          ],
-          description:
-              'Contemporary Marriott property located in prime Alkapuri with spacious wedding banquet halls and gourmet catering.',
-          amenities: [
-            'Banquet Hall',
-            'Modern Suites',
-            'Executive Catering',
-            'Free Wifi',
-          ],
-        ),
-        DestinationVenue(
-          id: 1307,
-          name: 'Grand Mercure Surya Palace',
-          category: '5-Star Heritage Hotel',
-          location: 'Sayajigunj, Vadodara, Gujarat 390020',
-          rating: 4.8,
-          totalReviews: 88,
-          startingPrice: 45000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800',
-            'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-            'https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800',
-            'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800',
-            'https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=800',
-          ],
-          description:
-              'Luxury heritage-style hotel with grand indoor glass ballrooms and poolside sangeet decks in central Vadodara.',
-          amenities: [
-            'Grand Ballroom',
-            'Poolside Deck',
-            '5 Star Catering',
-            'Luxury Suites',
-          ],
-        ),
-        DestinationVenue(
-          id: 1308,
-          name: 'Shiv Mahal Palace Banquets',
-          category: 'Heritage Palace Resort',
-          location: 'Old Padra Rd, Vadodara, Gujarat 390007',
-          rating: 4.7,
-          totalReviews: 72,
-          startingPrice: 50000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800',
-            'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800',
-            'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800',
-          ],
-          description:
-              'Historic royal palace transformed into a boutique wedding destination with regal courtyards and manicured sangeet lawns.',
-          amenities: [
-            'Palace Courtyard',
-            'Royal Sangeet Lawn',
-            'Heritage Rooms',
-            'Valet Parking',
-          ],
-        ),
-        DestinationVenue(
-          id: 1309,
-          name: 'Lilleria Banquets & Gardens',
-          category: 'Luxury Garden Resort',
-          location: 'Vasna-Bhayli Rd, Vadodara, Gujarat 391410',
-          rating: 4.7,
-          totalReviews: 65,
-          startingPrice: 42000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
-            'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800',
-          ],
-          description:
-              'Expansive luxury wedding lawns with grand floral mandap stages, crystal lightings, and air-conditioned banquet pavilions.',
-          amenities: [
-            'Grand Floral Lawn',
-            'AC Banquet Pavilion',
-            'VIP Lounge',
-            'Stage Lighting',
-          ],
-        ),
-        DestinationVenue(
-          id: 1310,
-          name: 'Banyan Paradise Resort',
-          category: 'Eco Luxury Resort',
-          location: 'Vemali, NH 8, Vadodara, Gujarat 390024',
-          rating: 4.6,
-          totalReviews: 58,
-          startingPrice: 38000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800',
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800',
-            'https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800',
-            'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800',
-          ],
-          description:
-              'Lush green resort surrounded by banyan groves, featuring private residential wedding villas, pool mandaps, and open amphitheaters.',
-          amenities: [
-            'Resort Pool Mandap',
-            'Residential Villas',
-            'Amphitheater',
-            'Multi-Cuisine Catering',
-          ],
-        ),
       ];
     } else if (locLower.contains('surat')) {
       return [
-        DestinationVenue(
-          id: 1401,
-          name: 'Surat Marriott Hotel',
-          category: '5-Star Riverfront Luxury Hotel',
-          location: 'Athwa, Tapi Riverfront, Surat, Gujarat 395007',
-          rating: 4.9,
-          totalReviews: 175,
-          startingPrice: 75000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-          ],
-          description:
-              'Premier 5-star luxury hotel on the banks of Tapi River featuring panoramic riverfront wedding lawns, grand ballrooms, and floating mandap setups.',
-          amenities: [
-            'Tapi Riverfront Lawns',
-            'Marriott Grand Ballroom',
-            'Open River Terrace',
-            'Infinity Pool',
-            'Bridal Suites',
-          ],
-        ),
-        DestinationVenue(
-          id: 1402,
-          name: 'Le Méridien Surat',
-          category: '5-Star Luxury Hotel',
-          location: 'Dumas Road, Near Surat Airport, Gujarat 395007',
-          rating: 4.9,
-          totalReviews: 138,
-          startingPrice: 70000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800',
-            'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-            'https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800',
-            'https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800',
-          ],
-          description:
-              'Ultra-luxurious 5-star Marriott hotel offering expansive manicured garden lawns, gourmet vegetarian dining, and luxury suites.',
-          amenities: [
-            'Expansive Garden Lawns',
-            'Grand Banquet Hall',
-            'Pure Veg Gourmet Dining',
-            'Airport Transfers',
-          ],
-        ),
-        DestinationVenue(
-          id: 1403,
-          name: 'Courtyard by Marriott Surat',
-          category: '5-Star Luxury Hotel & Banquets',
-          location: 'Pal Gam, Hazira Road, Surat, Gujarat 395009',
-          rating: 4.8,
-          totalReviews: 120,
-          startingPrice: 62000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-            'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800',
-            'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800',
-            'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800',
-          ],
-          description:
-              'Contemporary 5-star hotel in Pal Gam featuring poolside wedding decks, crystal chandeliers, and grand celebratory banquets.',
-          amenities: [
-            'Poolside Wedding Deck',
-            'Marriott Ballroom',
-            'Executive Catering',
-            'Valet Parking',
-          ],
-        ),
-        DestinationVenue(
-          id: 1404,
-          name: 'Vedik Resort & Country Club',
-          category: '5-Star Mega Destination Resort',
-          location: 'Surat Outskirts, Gujarat 394185',
-          rating: 4.8,
-          totalReviews: 110,
-          startingPrice: 58000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
-            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800',
-            'https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800',
-          ],
-          description:
-              'Sprawling 10-acre luxury resort featuring 176 rooms, massive wedding celebration lawns, and large air-conditioned banquet halls.',
-          amenities: [
-            '10-Acre Resort Grounds',
-            '176 Guest Rooms',
-            'Massive Wedding Lawn',
-            'Mega Banquet Hall',
-          ],
-        ),
         DestinationVenue(
           id: 1405,
           name: 'Meraki Riverfront Resort & Lawns',
@@ -1944,13 +1161,13 @@ class DestinationModel {
           totalReviews: 92,
           startingPrice: 65000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJu_i3PaLeeOEneENF23jqTZJY0VKS02KgAG_eQNs7qA&s=10',
           galleryImages: [
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800',
-            'https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800',
-            'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTART97kzeJXbQwrRpKf5wGexqHKP7gGu5h8OOQ_5eQ-w&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWoK17mehLWItSSMPl21otmWgKl8PcvZTm07JexZR7bw&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm9GpeeEe0z_HY7XztfDNxJZ_heazu6Q-zlV5RBteGcA&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP9tVM3rCvkf48qej2JceHPE8P4PHhpHRx1iDX5UGsiQ&s',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_Wjl7uP14qo-Jgj5tgnugmINxvisoz-go9AermZnIAQ&s=10',
           ],
           description:
               'Ultra-modern riverfront resort featuring diamond-crystal mandap installations, floating banquet stages, and panoramic river views.',
@@ -1970,13 +1187,13 @@ class DestinationModel {
           totalReviews: 84,
           startingPrice: 52000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShawl2L8yrXf9c7hFPFjSWHD4tVPzEGnO2agrp12-QDg&s=10',
           galleryImages: [
-            'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-            'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-            'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800',
-            'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxDb8MkWrduTM9rwn9aSFaJbbqZK6KcAngh2-pMBfyzA&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_79NowHmybwYClygf-9ceaDZqUMxQWUHfIrDNSrjnMQ&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRG63TJkTIbYglfkf0NLFyhIcrQ_ucdk-384uHDyci-3w&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs8j1SIICvgRp5RDsZ-YQgg_UZHXeLXeCmjngpljO0FA&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXCsu1kvEYauFFxg7Gk4jEb5VZk8lIlyk01r8QqaXwHw&s=10',
           ],
           description:
               'Tranquil luxury resort offering serene garden wedding spaces, fine-dining banquets, and spacious guest suites.',
@@ -1996,13 +1213,13 @@ class DestinationModel {
           totalReviews: 76,
           startingPrice: 48000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfnlTRWk5MEQlaatSpuim3RnrmVSsijxmTWQr5BMnfXA&s=10',
           galleryImages: [
-            'https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800',
-            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800',
-            'https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=800',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3Vj09LQllAN6qjFFh40FHG0D7oMtAfX22webppuz5Vw&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3Vj09LQllAN6qjFFh40FHG0D7oMtAfX22webppuz5Vw&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToprbJ2EY34b94u0G_te1u9h_av77qU7kDkavVu3uQGg&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYd7at2q8mkIASH3aHM55Ab0K4TWKMxYiQ6gQmT_3ceQ&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeqjhqyLsgK4xVAYHGcsN4X2Fu5eWQ40Q2syUxi3W5lg&s=10',
           ],
           description:
               'Central 5-star hotel featuring modern celebration ballrooms, executive lounge, and international chef menus.',
@@ -2013,353 +1230,10 @@ class DestinationModel {
             'Spa Service',
           ],
         ),
-        DestinationVenue(
-          id: 1408,
-          name: 'The Grand Bhagwati Resort & Banquets',
-          category: 'Luxury Resort & Convention Hall',
-          location: 'Dumas Road, Magdalla, Surat 395007',
-          rating: 4.8,
-          totalReviews: 130,
-          startingPrice: 55000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-            'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800',
-          ],
-          description:
-              'Famous luxury resort & convention hall known for opulent Gujarati wedding feasts, royal chandeliers, and massive event grounds.',
-          amenities: [
-            'Opulent Convention Hall',
-            'Royal Gujarati Feast',
-            'Ample Parking',
-            'VIP Suites',
-          ],
-        ),
-        DestinationVenue(
-          id: 1409,
-          name: 'Vatika Garden & Banquets',
-          category: 'Riverfront Garden Resort',
-          location: 'Katargam, Tapi Riverfront, Surat 395004',
-          rating: 4.6,
-          totalReviews: 62,
-          startingPrice: 40000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
-            'https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800',
-            'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800',
-            'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800',
-          ],
-          description:
-              'Scenic riverfront garden venue near Weir-cum-Causeway with lush green lawns and glass banquet hall for evening receptions.',
-          amenities: [
-            'Riverfront Garden Lawn',
-            'Glass Banquet',
-            'Stage Decor',
-            'Buffet Dining',
-          ],
-        ),
-        DestinationVenue(
-          id: 1410,
-          name: 'Riverfront Celebration Lawns',
-          category: 'Open-Air Riverfront Venue',
-          location: 'Udhna, Tapi Riverfront, Surat 394210',
-          rating: 4.6,
-          totalReviews: 54,
-          startingPrice: 35000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800',
-            'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800',
-            'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-            'https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800',
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-          ],
-          description:
-              'Vast open-air riverfront lawns ideal for grand evening sangeet, fireworks, and live orchestra mandap setups.',
-          amenities: [
-            'Open-Air River Lawns',
-            'Firework Launch Pad',
-            'Live Orchestra Stage',
-            'Catering Setup',
-          ],
-        ),
       ];
-    } else if (locLower.contains('diu')) {
+    }  else if (locLower.contains('udaipur')) {
       return [
         DestinationVenue(
-          id: 1501,
-          name: 'Praveg Beach Resort, Nagoa Beach',
-          category: '5-Star Luxury Beach Resort',
-          location: 'Nagoa Beach Road, Diu, Gujarat Border 362520',
-          rating: 4.9,
-          totalReviews: 150,
-          startingPrice: 58000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?w=800',
-            'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800',
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
-          ],
-          description:
-              'Premier 5-star luxury beach resort on famous Nagoa Beach with direct sea access, palm grove wedding lawns for 400+ guests, and Portuguese-style chalets.',
-          amenities: [
-            'Nagoa Beach Access',
-            'Palm Grove Lawns',
-            'Poolside Barbecue',
-            'Portuguese Chalets',
-            'Spa & Wellness',
-          ],
-        ),
-        DestinationVenue(
-          id: 1502,
-          name: 'Praveg Beach Resort, Ghoghla Beach',
-          category: '5-Star Luxury Ocean Resort',
-          location: 'Ghoghla Beach, Diu Coast, Gujarat Border 362520',
-          rating: 4.9,
-          totalReviews: 125,
-          startingPrice: 55000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800',
-            'https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?w=800',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-          ],
-          description:
-              'Luxury beachfront resort on serene Blue Flag Ghoghla Beach featuring golden sand mandap lawns, private sun decks, and gourmet seafood banquet.',
-          amenities: [
-            'Ghoghla Blue Flag Beach',
-            'Golden Sand Mandap',
-            'Sun Deck Lounge',
-            'Seafood Banquet',
-          ],
-        ),
-        DestinationVenue(
-          id: 1503,
-          name: 'The Fern Seaside Resort, Nagoa Beach',
-          category: '4-Star Premium Beach Resort',
-          location: 'Nagoa Beach, Diu Coast, Gujarat Border 362520',
-          rating: 4.8,
-          totalReviews: 110,
-          startingPrice: 48000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-          ],
-          description:
-              'Tranquil 4-star eco-sensitive beach resort by The Fern featuring coconut palm lawns, ocean breeze banquets, and sea-view chalets.',
-          amenities: [
-            'Palm Grove Beach Lawns',
-            'Infinity Pool',
-            'Seaside Bar & Grill',
-            'Eco Chalets',
-          ],
-        ),
-        DestinationVenue(
-          id: 1504,
-          name: 'Radhika Beach Resort & Spa',
-          category: '4-Star Heritage Beach Resort',
-          location: 'Nagoa Beach, Diu Coast, Gujarat Border 362520',
-          rating: 4.8,
-          totalReviews: 95,
-          startingPrice: 42000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800',
-            'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-            'https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800',
-            'https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800',
-          ],
-          description:
-              'Iconic beach resort & spa with Portuguese colonial arches, coconut grove sangeet lawns, swimming pool, and seafood dining.',
-          amenities: [
-            'Portuguese Arches',
-            'Coconut Grove Lawn',
-            'Ayu Spa',
-            'Seafood Restaurant',
-          ],
-        ),
-        DestinationVenue(
-          id: 1505,
-          name: 'Gateway Diu (IHCL SeleQtions)',
-          category: '5-Star Heritage Luxury Hotel',
-          location: 'Fort Road, Near Diu Fort, Diu 362520',
-          rating: 4.9,
-          totalReviews: 105,
-          startingPrice: 65000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-          ],
-          description:
-              'High-end IHCL heritage luxury hotel near historic Diu Fort offering Portuguese fortress architecture, sea-facing terraces, and imperial banquets.',
-          amenities: [
-            'Diu Fort View Terrace',
-            'Portuguese Courtyard',
-            'IHCL Gourmet Dining',
-            'Luxury Suites',
-          ],
-        ),
-        DestinationVenue(
-          id: 1506,
-          name: 'Kostamar Beach Resort',
-          category: '4-Star Luxury Beach Hotel',
-          location: '40m from Nagoa Beach, Diu 362520',
-          rating: 4.7,
-          totalReviews: 82,
-          startingPrice: 38000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
-            'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800',
-            'https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?w=800',
-            'https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800',
-            'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800',
-          ],
-          description:
-              'Contemporary 4-star luxury resort located 40 meters from Nagoa Beach with lavish sea-facing rooms, rooftop dining deck, and cocktail lounge.',
-          amenities: [
-            '40m Nagoa Beach Walk',
-            'Rooftop Dining Deck',
-            'Cocktail Lounge',
-            'Free Wifi',
-          ],
-        ),
-        DestinationVenue(
-          id: 1507,
-          name: 'The Fort House, Diu',
-          category: 'Boutique Heritage Resort',
-          location: 'Fort Rampart Road, Near Diu Lighthouse 362520',
-          rating: 4.8,
-          totalReviews: 70,
-          startingPrice: 50000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800',
-            'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-            'https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800',
-            'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800',
-            'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800',
-          ],
-          description:
-              'Boutique heritage luxury hotel overlooking historic Diu Fort and Portuguese sea ramparts with intimate cliffside mandap decks.',
-          amenities: [
-            'Cliffside Sea View Deck',
-            'Fort Rampart View',
-            'Boutique Suites',
-            'Fine Dining',
-          ],
-        ),
-        DestinationVenue(
-          id: 1508,
-          name: 'Rass Residency & Beach Resort',
-          category: 'Coastal Beach Resort',
-          location: 'Jalandhar Beach Road, Diu 362520',
-          rating: 4.6,
-          totalReviews: 58,
-          startingPrice: 32000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-            'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800',
-          ],
-          description:
-              'Modern coastal resort on Jalandhar Beach with open-air sea view terraces, Portuguese-themed sangeet decor, and buffet hall.',
-          amenities: [
-            'Jalandhar Beach Terrace',
-            'Portuguese Sangeet Stage',
-            'Multi-Cuisine Buffet',
-            'Valet Parking',
-          ],
-        ),
-        DestinationVenue(
-          id: 1509,
-          name: 'Diu Sunset Beach Resort',
-          category: 'Coastal Sunset Resort',
-          location: 'Chakratirth Beach & Sunset Point, Diu 362520',
-          rating: 4.6,
-          totalReviews: 52,
-          startingPrice: 30000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800',
-            'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-          ],
-          description:
-              'Scenic resort near Chakratirth Beach & Sunset Point featuring sunset lawn decks and beachside banquet halls for evening vows.',
-          amenities: [
-            'Chakratirth Sunset Lawn',
-            'Beachside Banquet',
-            'Cocktail Terrace',
-            'Free Parking',
-          ],
-        ),
-        DestinationVenue(
-          id: 1510,
-          name: 'Hotel Kohinoor & Water Park Resort',
-          category: 'Heritage Resort & Banquets',
-          location: 'Fofrara, Nagoa Beach Rd, Diu 362520',
-          rating: 4.6,
-          totalReviews: 64,
-          startingPrice: 28000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
-            'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800',
-          ],
-          description:
-              'Spacious resort with Portuguese courtyard lawns, swimming pool deck, and multi-cuisine catering for residential wedding parties.',
-          amenities: [
-            'Portuguese Courtyard',
-            'Swimming Pool Deck',
-            'Water Park Access',
-            'Resort Rooms',
-          ],
-        ),
-      ];
-    } else if (locLower.contains('udaipur')) {
-      return [
-        DestinationVenue(
-          //aya thi apel che prajval
           id: 101,
           name: 'The Oberoi Udaivilas, Udaipur',
           category: '5-Star Luxury Resort',
@@ -2368,13 +1242,13 @@ class DestinationModel {
           totalReviews: 240,
           startingPrice: 160000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZdLg8gf0s7BfEz6tTVYlp5Oba_Xb0h64cJJ960MgObA&s=10',
           galleryImages: [
-            'https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?w=800',
-            'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQv6Vmw37Mk1cy-FQCP3upY0d4sNtyqJIwkwjHhzkepxA&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCB1_CO7jpeBjnR0a35ghxW87ogqQAuF7hdGdrZ817cw&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWe-G8Ts7n4qBoH5DilRKQlmDMv2ukGcOXna52RW6Byw&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHi3LZloSwL9r8xQgYSYMOzTdx2_hRiaHgG_gIlRQ2gQ&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTp-k-0774yDxhkLgyzvTVFVDbvBYO4sbLomZ0zWdIQiw&s=10',
           ],
           description:
               'Ranked among the top luxury resorts globally, featuring royal Mewari domes, reflection pools, lakeside mandap lawns, and boat arrival dock for couples.',
@@ -2395,13 +1269,13 @@ class DestinationModel {
           totalReviews: 215,
           startingPrice: 180000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQdtO5yOrgEBgitvYi_3TJF3gEF2_WV5SdskDHGe0Aiw&s=10',
           galleryImages: [
-            'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-            'https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?w=800',
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR61RP49XDdvc161zseM9Y0jxOvyWnB_V7T8MYEeY4pNw&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOQKi9rj4-gsHFjhxdnCXFZTa3_Kqr0ktL4wQIDz6nIA&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlrvRQK2QzcTkd_SWhmaAr61eDDOWd97JnhrsiKllkoQ&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEjBs4BaKsXOz9JmlL7yCOQ53k1heTG56T1JGHO2P5CA&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuSZt-p9qb95i9JjUKUVQMHgwVEm9aUvgmYyXe0jI3xw&s=10',
           ],
           description:
               'The iconic 18th-century white marble floating palace in the middle of Lake Pichola offering royal heritage courtyards and fireworks over water.',
@@ -2421,13 +1295,13 @@ class DestinationModel {
           totalReviews: 195,
           startingPrice: 145000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpmh8MWdosAd0wRPOxoCDlEAfcxQ42pHmLZx32rOQuRg&s',
           galleryImages: [
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?w=800',
-            'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBpmJpvKQD_k4oJnPDBwF1OSdaQEU-cd0fSpSkShaxVQ&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaHW-c8ybXHPZcVD-Vob2xg_wcGzrE_1soMu6eueyqXA&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMWwRTc8fKeY_CblEkqyLiwkez40OxSOKiYOjgRJICQg&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT73jXbLFmroXyfNRHPcXxo6QiwxqH6X9FzizNzpttdSw&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0nHk9ZYer3FzGzUwCREAcTdiiS31-y3S9ecYbAVMOng&s=10',
           ],
           description:
               'Ultra-luxury lakefront palace resort boasting royal Mewar architecture, crystal chandelier ballrooms, infinity pool, and lakeside sangeet terrace.',
@@ -2447,13 +1321,13 @@ class DestinationModel {
           totalReviews: 180,
           startingPrice: 150000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrbZEYzFcmShhh7WqW5h4AMiAugxTlGfcxUG9TAP20EQ&s=10',
           galleryImages: [
-            'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800',
-            'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-            'https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?w=800',
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUnH7xeGRJ8fgNKqFSXZM-goLsAAMmREKSRTGbli2CUQ&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSE1BbsDhiVH8iZD1AafShUeOZZZtlQN9PV7UCYgnjkWA&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYempznXYc4KEEEtq7FI0oyLFKntJwYTU4nOeN07zMJg&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuefS2n3rsKfpDxl6y4QuOsYBgQ2N_-T0fdsSfcRYFWA&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaRo5CxU_8q-ILtU4AcOEIzbZLhfyAku8c1CSGHDUXuQ&s=10',
           ],
           description:
               'Historic 17th-century marble palace on an island in Lake Pichola, famous for celebrity weddings, royal elephant statues, and evening illuminations.',
@@ -2465,318 +1339,6 @@ class DestinationModel {
           ],
         ),
         DestinationVenue(
-          id: 105,
-          name: 'Raffles Udaipur',
-          category: '5-Star Private Island Resort',
-          location: 'Udai Sagar Lake, Udaipur',
-          rating: 4.9,
-          totalReviews: 140,
-          startingPrice: 135000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800',
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
-          ],
-          description:
-              'Exclusive luxury resort situated on a private island on Udai Sagar Lake, featuring European-Mewari fusion architecture and grand glasshouse banquets.',
-          amenities: [
-            'Private Island Lawns',
-            'Glasshouse Ballroom',
-            'Sunset Boat Ride',
-            'Butler Concierge',
-          ],
-        ),
-        DestinationVenue(
-          id: 106,
-          name: 'Taj Aravali Resort & Spa, Udaipur',
-          category: '5-Star Mountain Resort',
-          location: 'Kodiyat Road, Aravali Foothills, Udaipur',
-          rating: 4.8,
-          totalReviews: 165,
-          startingPrice: 95000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800',
-            'https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?w=800',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
-          ],
-          description:
-              'Sprawling 27-acre luxury mountain resort surrounded by the rugged Aravali hills, offering high-capacity amphitheater lawns and glass banquet halls.',
-          amenities: [
-            'Aravali Foothill Lawns',
-            'Amphitheater Sangeet',
-            'Grand Ballroom',
-            'Luxury Cottages',
-          ],
-        ),
-        DestinationVenue(
-          id: 107,
-          name: 'Ananta Resort & Spa, Udaipur',
-          category: '5-Star Luxury Villa Resort',
-          location: 'Kodiyat Main Road, Udaipur',
-          rating: 4.8,
-          totalReviews: 210,
-          startingPrice: 85000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?w=800',
-            'https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-          ],
-          description:
-              'Sprawled across 75 acres of lush greenery, featuring Balinese-inspired luxury villas, open-air hilltop mandaps, and giant sangeet lawns for 1000+ guests.',
-          amenities: [
-            '75-Acre Hilltop Estate',
-            'Open Air Amphitheater',
-            'Balinese Villas',
-            'Golf Cart Shuttle',
-          ],
-        ),
-        DestinationVenue(
-          id: 108,
-          name: 'Fateh Garh Heritage Resort, Udaipur',
-          category: 'Heritage Hilltop Palace',
-          location: 'Sisarma, Kelwa Parikrama, Udaipur',
-          rating: 4.8,
-          totalReviews: 130,
-          startingPrice: 90000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1477587458883-47145ed94245?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1477587458883-47145ed94245?w=800',
-            'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-            'https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?w=800',
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-          ],
-          description:
-              'Perched high on a hill overlooking Udaipur city and lakes, rebuilt using historic stone carvings and heritage zero-waste architecture.',
-          amenities: [
-            '360 Hilltop View Lawn',
-            'Heritage Poolside Deck',
-            'Vintage Car Museum',
-            'Sunset Terrace',
-          ],
-        ),
-        DestinationVenue(
-          id: 109,
-          name: 'Aurika, Udaipur by Lemon Tree Hotels',
-          category: '5-Star Hilltop Luxury Hotel',
-          location: 'Haridas Ji Ki Magri, Udaipur',
-          rating: 4.9,
-          totalReviews: 155,
-          startingPrice: 105000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-          ],
-          description:
-              'Majestic hilltop palace hotel spread across 5 acres with ornate courtyards, grand ballroom, and sweeping views of Pichola & Fateh Sagar lakes.',
-          amenities: [
-            'Sweeping Lake View Lawn',
-            'Ornate Courtyard',
-            'Grand Ballroom',
-            'Spa & Wellness',
-          ],
-        ),
-        DestinationVenue(
-          id: 110,
-          name: 'The Lalit Laxmi Vilas Palace, Udaipur',
-          category: 'Royal Heritage Palace Hotel',
-          location: 'Fateh Sagar Lake, Udaipur',
-          rating: 4.8,
-          totalReviews: 175,
-          startingPrice: 98000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=800',
-            'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-            'https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?w=800',
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-          ],
-          description:
-              'Historic 1911 palace built by Maharana Fateh Singh, sitting on a hilltop overlooking Fateh Sagar Lake with traditional Royal Bagpiper welcome.',
-          amenities: [
-            'Fateh Sagar Lake Lawn',
-            'Royal Bagpiper Welcome',
-            'Heritage Suite Wing',
-            'Puppet Show Deck',
-          ],
-        ),
-        DestinationVenue(
-          id: 111,
-          name: 'RAAS Devigarh, Udaipur',
-          category: '18th-Century Fort Palace',
-          location: 'Delwara, NH 8, Near Udaipur',
-          rating: 4.9,
-          totalReviews: 145,
-          startingPrice: 125000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?w=800',
-            'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-          ],
-          description:
-              'A spectacular 18th-century palace fort in the Aravali hills featuring modern luxury suites, mirror courtyard, and intimate royal mandaps.',
-          amenities: [
-            '18th-Century Palace Fort',
-            'Sheesh Mahal Courtyard',
-            'Rooftop Stargazing Lawn',
-            'Spa by L\'Occitane',
-          ],
-        ),
-        DestinationVenue(
-          id: 112,
-          name: 'Trident Hotel, Udaipur',
-          category: '5-Star Lakefront Resort',
-          location: 'Haridas Ji Ki Magri, Udaipur',
-          rating: 4.8,
-          totalReviews: 190,
-          startingPrice: 80000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800',
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-          ],
-          description:
-              'Spanning 43 acres of manicured gardens on the banks of Lake Pichola, offering classic Rajasthani hospitality and lush banquet lawns.',
-          amenities: [
-            '43-Acre Garden Lawns',
-            'Lakeview Poolside',
-            'Bada Mahal Banquets',
-            'Kids Activity Club',
-          ],
-        ),
-        DestinationVenue(
-          id: 113,
-          name: 'Radisson Blu Udaipur Palace Resort & Spa',
-          category: '5-Star Luxury Resort',
-          location: 'Fateh Sagar Lake, Udaipur',
-          rating: 4.8,
-          totalReviews: 185,
-          startingPrice: 92000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?w=800',
-            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-          ],
-          description:
-              'Overlooking Fateh Sagar Lake with a grand two-tier outdoor pool, high-tech indoor ballrooms, and rooftop cocktail decks.',
-          amenities: [
-            'Two-Tier Pool Deck',
-            'Fateh Sagar View Lawns',
-            'Fateh Ballroom',
-            'Rooftop Lounge',
-          ],
-        ),
-        DestinationVenue(
-          id: 114,
-          name: 'Chundavanam Heritage Resort, Udaipur',
-          category: 'Royal Heritage Resort',
-          location: 'Chundavanam Enclave, Udaipur',
-          rating: 4.7,
-          totalReviews: 110,
-          startingPrice: 65000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=800',
-            'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800',
-            'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800',
-          ],
-          description:
-              'Authentic royal Mewari architecture with carved stone pillars, central jharokhas, and intimate garden mandap setups.',
-          amenities: [
-            'Carved Jharokha Stage',
-            'Mewari Dining Hall',
-            'Courtyard Mandap',
-            'Folk Dance Stage',
-          ],
-        ),
-        DestinationVenue(
-          id: 115,
-          name: 'Bhairav Garh Resort & Spa, Udaipur',
-          category: 'Hilltop Luxury Resort',
-          location: 'Chitrakoot Nagar, Maharana Pratap Khel Gaon, Udaipur',
-          rating: 4.7,
-          totalReviews: 125,
-          startingPrice: 70000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1595815771614-ade9d652a65d?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1595815771614-ade9d652a65d?w=800',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-          ],
-          description:
-              'Perched on the highest hill of Udaipur offering panoramic city skyline views, infinity pool mandap, and grand banquet lawns.',
-          amenities: [
-            'Panoramic City Skyline Lawn',
-            'Infinity Pool Mandap',
-            'Grand Banquet Hall',
-            'Rooftop Sangeet',
-          ],
-        ),
-        DestinationVenue(
-          id: 116,
-          name: 'Ramada Udaipur Resort & Spa',
-          category: '5-Star Heritage Style Resort',
-          location: 'Rampura, Rampura Circle, Udaipur',
-          rating: 4.8,
-          totalReviews: 160,
-          startingPrice: 88000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=800',
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800',
-            'https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800',
-            'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800',
-          ],
-          description:
-              'Built with traditional Tekri work stone masonry, featuring central courtyards, peacock garden lawns, and poolside sangeet stages.',
-          amenities: [
-            'Tekri Stone Masonry',
-            'Peacock Garden Lawns',
-            'Poolside Sangeet Stage',
-            'Ayurvedic Spa',
-          ],
-        ),
-        DestinationVenue(
           id: 117,
           name: 'The Royal Retreat Resort & Spa, Udaipur',
           category: 'Luxury Boutique Resort',
@@ -2785,13 +1347,13 @@ class DestinationModel {
           totalReviews: 135,
           startingPrice: 75000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIIe9n6Mb_5zeYBvruUXN2_ezna41P5o_Ce9rCVy9vPQ&s=10',
           galleryImages: [
-            'https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=800',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREdZ08m1aKsFibG4rTilCFnV7SvG3N5EGnziDhPnFMJw&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmy6921uaLtMi8uN5cn__SSHSNg9bDuKlT9SPEzjxq-g&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmCYCSTlxiF8yX8POb8cNaJqtlzPxQ1t5oIjtzfRTYCA&s=10  ',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXjj3tf_WBaKxtvdZn0gNnPPiW8UtQYhZnD63DoAwYmg&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPGTb-eeyJn_TffprlRs8lQcnpimTUyMJdA7dTKLWBAA&s=10',
           ],
           description:
               'Lush boutique resort surrounded by Sajjangarh monsoon palace sanctuary, filled with rare antiques, sculptures, and forest lawns.',
@@ -2800,214 +1362,6 @@ class DestinationModel {
             'Antique Art Decor',
             'Forest Garden Lawns',
             'Poolside Mandap',
-          ],
-        ),
-        DestinationVenue(
-          id: 118,
-          name: 'Hotel Lakend, Udaipur',
-          category: '4-Star Waterfront Luxury Hotel',
-          location: 'Alka Puri, Fateh Sagar Lake, Udaipur',
-          rating: 4.8,
-          totalReviews: 170,
-          startingPrice: 78000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800',
-            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800',
-            'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
-            'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800',
-          ],
-          description:
-              'Directly situated on the shores of Fateh Sagar Lake, offering water-facing wedding lawns, glass dining pavilions, and sunset sangeets.',
-          amenities: [
-            'Direct Lake Shore Lawn',
-            'Waterfront Mandap',
-            'Glass Dining Pavilion',
-            'Sunset Cocktail Deck',
-          ],
-        ),
-        DestinationVenue(
-          id: 119,
-          name: 'Labh Garh Palace Resort, Udaipur',
-          category: 'Grand Palace Resort & Convention',
-          location: 'Cheetak Circle, Cheerwa Ghat, Udaipur',
-          rating: 4.7,
-          totalReviews: 140,
-          startingPrice: 68000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-            'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800',
-            'https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800',
-          ],
-          description:
-              'Sprawling palace resort surrounded by green valleys with dual swimming pools, massive sangeet grounds, and luxury guest wings.',
-          amenities: [
-            'Dual Swimming Pools',
-            '1500 Guest Lawn',
-            'Palace Ballroom',
-            'Fireworks Deck',
-          ],
-        ),
-        DestinationVenue(
-          id: 120,
-          name: 'Fateh Prakash Palace (Durbar Hall), Udaipur',
-          category: 'City Palace Complex Venue',
-          location: 'The City Palace Complex, Lake Pichola, Udaipur',
-          rating: 5.0,
-          totalReviews: 220,
-          startingPrice: 170000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?w=800',
-            'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-          ],
-          description:
-              'Exclusive royal venue inside the City Palace complex, home to the historic Durbar Hall with giant crystal chandeliers and velvet thrones.',
-          amenities: [
-            'Historic Durbar Hall',
-            '1000kg Crystal Chandelier',
-            'City Palace Access',
-            'Royal Throne Stage',
-          ],
-        ),
-        DestinationVenue(
-          id: 121,
-          name: 'Zenana Mahal, City Palace, Udaipur',
-          category: 'Royal Heritage Courtyard',
-          location: 'The City Palace Complex, Udaipur',
-          rating: 5.0,
-          totalReviews: 200,
-          startingPrice: 175000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-            'https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?w=800',
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-          ],
-          description:
-              'The historic 16th-century Queen\'s Palace courtyard inside the City Palace, lit up by thousands of candles and floral mandap arches.',
-          amenities: [
-            '16th Century Queen Palace',
-            'Candlelit Courtyard',
-            'Royal Shehnai Stage',
-            'Mewari Banquet',
-          ],
-        ),
-        DestinationVenue(
-          id: 122,
-          name: 'Shiv Niwas Palace, Udaipur',
-          category: 'Crescent Heritage Palace Hotel',
-          location: 'The City Palace Complex, Udaipur',
-          rating: 4.9,
-          totalReviews: 190,
-          startingPrice: 130000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-            'https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?w=800',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-          ],
-          description:
-              'Crescent-shaped heritage palace built in the early 20th century by Maharana Fateh Singh, featuring marble pool courtyards and royal suites.',
-          amenities: [
-            'Crescent Marble Pool Lawn',
-            'Heritage Suites',
-            'Royal Courtyard Sangeet',
-            'Butler Service',
-          ],
-        ),
-        DestinationVenue(
-          id: 123,
-          name: 'Spectrum Resort Spa & Convention, Udaipur',
-          category: 'Sprawling Convention Resort',
-          location: 'NH 8, Gram Balicha, Udaipur',
-          rating: 4.6,
-          totalReviews: 105,
-          startingPrice: 58000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
-          ],
-          description:
-              'Large-scale destination resort with massive wedding convention halls, manicured palm lawns, and budget-friendly luxury suites.',
-          amenities: [
-            'Convention Hall for 2000',
-            'Palm Tree Lawns',
-            'Poolside Deck',
-            'Valet Parking',
-          ],
-        ),
-        DestinationVenue(
-          id: 124,
-          name: 'TatSaraasa Resort & Spa, Udaipur',
-          category: 'Lakeside Boutique Resort',
-          location: 'Lakhawali Lake Shore, Udaipur',
-          rating: 4.8,
-          totalReviews: 115,
-          startingPrice: 72000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?w=800',
-            'https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-          ],
-          description:
-              'Peaceful boutique resort on the secluded Lakhawali Lake, offering tranquil sunset mandap lawns and organic farm-to-table dining.',
-          amenities: [
-            'Lakhawali Lake View',
-            'Sunset Mandap Lawn',
-            'Organic Farm Kitchen',
-            'Private Jacuzzis',
-          ],
-        ),
-        DestinationVenue(
-          id: 125,
-          name: 'Viveda Wellness & Luxury Resort, Udaipur',
-          category: 'Luxury Eco Resort',
-          location: 'Badi Lake Enclave, Udaipur',
-          rating: 4.8,
-          totalReviews: 95,
-          startingPrice: 82000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800',
-            'https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?w=800',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
-            'https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
-          ],
-          description:
-              'Ultra-modern eco-wellness resort surrounded by mountain peaks and glass mandap pavilions for serene destination weddings.',
-          amenities: [
-            'Glass Mandap Pavilion',
-            'Mountain Peak Views',
-            'Sattvik & Gourmet Menu',
-            'Ayurvedic Spa',
           ],
         ),
       ];
@@ -3022,13 +1376,13 @@ class DestinationModel {
           totalReviews: 7700,
           startingPrice: 95000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlNIHCsUcY8WD697kr9nHXfLDKbNxE124st0zjxHzAAg&s=10',
           galleryImages: [
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1000',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=1000',
-            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=1000',
-            'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1000',
-            'https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1000',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXQ92223IKmw28whpwrRvuYc4jh9l4BvFw7_wzXFHhEQ&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2ov4DXbC6DyTq3Nx9A_b5hSHfYWC67i_c7MVLxKBfHQ&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmvtGef8AEc66fuutaNBWEz0jxZ8ep1QtTLwXM3QgnjQ&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXIkqOE8gDomII5YEeNiMOTuhdBdEJ-P6Op0fp0-3H2g&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuKYSlL0HSI3BEzA0pp23eWIdltMMw08YCRbA8RVgyUQ&s=10',
           ],
           description:
               'Traditional Haveli-style luxury architecture inspired by royal Rajasthani stepwells, courtyard gardens, and regal banquet halls.',
@@ -3048,13 +1402,13 @@ class DestinationModel {
           totalReviews: 8138,
           startingPrice: 135000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVA1MUNaXiOt1i8KMZP2lJsaMLZ7qMsPqax5RZgpWCew&s=10',
           galleryImages: [
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=1000',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1000',
-            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=1000',
-            'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1000',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1000',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrBhdzMja6nRISmsoR0dxs2h8UXl1rZXGX_Wq1emfFrg&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3mVR_9VdvCniHzRdqawSX6Wk51O00LxjLG9NebIUl7g&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN0kzoFVjxxr2YyLifkX2Ybf3Fo71PTzb6edIZ_yOWxw&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6dFxoGus7CysNYnsO9e5GGceDxTTGHlw6ivcKFpIweA&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdKgG4bHLy1Wj2tNYQWwTVBp9THXRwT6s9psw_mmsijw&s=10',
           ],
           description:
               'Former residence of the Maharaja of Jaipur, featuring 47 acres of manicured Mughal gardens, historic regal suites, and iconic royal mandap lawns.',
@@ -3074,13 +1428,13 @@ class DestinationModel {
           totalReviews: 2436,
           startingPrice: 90000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7tGmTQcZYNtk2NlvtSUw3CcJMPIsmUJp4yIiM2Ijobg&s=10',
           galleryImages: [
-            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=1000',
-            'https://images.unsplash.com/photo-1568084680786-a84f91d1153c?w=1000',
-            'https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1000',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1000',
-            'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1000',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2eJGuCTN1J77tsMzMXVTJXtsQvdAyv049AmpQ4JGXUA&s=10  ',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyURj6ZSjCaA6H3Qhp33uVY-Sr-4VaLP8wMs_3lFw16Q&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFOZbGi5_GRwM0mLSmbHUvWj3i_5130XdgHBExnHpHuA&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwreaC25kKhluXjQIbVW_wzqDFKy9Ls8FWR4jd2RXFHQ&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsyxv6wdWpwbUXQ-VS81FyClvGF9nwScIHH5xJHVhUmg&s=10',
           ],
           description:
               'Avant-garde jewel-themed luxury palace resort set against the Aravalli hills, featuring geometric mirror maze courtyards and open sky mandaps.',
@@ -3100,13 +1454,13 @@ class DestinationModel {
           totalReviews: 3120,
           startingPrice: 75000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtDDah5CRpgAEYVzjdTxeVuKTyiAq4O-qHMDv3TrVkbA&s=10',
           galleryImages: [
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1000',
-            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=1000',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1000',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=1000',
-            'https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1000',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoz6OV6OkqIEACSeUK_exSVFRHqY_KkiFPPpe8W_8Wag&s',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7Cwb-cH_KD_bchm9m7lrGOslWUpAYz83tsVzLxzTVlA&s',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwDq3BdeDZ4EOpWX_JP0Kjq_ekbrlouSOjGFmVcwTScw&s',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfNXEQ6Dc1BVRjs7WptGPtavVlovHI9dPr0dbofNWxsw&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQH05iA02g3XRH36ObQA4aigsQ2pzA_wvNQgL3uZUnC4w&s',
           ],
           description:
               'Rooftop plunge pool hotel featuring lavish crystal ballrooms and manicured cocktail lawns near central Pink City.',
@@ -3126,13 +1480,13 @@ class DestinationModel {
           totalReviews: 3450,
           startingPrice: 120000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1568084680786-a84f91d1153c?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1zOBnOwJ8kSmKzLKaR5qh9O6CKmpZCdg652fjAxWeFg&s=10',
           galleryImages: [
-            'https://images.unsplash.com/photo-1568084680786-a84f91d1153c?w=1000',
-            'https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1000',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=1000',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1000',
-            'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1000',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnUOFS0sPDS8l_oPB3FwgBFYGJokMy6i9fAQwXSzZ0tA&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpKiYnxvpeUiwonlgCEhvP7feDdahh_gHdO8lCGfkp3g&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKMuEpVSf9V6LnLEFiadPV7V66OZpBG5iGt3QhZUSkGQ&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYopeQkmjmcSK1j81HA2C6E0_M8fSdwIoalMFtCRpq6Q&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxLSeIxSSCiZuvKIJSfaheAyLIYgHqVPI0CLUCLgXQmw&s=10',
           ],
           description:
               '32-acre fort-style luxury resort featuring private pool villas, royal tented canopies, and 280-year-old Shiva temple courtyards.',
@@ -3152,13 +1506,13 @@ class DestinationModel {
           totalReviews: 1850,
           startingPrice: 110000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBiLmOlsJzKYo4i8fnmsASVUAwRPJzkZtg90wOB30QZw&s=10',
           galleryImages: [
-            'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1000',
-            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=1000',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1000',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=1000',
-            'https://images.unsplash.com/photo-1568084680786-a84f91d1153c?w=1000',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2hqaq0oaXmnmf44ccXM1h_39ON1csutYAq9vuKBMocA&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_StA_-CKWN8Ehpmu-ZXG_9EWvaA__Wm00mLBS3tbkFw&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUMCZiBuTdEe3nuXn42QYPHZmZqn3hyv5nMdbm3krwLg&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJbFRAmzwUhoT3ywlpK6JxfysM9wnXWCEyWvjfrAeYvQ&s',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUdwL2AmxWLnVzYFHpQmIr5frf_TdFjUOft7_fqXxVCw&s=10',
           ],
           description:
               'Restored 1727 AD royal palace featuring museum suites, crystal chandeliers, gold leaf courtyards, and royal Darbar halls.',
@@ -3169,111 +1523,7 @@ class DestinationModel {
             'Royal Charbagh Garden',
           ],
         ),
-        DestinationVenue(
-          id: 207,
-          name: 'Sawai Man Mahal',
-          category: 'Heritage Luxury Palace',
-          location: 'Bhawani Singh Road, Jaipur, Rajasthan',
-          rating: 4.9,
-          totalReviews: 920,
-          startingPrice: 125000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1477587458883-47145ed94245?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1477587458883-47145ed94245?w=1000',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=1000',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1000',
-            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=1000',
-            'https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1000',
-          ],
-          description:
-              'Tribute to Maharaja Sawai Man Singh II featuring regal Rajput suites, private plunged courtyards, and grand heritage wedding lawns.',
-          amenities: [
-            'Regal Rajput Lawns',
-            'Private Plunge Pool Suites',
-            'Taj Culinary Dining',
-            'Royal Marwari Welcome',
-          ],
-        ),
-        DestinationVenue(
-          id: 208,
-          name: 'Buena Vista Luxury Resort',
-          category: '5-Star Villa Resort & Spa',
-          location: 'Delhi-Jaipur Highway, Jaipur, Rajasthan',
-          rating: 4.7,
-          totalReviews: 1420,
-          startingPrice: 85000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1000',
-            'https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1000',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1000',
-            'https://images.unsplash.com/photo-1568084680786-a84f91d1153c?w=1000',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=1000',
-          ],
-          description:
-              'French-inspired luxury villa resort surrounded by Aravalli hills, featuring private pool garden villas and scenic wedding grounds.',
-          amenities: [
-            'Private Garden Villas',
-            'Aravalli Hill Backdrops',
-            'French & Indian Gastronomy',
-            'Luxury Wellness Spa',
-          ],
-        ),
-        DestinationVenue(
-          id: 209,
-          name: 'Anantara Jewel Bagh Jaipur Hotel',
-          category: '5-Star Luxury Palace Resort',
-          location: 'Kukas, Jaipur, Rajasthan',
-          rating: 4.8,
-          totalReviews: 880,
-          startingPrice: 95000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=1000',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1000',
-            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=1000',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=1000',
-            'https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1000',
-          ],
-          description:
-              'Opulent palace resort surrounded by jewel gardens, regal water fountains, and expansive sangeet lawns.',
-          amenities: [
-            'Jewel Garden Lawns',
-            'Fountain Courtyard Mandap',
-            'Anantara Signature Spa',
-            'Royal Banquet Halls',
-          ],
-        ),
-        DestinationVenue(
-          id: 210,
-          name: 'Mementos By ITC Hotels Jaipur',
-          category: '5-Star Luxury Resort',
-          location: 'Delhi-Jaipur Expressway, Kukas, Jaipur',
-          rating: 4.8,
-          totalReviews: 640,
-          startingPrice: 98000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=1000',
-            'https://images.unsplash.com/photo-1568084680786-a84f91d1153c?w=1000',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1000',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=1000',
-            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=1000',
-          ],
-          description:
-              'Sprawling luxury resort with private villa clusters, serene water bodies, and colossal wedding lawns for mega celebrations.',
-          amenities: [
-            'Private Villa Clusters',
-            'Water Body Courtyards',
-            'ITC Culinary Excellence',
-            'Grand Amphitheatre Lawn',
-          ],
-        ),
-      ]; // aya sudhi prajval
+      ];
     } else if (locLower.contains('jodhpur')) {
       return [
         DestinationVenue(
@@ -3285,13 +1535,13 @@ class DestinationModel {
           totalReviews: 4850,
           startingPrice: 150000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWFVt3eYdV7gqMS041ZAUmGeygi8nXQXOArZUZOeZsMQ&s=10',
           galleryImages: [
-            'https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?w=1000',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=1000',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1000',
-            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=1000',
-            'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1000',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR8CBOFpNCAndnQUWYxihK5EgOVxqa50Uclwq-Ipoa3g&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0GxqEZISWAKHoWUz_Cz746X4I4sLxNO2S-rIpBupZaw&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc6kWJX_ETABRPqH2SyEagpRMYCKbHADfmdijXhhTj9g&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVtf_d1qDY2x2PSgTM6-gHYAGimMeQFZKYTDjm1BpT-Q&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQp6y4Hophlk1bGc2zljRzbowrKU7SvV9dit2KVfBJunQ&s=10',
           ],
           description:
               'One of the world’s largest private royal residences, set across 26 acres of manicured gardens with Baradari mandap lawns.',
@@ -3311,13 +1561,13 @@ class DestinationModel {
           totalReviews: 2150,
           startingPrice: 110000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7mGuq0veXfRdFpeF0B0KzG7hl_PR_Z87wf54dWdP-_w&s=10',
           galleryImages: [
-            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=1000',
-            'https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?w=1000',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=1000',
-            'https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1000',
-            'https://images.unsplash.com/photo-1568084680786-a84f91d1153c?w=1000',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRw3YmEyedaEYzTJbL2yOY0D8kpbMa9wVjkcgAq7QkZ3Q&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlB2srMXaD77BjoOf--gMqjDF1aFDjuQ1juetR8co0EA&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK4woCGOeoB1bT-0erE8qkhIIkHxBlWsiBvKoVma4DAw&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLaigVmUqhZ-OR_GYU3jZle-YHCRv_7FIaxricb4PjeQ&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZxoF_CfGVAGPcjytPLdRpvt-eHhivnyMVDHP9RAFfEg&s=10',
           ],
           description:
               'Luxury boutique 18th-century haveli resort with uninterrupted direct views of Mehrangarh Fort towering above the pool courtyards.',
@@ -3337,13 +1587,13 @@ class DestinationModel {
           totalReviews: 1890,
           startingPrice: 92000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjiz_JT64EbfGpsXudvRtGFvi5mPBDY_0XkfGAZKGjnw&s=10',
           galleryImages: [
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=1000',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1000',
-            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=1000',
-            'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1000',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1000',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxNFHkvhjwzYYAg9AHqhRhnlQXWUOdwzI-hYnRfBlm-w&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQriPKM1EwLWnUJOTcGeDnAQx2fUEFE2bG1P-r1FClSaQ&s',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPsNas-bRiAkPSsUf1jWD5wr1P9JAO0Fi_paB3MwCdLyRLOBp7F6odZaE&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdr0mtvuR_fphWseDwl3A4dhbPznvQ09z8r25p-q6TRA&s',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSydty3aGmVtH7RCi2n2L8T6Iw_3x5LLlBS0yzhmqD1pQ&s=10',
           ],
           description:
               'Historical ancestral home of Jodhpur royalty featuring royal Marwari suites, stone courtyards, and traditional folk sangeet arenas.',
@@ -3363,13 +1613,13 @@ class DestinationModel {
           totalReviews: 1420,
           startingPrice: 88000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXbjeOZQFMQP98bFnoKEof2Xu3ZmkrNdH4FUF2Sk8yNg&s=10',
           galleryImages: [
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1000',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=1000',
-            'https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1000',
-            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=1000',
-            'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=1000',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-fUI4ZCzrP9gbLCV2BJ748FFZs9TdDZyYJ7GmqmIVmA&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQj800j9Y1CdJsiesu3PxT8uZpojMLhRUfFP3XC8msnBw&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtTjOFkqs2YpPdoN1NXN5ZtqdwuCtdgA3bumbannx94g&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf2X2fpKDmitQGRxnhbBTfxpIgR3Kx08Gq0Wy7Vo4gwg&s',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlllUZkjt7f5IxVZTRzfn11sQC3uDRFp_m2bYcEE6Jig&s=10',
           ],
           description:
               'Picturesque 17th-century red sandstone lake palace set amidst 60 acres of private pomegranate and lime orchards.',
@@ -3389,13 +1639,13 @@ class DestinationModel {
           totalReviews: 2950,
           startingPrice: 95000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSD7J577pMUQiAOMKWJll-yoXaqcGW7jo-lkjZiy1IUVw&s=10',
           galleryImages: [
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1000',
-            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=1000',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1000',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=1000',
-            'https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1000',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHSK2TEhR8vukUKtnXqcKqRLxweDz6Y5ts8vkuz7OtNg&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScBfHh59NfpeSFqskgwsWgieMeBEUf8qVvfRcWSAjtxA&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgkkNbp_EvOZ0eqeht8ktae4alpmTuw-UAVjBodv2axg&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReuAf90YfeAfyb5vOhKWQUUrxuoSyZQ-O8wiG3LuhYmQ&s',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLjzVK-LF5AmvTFY3tu38BxjNj8yzl17CcfHpR2mYHPA&s',
           ],
           description:
               'Sprawling 6-acre resort incorporating 21st-century luxury with 14th-century royal Marwari & Mughal arch design.',
@@ -3406,63 +1656,10 @@ class DestinationModel {
             'Taj Marwari Feast',
           ],
         ),
-        DestinationVenue(
-          id: 606,
-          name: 'Indana Palace Jodhpur',
-          category: '5-Star Royal Palace Hotel',
-          location: 'Opposite Airport, Jodhpur, Rajasthan',
-          rating: 4.7,
-          totalReviews: 2100,
-          startingPrice: 90000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1000',
-            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=1000',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1000',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=1000',
-            'https://images.unsplash.com/photo-1568084680786-a84f91d1153c?w=1000',
-          ],
-          description:
-              'Grand royal palace hotel crafted with intricate jaali work, domed courtyards, and colossal wedding banquet halls.',
-          amenities: [
-            'Intricate Jaali Courtyard',
-            'Grand Ballroom & Lawns',
-            'Royal Groom Procession',
-            'Multi-Cuisine Buffet',
-          ],
-        ),
-        DestinationVenue(
-          id: 607,
-          name: 'Radisson Jodhpur',
-          category: '5-Star Heritage Architecture Hotel',
-          location: 'Gaurav Path, Residency Road, Jodhpur',
-          rating: 4.6,
-          totalReviews: 1650,
-          startingPrice: 82000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1568084680786-a84f91d1153c?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1568084680786-a84f91d1153c?w=1000',
-            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=1000',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1000',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=1000',
-            'https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1000',
-          ],
-          description:
-              'Rooftop fort-view hotel featuring red sandstone facades, Haveli balconies, and modern luxury banquet suites.',
-          amenities: [
-            'Haveli Balconies',
-            'Rooftop Fort View Pool',
-            'Modern Banquet Suites',
-            'Jodhpur Fine Dining',
-          ],
-        ),
       ];
     } else if (locLower.contains('goa')) {
       return [
         DestinationVenue(
-          // prince ne ayathi
           id: 301,
           name: 'Taj Exotica Resort & Spa, Goa',
           category: '5-Star Mediterranean Beach Resort',
@@ -3471,13 +1668,13 @@ class DestinationModel {
           totalReviews: 4850,
           startingPrice: 110000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800',
+              'https://cdn.sanity.io/images/ocl5w36p/ihcl_prod/1d564a46cd0ba3a1f9ef8fabdfcd36961a85c7f7-1920x929.heif?w=1600&auto=format&dpr=2',
           galleryImages: [
-            'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=1000',
-            'https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1000',
-            'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1000',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1000',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1000',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT65DvjZX1ZzMmRu3lsGlBrvUljbJm9USHDjtcB5TAH3Q&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3ATW_ytC0AosHyuTiPqa3vk7jGSFq-dJfGZDgHZry_A&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI8F3mu3lXx4U6IhBF9k-iMphcvXMYI_rEm8aKblEupg&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT65DvjZX1ZzMmRu3lsGlBrvUljbJm9USHDjtcB5TAH3Q&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnJ1MCSSaJcw_hVP6JrVxnDqXj7qxnmpBfvZmRKX5Emg&s=10',
           ],
           description:
               'Mediterranean-style beachfront resort spread across 56 acres of lush gardens with sunset ocean mandap lawns and private pool villas.',
@@ -3497,13 +1694,13 @@ class DestinationModel {
           totalReviews: 3200,
           startingPrice: 125000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1540541338287-41700207dee6?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlzAre2CIStU03PakwdzahKBNntNTp1K-QZPw6ihcNvQ&s=10',
           galleryImages: [
-            'https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1000',
-            'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=1000',
-            'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1000',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=1000',
-            'https://images.unsplash.com/photo-1568084680786-a84f91d1153c?w=1000',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZBCY2r49kbl1owhvYsUzyGWW14V6uZZK34N3AgHycjw&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZQmDvejVEjTgOc1xRCrbKDUUKZqxcAXs4UYMm5umwwg&s',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_RawlbdJHSx60k67rS_YxWZPXJm5EkFIXYs4JI_Rnjg&s',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqwDcARPWQrkkYYeaPK8TEAV5AQ9CLVQvoVLUUudfekA&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2d7AV7Xazptx2wfq3XpkDD0KWJw1xvMIeyzwM4aF-6w&s=10',
           ],
           description:
               '49-acre tropical paradise with private lagoons, golf course, white sand beach access, and signature Butler service.',
@@ -3523,13 +1720,13 @@ class DestinationModel {
           totalReviews: 3950,
           startingPrice: 105000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGh-4Ojsq_jvFHf4Ns9A_KmmXqE0kW0nXD1xfCim1C0g&s=10',
           galleryImages: [
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1000',
-            'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=1000',
-            'https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1000',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1000',
-            'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1000',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRT46ISfiioInZrZ16ROLiJrsmf47lyboqckQ1Mkdq2TA&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpvkPz1GzQixRZYJI1s3SvLX_SN8vlmEwgsLOwt028Wg&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEvX1EM756RyPMlAd73Vni4U6o-GfSwhvlp00FAFp78Q&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPXUKPjG3Vjd17GEUbUo29VPV1Z4psn2xczcYzbuK_Qw&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQonZHqCgYuz-MoacqaYWyzZq0qal1ygR4Y_D2BYBXLfA&s=10',
           ],
           description:
               'Indo-Portuguese village-styled resort with multi-tiered lagoon pools, direct Arossim beach access, and coconut grove mandap lawns.',
@@ -3549,13 +1746,13 @@ class DestinationModel {
           totalReviews: 4120,
           startingPrice: 115000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxHnflHD4KNkRAeztdcHKyD91AOjysME_ZkRrHQfAgcA&s=10',
           galleryImages: [
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=1000',
-            'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=1000',
-            'https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1000',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1000',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1000',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRklYqKZIwWklQjSTW8D4cUidCZTmc6B1vkvemJM580og&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj9J9dXq3U-3xyKT6gXnwMPuqAYY5tprkjpn54TP_GMw&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXBQi21zLOopCqJGV-Eklbz8DCNKkReKxe79nB7OXySw&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDLHPDfFehLzAcb0S_3HuDck-6khOd7wLvb-PXrjkuHg&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjhd9KXpNUStdE71ezczSEJj9tKtPcbIePnevGv9hF2Q&s=10',
           ],
           description:
               'Secluded luxury resort bordered by Sal River and Arabian Sea, featuring lotus lagoons, private beach, and royal Portuguese villas.',
@@ -3564,162 +1761,6 @@ class DestinationModel {
             'Lotus Lagoons',
             'Golf Course Lawns',
             'Royal Villa Plunge Pools',
-          ],
-        ),
-        DestinationVenue(
-          id: 305,
-          name: 'W Goa',
-          category: '5-Star Ultra-Modern Beach Resort',
-          location: 'Vagator Beach, North Goa',
-          rating: 4.7,
-          totalReviews: 2850,
-          startingPrice: 98000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1000',
-            'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=1000',
-            'https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1000',
-            'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1000',
-            'https://images.unsplash.com/photo-1568084680786-a84f91d1153c?w=1000',
-          ],
-          description:
-              'Chic cliffside luxury resort overlooking Vagator Beach with rock pool DJ sangeet parties and sunset cocktail lawns.',
-          amenities: [
-            'Vagator Cliffside View',
-            'Rock Pool DJ Deck',
-            'AWAY Spa Pampering',
-            'Glamorous Sunset Lawns',
-          ],
-        ),
-        DestinationVenue(
-          id: 306,
-          name: 'Grand Hyatt Goa',
-          category: '5-Star Palace Beach Resort',
-          location: 'Bambolim Bay, Goa',
-          rating: 4.8,
-          totalReviews: 4600,
-          startingPrice: 95000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=1000',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1000',
-            'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=1000',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=1000',
-            'https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1000',
-          ],
-          description:
-              '17th-century Indo-Portuguese palace architecture set on 28 acres of Bambolim Bay waterfront with massive wedding ballrooms.',
-          amenities: [
-            'Bambolim Bay Beach',
-            '28-Acre Waterfront',
-            'Shamiana Ballroom',
-            'Indo-Portuguese Palace',
-          ],
-        ),
-        DestinationVenue(
-          id: 307,
-          name: 'Caravela Beach Resort',
-          category: '5-Star Deluxe Beach Resort',
-          location: 'Varca Beach, South Goa',
-          rating: 4.7,
-          totalReviews: 3100,
-          startingPrice: 85000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1000',
-            'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=1000',
-            'https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1000',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1000',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1000',
-          ],
-          description:
-              '23-acre tropical beach retreat on pristine white sands of Varca Beach with oceanfront cocktail lawns and poolside mandap.',
-          amenities: [
-            'Varca White Sand Beach',
-            '23-Acre Palms Estate',
-            '9-Hole Golf Course',
-            'Oceanfront Mandap',
-          ],
-        ),
-        DestinationVenue(
-          id: 308,
-          name: 'Alila Diwa Goa',
-          category: '5-Star Contemporary Eco Resort',
-          location: 'Majorda Beach, South Goa',
-          rating: 4.8,
-          totalReviews: 2650,
-          startingPrice: 88000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1568084680786-a84f91d1153c?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1568084680786-a84f91d1153c?w=1000',
-            'https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1000',
-            'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=1000',
-            'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1000',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=1000',
-          ],
-          description:
-              'Contemporary resort amidst paddy fields and Majorda beach, featuring infinity pool over lush greens and open courtyard lawns.',
-          amenities: [
-            'Infinity Pool Over Paddy Fields',
-            'Majorda Beach Shuttles',
-            'Spa Alila',
-            'Courtyard Wedding Lawns',
-          ],
-        ),
-        DestinationVenue(
-          id: 309,
-          name: 'Taj Fort Aguada Resort & Spa, Goa',
-          category: '5-Star Fort Hillside Beach Resort',
-          location: 'Sinquerim Beach, Candolim, North Goa',
-          rating: 4.8,
-          totalReviews: 3750,
-          startingPrice: 102000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=1000',
-            'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=1000',
-            'https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1000',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=1000',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1000',
-          ],
-          description:
-              'Historic 16th-century Portuguese fort resort built into the cliffside of Sinquerim Beach with panoramic Arabian Sea sunset views.',
-          amenities: [
-            '16th-Century Fort Rampart',
-            'Sinquerim Beach Cliff',
-            'Arabian Sea Sunset Lawns',
-            'Taj Heritage Dining',
-          ],
-        ),
-        DestinationVenue(
-          id: 310,
-          name: 'Taj Holiday Village Resort & Spa, Goa',
-          category: '5-Star Beach Cottages Resort',
-          location: 'Candolim Beach, North Goa',
-          rating: 4.8,
-          totalReviews: 3400,
-          startingPrice: 99000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=1000',
-            'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=1000',
-            'https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1000',
-            'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1000',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1000',
-          ],
-          description:
-              'Terracotta cottage resort with manicured lawns slope down to the sea, rustic beach mandaps, and Banyan tree cocktail gardens.',
-          amenities: [
-            'Terracotta Beach Cottages',
-            'Banyan Tree Garden',
-            'Sunset Ocean Altar',
-            'Goan Seafood Gastronomy',
           ],
         ),
       ];
@@ -3736,13 +1777,13 @@ class DestinationModel {
           totalReviews: 4950,
           startingPrice: 115000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbMDQVOrAPeZJf0vlTxACaNP8HuIXsYUKCRIXdsuMJSA&s=10',
           galleryImages: [
-            'https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=1000',
-            'https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1000',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1000',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=1000',
-            'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1000',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyn_be8LNSe1iCriYFOaiHcRDGdhB1Lm2WpXrtuppUdw&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5GKy-DX23n8oRYtiAA-PtXuHCcYGc1upYF2QGJh0Psw&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3TUkTatkni9An3rAfvUjCJMQxYEgu1PT9C7NsO76myg&s',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLA637eqkT1HM3bBXAoZ3dxZRn2ls43LZF3hTzxrwYPg&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjqIHg4iPmt4CfiCxkChio7wk5NUb54GpYkWWbOUQR9Q&s=10',
           ],
           description:
               'Award-winning heritage backwater resort on Vembanad Lake featuring traditional Kerala Manas architecture, meandering pool villas, and houseboat mandap arrivals.',
@@ -3762,13 +1803,13 @@ class DestinationModel {
           totalReviews: 3200,
           startingPrice: 105000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1540541338287-41700207dee6?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYZzYIYmZUj5bHAqpBX1u_av22s4Zuaj5_XjiL4zYmZw&s=10',
           galleryImages: [
-            'https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1000',
-            'https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=1000',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1000',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=1000',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1000',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9z3Grbgx-J4De4YthAdTaqsYJR61ndG5x6ril8jTOcA&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfjv-P-axMf0d2ekxlCW_8sIM5ClQesdewjqTSYmKmig&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrQA7MzOtR2JqVnLpYIktKiwW-uxPlPgvhx5NrpsA2qA&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXUODGYG_gyqRgbLUs9bjUT6_EM32O3C4RV6MNByDx1w&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7jYN35Zxr71a3kj3XLjjx3OjDl0c5Z1TevKvPcah_yQ&s=10',
           ],
           description:
               '140-year-old Baker’s Bungalow heritage resort set around bird sanctuary lagoons with lush coconut grove lawns.',
@@ -3788,13 +1829,13 @@ class DestinationModel {
           totalReviews: 3800,
           startingPrice: 98000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvmlLuvqDqo4T47lHIveT-OZ0pIuwOp7UbT7LjO48VAQ&s=10',
           galleryImages: [
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1000',
-            'https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=1000',
-            'https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1000',
-            'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1000',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=1000',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiE2w6K7jqRfFGncVcyhkse5dPFgadKwljC4-BUYs56g&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxqcryHKgT_9G_5hTQkUxWZ5JKQEhebTl2RMRYGc8pvg&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTyC5_U8fLVbjw9nSkFnjUEuwWUivkrlXwzv3GV4Tv1w&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKNl97bZhP36CTbpuzdvv9L0dloCzR_UiDaORvGmU4KA&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXVGMsjPN7tYFm2EDsc4T2txux3nti8p5bwowcTKNBog&s=10',
           ],
           description:
               'Sprawling 18-acre luxury resort on Vembanad Lake with private lagoon island mandaps and Maya Spa sanctuary.',
@@ -3814,13 +1855,13 @@ class DestinationModel {
           totalReviews: 2900,
           startingPrice: 85000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4bUbNw4jVE-fiongaX03WPfALSPbVjnhKoP7VcLm-uQ&s=10',
           galleryImages: [
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=1000',
-            'https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=1000',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1000',
-            'https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1000',
-            'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1000',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqV-YtKA4YnX5LQULlKt6v7eOM21ez-mDzsWOQ6lsaqg&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6EmBxonGqG4Gpb4NNXrN54vWCy_xXCXNNA8z-d7GvCg&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqV-YtKA4YnX5LQULlKt6v7eOM21ez-mDzsWOQ6lsaqg&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ13AximrWDlm6RlCYnisP2o3auZ_9JRM5OAsGGWBtQ2w&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMPtnV9N3wFx-YtFcfQjg4vT8_6uRUUJe8fKjPQQLGRA&s=10',
           ],
           description:
               'Premier backwater resort overlooking Punnamada Lake, adjacent to Nehru Trophy houseboat boarding points.',
@@ -3840,13 +1881,13 @@ class DestinationModel {
           totalReviews: 5200,
           startingPrice: 120000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM2dxbGrQZVFa7KubGaWv0Xpi0WvMsuptWpwOKGUG54A&s=10',
           galleryImages: [
-            'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=1000',
-            'https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1000',
-            'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1000',
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1000',
-            'https://images.unsplash.com/photo-1568084680786-a84f91d1153c?w=1000',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn8BMN43K1F5DYZoPvWwYGAFwX9a1LMjGmZ9kWURyhog&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAT0zPVZIOWDIj-OBEjAsk6roh-ogWCfw-_HRmOuhG_w&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoCU7aarU4urwu1uQzCxa-4-ty-zCu2DA9x_6tIRSJGQ&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrSz89cE25-mrknq0uKEzaNYpIeOuwYJOIqucygGb6jg&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUrqSkK-57HqmXOyy7PuN1oA-6xt9jG6eGhWavAWA2lQ&s=10',
           ],
           description:
               'India’s premier cliff-top luxury resort overlooking Arabian Sea with infinity pool sunset mandaps and private beach access.',
@@ -3858,110 +1899,6 @@ class DestinationModel {
           ],
         ),
         DestinationVenue(
-          id: 406,
-          name: 'Marari Beach Resort (CGH Earth)',
-          category: 'Eco-Luxury Coconut Grove Resort',
-          location: 'Mararikulam, Alleppey, Kerala',
-          rating: 4.8,
-          totalReviews: 3100,
-          startingPrice: 92000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1000',
-            'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=1000',
-            'https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1000',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1000',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=1000',
-          ],
-          description:
-              'Eco-conscious beach resort amidst 30 acres of coconut groves, butterfly gardens, and pristine white Marari sands.',
-          amenities: [
-            '30-Acre Coconut Grove',
-            'Marari White Sand Beach',
-            'Organic Farm Dining',
-            'Butterfly Garden',
-          ],
-        ),
-        DestinationVenue(
-          id: 407,
-          name: 'Grand Hyatt Kochi Bolgatty',
-          category: '5-Star Waterfront Island Resort',
-          location: 'Bolgatty Island, Kochi, Kerala',
-          rating: 4.9,
-          totalReviews: 4600,
-          startingPrice: 110000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=1000',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1000',
-            'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=1000',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=1000',
-            'https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1000',
-          ],
-          description:
-              'Modern island resort on Lake Vembanad backwaters featuring world-class marina, amphitheatre lawns, and luxury ballrooms.',
-          amenities: [
-            'Bolgatty Island Waterfront',
-            'Yacht Marina Deck',
-            'Amphitheatre Lawns',
-            'Grand Hyatt Ballrooms',
-          ],
-        ),
-        DestinationVenue(
-          id: 408,
-          name: 'Spice Village Thekkady (CGH Earth)',
-          category: 'Eco-Luxury Mountain Resort',
-          location: 'Periyar, Thekkady, Kerala',
-          rating: 4.8,
-          totalReviews: 2750,
-          startingPrice: 88000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?w=1000',
-            'https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?w=1000',
-            'https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1000',
-            'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=1000',
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1000',
-          ],
-          description:
-              'Tribal village inspired eco-resort in Periyar spice hills with elephant welcome processions and organic botanical gardens.',
-          amenities: [
-            'Spice Plantation Gardens',
-            'Elephant Procession',
-            'Tribal Architecture Cottages',
-            'Ayurvedic Spa',
-          ],
-        ),
-        DestinationVenue(
-          id: 409,
-          name: 'Fragrant Nature Munnar & Backwaters',
-          category: 'Luxury Highland & Lake Resort',
-          location: 'Pothamedu, Munnar & Kollam, Kerala',
-          rating: 4.8,
-          totalReviews: 2400,
-          startingPrice: 82000.0,
-          imageUrl:
-              'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800',
-          galleryImages: [
-            'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1000',
-            'https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?w=1000',
-            'https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1000',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=1000',
-            'https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1000',
-          ],
-          description:
-              'Boutique luxury resort featuring glass-encased fireplace suites overlooking mist-clad tea gardens and backwater lakes.',
-          amenities: [
-            'Mist Mountain Views',
-            'Tea Plantation Lawns',
-            'Fireplace Luxury Suites',
-            'Sattvik Gastronomy',
-          ],
-        ),
-        DestinationVenue(
           id: 410,
           name: 'Nattika Beach Ayurveda Resort',
           category: '5-Star Palm Grove Beach Resort',
@@ -3970,13 +1907,13 @@ class DestinationModel {
           totalReviews: 2150,
           startingPrice: 89000.0,
           imageUrl:
-              'https://images.unsplash.com/photo-1568084680786-a84f91d1153c?w=800',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8ct8mY3b3P6r405Xs6IyJyoLBqUGxGJcQFnOEzYjnDQ&s=10',
           galleryImages: [
-            'https://images.unsplash.com/photo-1568084680786-a84f91d1153c?w=1000',
-            'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=1000',
-            'https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1000',
-            'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1000',
-            'https://images.unsplash.com/photo-1582719508461-905c673771fd?w=1000',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6QZ2zzVdtk6XzdyCp9ggdq8AK43evcTSnOBn2DfosKw&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3YWJl8NMxndoqaMeQmEseYK5K04UUMMV__niiNRpSuA&s=10',
+            'hhttps://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToEe2OYeWkUqvKGrotgN2LdBeKUhbsCMsClRR_WnJNCA&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8ge5zgY62ipu__R9-JBBtsKa4XZ-68DLk_rKVkLQ6sQ&s=10',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLmotGF0sodWNT4b_y70Ct9ynLctdCnwGUo10wNbm6Vw&s=10',
           ],
           description:
               'Serene beach resort set on 16 acres of lush coconut groves directly fronting Arabian Sea with authentic Ayurveda sanctuaries.',

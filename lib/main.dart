@@ -13,6 +13,7 @@ import 'providers/budget_provider.dart';
 import 'providers/checklist_provider.dart';
 import 'providers/guest_provider.dart';
 import 'providers/custom_package_provider.dart';
+import 'providers/admin_provider.dart';
 import 'screens/splash_screen.dart';
 
 void main() {
@@ -46,6 +47,7 @@ class RoyalWeddingApp extends StatelessWidget {
         ChangeNotifierProvider(create: (_) => ChecklistProvider()),
         ChangeNotifierProvider(create: (_) => GuestProvider()),
         ChangeNotifierProvider(create: (_) => CustomPackageProvider()),
+        ChangeNotifierProvider(create: (_) => AdminProvider()),
       ],
       child: MaterialApp(
         title: 'Royal Wedding Event Management',

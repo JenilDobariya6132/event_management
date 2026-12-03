@@ -9,6 +9,7 @@ import 'register_screen.dart';
 import 'forgot_password_screen.dart';
 import 'main_navigation_screen.dart';
 import 'vendor_dashboard_screen.dart';
+import 'admin/admin_login_screen.dart';
 
 class LoginScreen extends StatefulWidget {
   const LoginScreen({super.key});
@@ -341,6 +342,27 @@ class _LoginScreenState extends State<LoginScreen> {
                             ),
                           ),
                         ],
+                      ),
+
+                      const SizedBox(height: 18),
+
+                      // Admin Entry Point
+                      TextButton.icon(
+                        onPressed: () {
+                          Navigator.of(context).push(
+                            MaterialPageRoute(builder: (_) => const AdminLoginScreen()),
+                          );
+                        },
+                        icon: const Icon(Icons.admin_panel_settings_outlined,
+                            size: 18, color: AppTheme.accentDark),
+                        label: Text(
+                          "Admin Login",
+                          style: GoogleFonts.poppins(
+                            color: AppTheme.accentDark,
+                            fontWeight: FontWeight.w600,
+                            fontSize: 13,
+                          ),
+                        ),
                       ),
                     ],
                   ),

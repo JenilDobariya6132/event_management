@@ -1,6 +1,7 @@
 <?php
 // backend/admin/customers.php
 
+require_once __DIR__ . "/auth_guard.php";
 require_once __DIR__ . "/../config/database.php";
 require_once __DIR__ . "/../config/config.php";
 
@@ -29,6 +30,12 @@ $customers = $db->query("SELECT u.*, w.bride_name, w.groom_name, w.wedding_date,
             <a href="categories.php">🏷️ Categories</a>
             <a href="bookings.php">📅 Bookings</a>
         </nav>
+
+        <div class="sidebar-user">
+            <div class="name"><?= htmlspecialchars($admin['full_name']) ?></div>
+            <div class="role"><?= htmlspecialchars($admin['role_title']) ?></div>
+        </div>
+        <a href="logout.php" class="btn btn-danger btn-sm logout-btn">Logout</a>
     </div>
 
     <div class="main-wrapper">

@@ -1,6 +1,7 @@
 <?php
 // backend/admin/categories.php
 
+require_once __DIR__ . "/auth_guard.php";
 require_once __DIR__ . "/../config/database.php";
 require_once __DIR__ . "/../config/config.php";
 
@@ -40,6 +41,12 @@ $categories = $db->query("SELECT c.*, COUNT(v.id) as total_vendors FROM categori
             <a href="categories.php" class="active">🏷️ Categories</a>
             <a href="bookings.php">📅 Bookings</a>
         </nav>
+
+        <div class="sidebar-user">
+            <div class="name"><?= htmlspecialchars($admin['full_name']) ?></div>
+            <div class="role"><?= htmlspecialchars($admin['role_title']) ?></div>
+        </div>
+        <a href="logout.php" class="btn btn-danger btn-sm logout-btn">Logout</a>
     </div>
 
     <div class="main-wrapper">

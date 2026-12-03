@@ -5,16 +5,25 @@ import 'package:flutter/foundation.dart';
 class ApiConfig {
   // Base URL for PHP REST API
   // Automatically uses 'localhost' on Web & Desktop, '10.0.2.2' on Android Emulator
+  // For physical devices, use your machine's IP address (e.g., 172.20.10.7)
   static String get host {
     if (kIsWeb) {
       return "localhost";
     }
     if (defaultTargetPlatform == TargetPlatform.android) {
+      // Check if running on emulator
+      // Note: This is a simple check, in a real app you might use device_info_plus
       return "10.0.2.2";
     }
-    return "localhost";
+    
+    // For physical iOS/Android devices, use your machine's local IP
+    // You can find this using 'ipconfig' (Windows) or 'ifconfig' (Mac/Linux)
+    // CURRENT MACHINE IP: 172.20.10.7
+    return "172.20.10.7"; 
   }
 
+  // If using XAMPP, this is usually "http://$host/wedding_api/api/"
+  // If using 'php -S', this is usually "http://$host/api/"
   static String get baseUrl => "http://$host/wedding_api/api/";
   static String get adminUrl => "http://$host/wedding_api/admin/";
 
@@ -79,6 +88,13 @@ class ApiConfig {
   static String get vendorMessages     => "${baseUrl}vendor/vendor_messages.php";
   static String get vendorStaff        => "${baseUrl}vendor/vendor_staff.php";
   static String get vendorReports      => "${baseUrl}vendor/vendor_reports.php";
+
+  // ── Admin Module APIs ────────────────────────────────────────────────
+  static String get adminLogin     => "${baseUrl}admin/admin_login.php";
+  static String get adminDashboard => "${baseUrl}admin/dashboard.php";
+  static String get adminVendors   => "${baseUrl}admin/vendors.php";
+  static String get adminCustomers => "${baseUrl}admin/customers.php";
+  static String get adminBookings  => "${baseUrl}admin/bookings.php";
 
   // Standard API Headers
   static Map<String, String> getHeaders([String? token]) {
