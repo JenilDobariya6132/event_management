@@ -304,26 +304,26 @@ class VendorProvider with ChangeNotifier {
   // --- Seed Data Helpers for Offline Preview ---
   List<CategoryModel> _getDefaultCategories() {
     return [
-      CategoryModel(id: 1, name: 'Venues', icon: 'location_city', description: 'Royal Palaces, Hotels & Gardens'),
-      CategoryModel(id: 2, name: 'Photographers', icon: 'camera_alt', description: 'Candid Photography & Cinematography'),
-      CategoryModel(id: 3, name: 'Caterers', icon: 'restaurant', description: 'Gourmet Indian & International Cuisine'),
-      CategoryModel(id: 4, name: 'Makeup Artists', icon: 'brush', description: 'Bridal & Party Makeup Professionals'),
-      CategoryModel(id: 5, name: 'Decorators', icon: 'palette', description: 'Theme & Stage Floral Decorators'),
-      CategoryModel(id: 6, name: 'Bridal Wear', icon: 'checkroom', description: 'Designer Lehengas, Sarees & Gowns'),
-      CategoryModel(id: 7, name: 'Groom Wear', icon: 'styler', description: 'Royal Sherwanis, Tuxedos & Indo-Western'),
-      CategoryModel(id: 8, name: 'DJs & Music', icon: 'music_note', description: 'Live Bands, DJs & Sound Systems'),
-      CategoryModel(id: 9, name: 'Mehndi Artists', icon: 'back_hand', description: 'Traditional & Bridal Organic Mehndi'),
-      CategoryModel(id: 10, name: 'Wedding Planners', icon: 'event', description: 'Full Service & Luxury Event Coordination'),
-      CategoryModel(id: 11, name: 'Invitations & Cards', icon: 'card_giftcard', description: 'Digital, Boxed & Traditional E-Invites'),
-      CategoryModel(id: 12, name: 'Jewelry & Accessories', icon: 'diamond', description: 'Kundan, Polki & Gold Wedding Jewelry'),
-      CategoryModel(id: 13, name: 'Pandits & Priests', icon: 'auto_awesome', description: 'Vedic Pandits, Pujaris & Ritual Officiants'),
-      CategoryModel(id: 14, name: 'Choreographers', icon: 'directions_run', description: 'Sangeet & Couple Dance Choreography'),
-      CategoryModel(id: 15, name: 'Cakes & Sweets', icon: 'cake', description: 'Custom Wedding Cakes & Traditional Mithai'),
-      CategoryModel(id: 16, name: 'Bar & Mixologists', icon: 'local_bar', description: 'Craft Cocktails, Bar Setups & Bartenders'),
-      CategoryModel(id: 17, name: 'Vintage Cars', icon: 'directions_car', description: 'Vintage Cars, Limousines & Guest Buses'),
-      CategoryModel(id: 18, name: 'Gifts & Favors', icon: 'gift', description: 'Custom Return Gifts & Luxury Hampers'),
-      CategoryModel(id: 19, name: 'Honeymoon Tours', icon: 'flight_takeoff', description: 'Romantic Luxury Tours & Island Resorts'),
-      CategoryModel(id: 20, name: 'Entertainment', icon: 'celebration', description: 'Folk Dancers, Shehnai Players & Live Acts'),
+      CategoryModel(id: 1, name: 'Venues', icon: 'location_city', description: 'Royal Palaces, Hotels & Gardens', imageUrl: 'https://images.pexels.com/photos/33852468/pexels-photo-33852468.jpeg?auto=compress&cs=tinysrgb&w=800'),
+      CategoryModel(id: 2, name: 'Photographers', icon: 'camera_alt', description: 'Candid Photography & Cinematography', imageUrl: 'https://images.pexels.com/photos/35325793/pexels-photo-35325793.jpeg?auto=compress&cs=tinysrgb&w=800'),
+      CategoryModel(id: 3, name: 'Caterers', icon: 'restaurant', description: 'Gourmet Indian & International Cuisine', imageUrl: 'https://images.pexels.com/photos/36916402/pexels-photo-36916402.jpeg?auto=compress&cs=tinysrgb&w=800'),
+      CategoryModel(id: 4, name: 'Makeup Artists', icon: 'brush', description: 'Bridal & Party Makeup Professionals', imageUrl: 'https://images.pexels.com/photos/34025154/pexels-photo-34025154.jpeg?auto=compress&cs=tinysrgb&w=800'),
+      CategoryModel(id: 5, name: 'Decorators', icon: 'palette', description: 'Theme & Stage Floral Decorators', imageUrl: 'https://images.pexels.com/photos/39797465/pexels-photo-39797465.jpeg?auto=compress&cs=tinysrgb&w=800'),
+      CategoryModel(id: 6, name: 'Bridal Wear', icon: 'checkroom', description: 'Designer Lehengas, Sarees & Gowns', imageUrl: 'https://images.pexels.com/photos/31017807/pexels-photo-31017807.jpeg?auto=compress&cs=tinysrgb&w=800'),
+      CategoryModel(id: 7, name: 'Groom Wear', icon: 'styler', description: 'Royal Sherwanis, Tuxedos & Indo-Western', imageUrl: 'https://images.pexels.com/photos/37070397/pexels-photo-37070397.jpeg?auto=compress&cs=tinysrgb&w=800'),
+      CategoryModel(id: 8, name: 'DJs & Music', icon: 'music_note', description: 'Live Bands, DJs & Sound Systems', imageUrl: 'https://images.pexels.com/photos/10881631/pexels-photo-10881631.jpeg?auto=compress&cs=tinysrgb&w=800'),
+      CategoryModel(id: 9, name: 'Mehndi Artists', icon: 'back_hand', description: 'Traditional & Bridal Organic Mehndi', imageUrl: 'https://images.pexels.com/photos/5598586/pexels-photo-5598586.jpeg?auto=compress&cs=tinysrgb&w=800'),
+      CategoryModel(id: 10, name: 'Wedding Planners', icon: 'event', description: 'Full Service & Luxury Event Coordination', imageUrl: 'https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=800&q=80'),
+      CategoryModel(id: 11, name: 'Invitations & Cards', icon: 'card_giftcard', description: 'Digital, Boxed & Traditional E-Invites', imageUrl: 'https://images.pexels.com/photos/29821867/pexels-photo-29821867.jpeg?auto=compress&cs=tinysrgb&w=800'),
+      CategoryModel(id: 12, name: 'Jewelry & Accessories', icon: 'diamond', description: 'Kundan, Polki & Gold Wedding Jewelry', imageUrl: 'https://images.pexels.com/photos/15622999/pexels-photo-15622999.jpeg?auto=compress&cs=tinysrgb&w=800'),
+      CategoryModel(id: 13, name: 'Pandits & Priests', icon: 'auto_awesome', description: 'Vedic Pandits, Pujaris & Ritual Officiants', imageUrl: 'https://images.pexels.com/photos/37531063/pexels-photo-37531063.jpeg?auto=compress&cs=tinysrgb&w=800'),
+      CategoryModel(id: 14, name: 'Choreographers', icon: 'directions_run', description: 'Sangeet & Couple Dance Choreography', imageUrl: 'https://images.pexels.com/photos/16039776/pexels-photo-16039776.jpeg?auto=compress&cs=tinysrgb&w=800'),
+      CategoryModel(id: 15, name: 'Cakes & Sweets', icon: 'cake', description: 'Custom Wedding Cakes & Traditional Mithai', imageUrl: 'https://images.pexels.com/photos/30716330/pexels-photo-30716330.jpeg?auto=compress&cs=tinysrgb&w=800'),
+      CategoryModel(id: 16, name: 'Bar & Mixologists', icon: 'local_bar', description: 'Craft Cocktails, Bar Setups & Bartenders', imageUrl: 'https://images.pexels.com/photos/6174011/pexels-photo-6174011.jpeg?auto=compress&cs=tinysrgb&w=800'),
+      CategoryModel(id: 17, name: 'Vintage Cars', icon: 'directions_car', description: 'Vintage Cars, Limousines & Guest Buses', imageUrl: 'https://images.pexels.com/photos/11351028/pexels-photo-11351028.jpeg?auto=compress&cs=tinysrgb&w=800'),
+      CategoryModel(id: 18, name: 'Gifts & Favors', icon: 'gift', description: 'Custom Return Gifts & Luxury Hampers', imageUrl: 'https://images.pexels.com/photos/7561034/pexels-photo-7561034.jpeg?auto=compress&cs=tinysrgb&w=800'),
+      CategoryModel(id: 19, name: 'Honeymoon Tours', icon: 'flight_takeoff', description: 'Romantic Luxury Tours & Island Resorts', imageUrl: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80'),
+      CategoryModel(id: 20, name: 'Entertainment', icon: 'celebration', description: 'Folk Dancers, Shehnai Players & Live Acts', imageUrl: 'https://images.unsplash.com/photo-1465847899084-d164df4dedc6?auto=format&fit=crop&w=800&q=80'),
     ];
   }
 
@@ -341,7 +341,7 @@ class VendorProvider with ChangeNotifier {
         rating: 4.9,
         totalReviews: 48,
         status: 'approved',
-        profileImage: 'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=800&q=80',
+        profileImage: 'https://images.pexels.com/photos/38380943/pexels-photo-38380943.jpeg?auto=compress&cs=tinysrgb&w=800',
         description: 'Luxurious beachfront wedding venue featuring majestic banquet halls, lush gardens, and premium catering facilities.',
       ),
       VendorModel(
@@ -356,7 +356,7 @@ class VendorProvider with ChangeNotifier {
         rating: 4.8,
         totalReviews: 36,
         status: 'approved',
-        profileImage: 'https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=800&q=80',
+        profileImage: 'https://images.pexels.com/photos/11277389/pexels-photo-11277389.jpeg?auto=compress&cs=tinysrgb&w=800',
         description: 'Award-winning wedding photography team capturing magical moments with cinematic brilliance.',
       ),
       VendorModel(
@@ -371,7 +371,7 @@ class VendorProvider with ChangeNotifier {
         rating: 5.0,
         totalReviews: 95,
         status: 'approved',
-        profileImage: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80',
+        profileImage: 'https://images.pexels.com/photos/17057198/pexels-photo-17057198.jpeg?auto=compress&cs=tinysrgb&w=800',
         description: 'Celebrity candid wedding photography & cinematic films capturing royal emotions.',
       ),
       VendorModel(
@@ -386,7 +386,7 @@ class VendorProvider with ChangeNotifier {
         rating: 4.9,
         totalReviews: 44,
         status: 'approved',
-        profileImage: 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=80',
+        profileImage: 'https://images.pexels.com/photos/39217053/pexels-photo-39217053.jpeg?auto=compress&cs=tinysrgb&w=800',
         description: 'Palace wedding pre-wedding portraiture, drone videography, and heritage album design.',
       ),
       VendorModel(
@@ -401,7 +401,7 @@ class VendorProvider with ChangeNotifier {
         rating: 4.8,
         totalReviews: 39,
         status: 'approved',
-        profileImage: 'https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=800&q=80',
+        profileImage: 'https://images.pexels.com/photos/13884201/pexels-photo-13884201.jpeg?auto=compress&cs=tinysrgb&w=800',
         description: 'Traditional Marwari baraat coverage, candid photography, and 4K wedding highlight trailers.',
       ),
       VendorModel(
@@ -416,7 +416,7 @@ class VendorProvider with ChangeNotifier {
         rating: 4.9,
         totalReviews: 51,
         status: 'approved',
-        profileImage: 'https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=800&q=80',
+        profileImage: 'https://images.pexels.com/photos/17000468/pexels-photo-17000468.jpeg?auto=compress&cs=tinysrgb&w=800',
         description: 'Beachfront sunset pre-wedding shoots, underwater couple portraits & destination wedding films.',
       ),
       VendorModel(
@@ -491,7 +491,7 @@ class VendorProvider with ChangeNotifier {
         rating: 4.8,
         totalReviews: 35,
         status: 'approved',
-        profileImage: 'https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=800&q=80',
+        profileImage: 'https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=800&q=80',
         description: 'Destination wedding bridal packages, cocktail party looks & groom makeup touchups.',
       ),
       VendorModel(
@@ -536,7 +536,7 @@ class VendorProvider with ChangeNotifier {
         rating: 5.0,
         totalReviews: 88,
         status: 'approved',
-        profileImage: 'https://images.unsplash.com/photo-1595815771614-ade9d652a65d?auto=format&fit=crop&w=800&q=80',
+        profileImage: 'https://images.pexels.com/photos/31017807/pexels-photo-31017807.jpeg?auto=compress&cs=tinysrgb&w=800',
         description: 'Iconic designer bridal lehengas, heritage silk sarees, and bespoke bridal couture.',
       ),
       VendorModel(
@@ -551,7 +551,7 @@ class VendorProvider with ChangeNotifier {
         rating: 4.9,
         totalReviews: 64,
         status: 'approved',
-        profileImage: 'https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=80',
+        profileImage: 'https://images.pexels.com/photos/37070397/pexels-photo-37070397.jpeg?auto=compress&cs=tinysrgb&w=800',
         description: 'Handcrafted royal sherwanis, embroidered bandhgala suits, tuxedos & stole accessories.',
       ),
       VendorModel(
@@ -566,7 +566,7 @@ class VendorProvider with ChangeNotifier {
         rating: 4.8,
         totalReviews: 45,
         status: 'approved',
-        profileImage: 'https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=800&q=80',
+        profileImage: 'https://images.pexels.com/photos/10881631/pexels-photo-10881631.jpeg?auto=compress&cs=tinysrgb&w=800',
         description: 'High-energy wedding DJ, live brass bands, LED percussionists & intelligent lighting setups.',
       ),
       VendorModel(
@@ -581,7 +581,7 @@ class VendorProvider with ChangeNotifier {
         rating: 4.9,
         totalReviews: 76,
         status: 'approved',
-        profileImage: 'https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80',
+        profileImage: 'https://images.pexels.com/photos/5598586/pexels-photo-5598586.jpeg?auto=compress&cs=tinysrgb&w=800',
         description: 'Celebrity bridal henna artist specializing in intricate Marwari, Arabic & portrait Mehndi designs.',
       ),
       VendorModel(
@@ -596,7 +596,7 @@ class VendorProvider with ChangeNotifier {
         rating: 4.9,
         totalReviews: 58,
         status: 'approved',
-        profileImage: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80',
+        profileImage: 'https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=800&q=80',
         description: 'Turnkey luxury wedding planning, destination management, guest logistics & royal decor concept designs.',
       ),
       VendorModel(
@@ -611,7 +611,7 @@ class VendorProvider with ChangeNotifier {
         rating: 4.8,
         totalReviews: 33,
         status: 'approved',
-        profileImage: 'https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=80',
+        profileImage: 'https://images.pexels.com/photos/29821867/pexels-photo-29821867.jpeg?auto=compress&cs=tinysrgb&w=800',
         description: 'Bespoke boxed invitation suites, wax seal scrolls, 3D animated video invitations, and luxury stationery.',
       ),
       VendorModel(
@@ -626,7 +626,7 @@ class VendorProvider with ChangeNotifier {
         rating: 4.9,
         totalReviews: 92,
         status: 'approved',
-        profileImage: 'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=800&q=80',
+        profileImage: 'https://images.pexels.com/photos/15622999/pexels-photo-15622999.jpeg?auto=compress&cs=tinysrgb&w=800',
         description: 'Certified uncut diamond polki chokers, temple gold jewelry sets, maang tikka, and bridal matha patti.',
       ),
       VendorModel(
@@ -641,7 +641,7 @@ class VendorProvider with ChangeNotifier {
         rating: 5.0,
         totalReviews: 67,
         status: 'approved',
-        profileImage: 'https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=800&q=80',
+        profileImage: 'https://images.pexels.com/photos/37531063/pexels-photo-37531063.jpeg?auto=compress&cs=tinysrgb&w=800',
         description: 'Experienced Vedic scholars performing authentic Marwari, Gujarati, Punjabi & South Indian wedding rituals with live chanting.',
       ),
       VendorModel(
@@ -656,7 +656,7 @@ class VendorProvider with ChangeNotifier {
         rating: 4.8,
         totalReviews: 49,
         status: 'approved',
-        profileImage: 'https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=800&q=80',
+        profileImage: 'https://images.pexels.com/photos/16039776/pexels-photo-16039776.jpeg?auto=compress&cs=tinysrgb&w=800',
         description: 'Sangeet night concept choreography, couple entry dance routines, and flashmob rehearsals for wedding families.',
       ),
       VendorModel(
@@ -671,7 +671,7 @@ class VendorProvider with ChangeNotifier {
         rating: 4.9,
         totalReviews: 54,
         status: 'approved',
-        profileImage: 'https://images.unsplash.com/photo-1535141192574-5d4897c13136?auto=format&fit=crop&w=800&q=80',
+        profileImage: 'https://images.pexels.com/photos/30716330/pexels-photo-30716330.jpeg?auto=compress&cs=tinysrgb&w=800',
         description: 'Multi-tiered floral fondant wedding cakes, artisanal macaron towers, and handcrafted silver foil dry fruit mithai hampers.',
       ),
       VendorModel(
@@ -686,7 +686,7 @@ class VendorProvider with ChangeNotifier {
         rating: 4.9,
         totalReviews: 42,
         status: 'approved',
-        profileImage: 'https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=800&q=80',
+        profileImage: 'https://images.pexels.com/photos/6174011/pexels-photo-6174011.jpeg?auto=compress&cs=tinysrgb&w=800',
         description: 'International flair bartenders, molecular cocktail counters, personalized smoke infusion bars, and luxury wine cellars.',
       ),
       VendorModel(
@@ -701,7 +701,7 @@ class VendorProvider with ChangeNotifier {
         rating: 4.8,
         totalReviews: 38,
         status: 'approved',
-        profileImage: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80',
+        profileImage: 'https://images.pexels.com/photos/11351028/pexels-photo-11351028.jpeg?auto=compress&cs=tinysrgb&w=800',
         description: 'Restored 1930s Rolls Royce, vintage convertibles, open-top royal carriages, and luxury Mercedes buses for wedding guests.',
       ),
       VendorModel(
@@ -716,7 +716,7 @@ class VendorProvider with ChangeNotifier {
         rating: 4.8,
         totalReviews: 31,
         status: 'approved',
-        profileImage: 'https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=800&q=80',
+        profileImage: 'https://images.pexels.com/photos/7561034/pexels-photo-7561034.jpeg?auto=compress&cs=tinysrgb&w=800',
         description: 'Silver plated puja thalis, scented soy candle hampers, gourmet dry fruit boxes, and customized guest welcome kits.',
       ),
       VendorModel(
@@ -759,7 +759,7 @@ class VendorProvider with ChangeNotifier {
         title: 'Udaipur Royal Palaces',
         location: 'Udaipur, Rajasthan',
         description: 'The City of Lakes & Royal Palaces for unforgettable heritage weddings.',
-        imageUrl: 'https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?auto=format&fit=crop&w=800&q=80',
+        imageUrl: 'https://images.pexels.com/photos/33658452/pexels-photo-33658452.jpeg?auto=compress&cs=tinysrgb&w=800',
         startingPrice: 2500000.0,
         isPopular: true,
         packages: [
@@ -777,7 +777,7 @@ class VendorProvider with ChangeNotifier {
         title: 'Statue of Unity Tent City',
         location: 'Kevadia, Gujarat',
         description: 'Grand Narmada riverfront wedding surrounded by Vindhyachal hills and luxury tented resorts.',
-        imageUrl: 'https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?auto=format&fit=crop&w=800&q=80',
+        imageUrl: 'https://images.pexels.com/photos/16747080/pexels-photo-16747080.jpeg?auto=compress&cs=tinysrgb&w=800',
         startingPrice: 1700000.0,
         isPopular: true,
         packages: [
@@ -1006,24 +1006,6 @@ class VendorProvider with ChangeNotifier {
         ],
       ),
       DestinationModel(
-        id: 13,
-        title: 'Vadodara Laxmi Vilas Palace',
-        location: 'Vadodara, Gujarat',
-        description: 'Majestic Indo-Saracenic royal palace lawns four times the size of Buckingham Palace.',
-        imageUrl: 'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=800&q=80',
-        startingPrice: 3000000.0,
-        isPopular: true,
-        packages: [
-          DestinationPackage(
-            id: 13,
-            packageName: 'Laxmi Vilas Royal Palace Grandeur',
-            price: 3000000.0,
-            duration: '3 Days / 2 Nights',
-            inclusions: ['Palace Courtyard Mandap Rental', 'Royal Maratha Elephant Welcome', 'Lavish 50+ Item Gourmet Spread', 'Chandelier Lighting & Royal Guard'],
-          )
-        ],
-      ),
-      DestinationModel(
         id: 4,
         title: 'Kerala Backwater Houseboat',
         location: 'Alleppey & Kumarakom, Kerala',
@@ -1145,7 +1127,7 @@ class VendorProvider with ChangeNotifier {
         title: 'Vadodara Laxmi Vilas Palace',
         location: 'Vadodara, Gujarat',
         description: 'Majestic Indo-Saracenic royal palace lawns four times the size of Buckingham Palace.',
-        imageUrl: 'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=800&q=80',
+        imageUrl: 'https://images.pexels.com/photos/35870476/pexels-photo-35870476.jpeg?auto=compress&cs=tinysrgb&w=800',
         startingPrice: 3000000.0,
         isPopular: true,
         packages: [
@@ -1216,7 +1198,7 @@ class VendorProvider with ChangeNotifier {
         title: 'Jodhpur Mehrangarh Fort',
         location: 'Jodhpur, Rajasthan',
         description: 'Grand fort celebrations, imperial palace resorts, and Mehrangarh fort view mandaps.',
-        imageUrl: 'https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?auto=format&fit=crop&w=800&q=80',
+        imageUrl: 'https://images.pexels.com/photos/29433252/pexels-photo-29433252.jpeg?auto=compress&cs=tinysrgb&w=800',
         startingPrice: 2400000.0,
         isPopular: true,
         packages: [
@@ -1276,7 +1258,7 @@ class VendorProvider with ChangeNotifier {
         title: 'Dwarka Ocean Temple & Beach',
         location: 'Dwarka, Gujarat',
         description: 'Sacred coastal temple blessing ceremony with Arabian Sea sunset mandap and seaside banquet.',
-        imageUrl: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80',
+        imageUrl: 'https://images.pexels.com/photos/19272041/pexels-photo-19272041.jpeg?auto=compress&cs=tinysrgb&w=800',
         startingPrice: 1400000.0,
         isPopular: true,
         packages: [
@@ -1315,7 +1297,7 @@ class VendorProvider with ChangeNotifier {
         title: 'Andaman Crystal Beach Paradise',
         location: 'Havelock Island, Andaman',
         description: 'Exotic island weddings featuring turquoise waters, coral beach ceremonies, and beach BBQ.',
-        imageUrl: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80',
+        imageUrl: 'https://images.pexels.com/photos/29901886/pexels-photo-29901886.jpeg?auto=compress&cs=tinysrgb&w=800',
         startingPrice: 2200000.0,
         isPopular: true,
         packages: [
@@ -1372,7 +1354,7 @@ class VendorProvider with ChangeNotifier {
         title: 'Rishikesh Holy Ganges Retreat',
         location: 'Rishikesh, Uttarakhand',
         description: 'Spiritual and serene riverside wedding with traditional Vedic chants and Ganga Aarti ceremony.',
-        imageUrl: 'https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=800&q=80',
+        imageUrl: 'https://images.pexels.com/photos/37613726/pexels-photo-37613726.jpeg?auto=compress&cs=tinysrgb&w=800',
         startingPrice: 1500000.0,
         isPopular: false,
         packages: [
@@ -1390,7 +1372,7 @@ class VendorProvider with ChangeNotifier {
         title: 'Shimla Heritage Snow Ridge',
         location: 'Shimla, Himachal Pradesh',
         description: 'Colonial luxury estate wedding amidst pine valleys & snow-capped Himalayan peaks.',
-        imageUrl: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80',
+        imageUrl: 'https://images.pexels.com/photos/30778900/pexels-photo-30778900.jpeg?auto=compress&cs=tinysrgb&w=800',
         startingPrice: 1850000.0,
         isPopular: true,
         packages: [
@@ -1480,7 +1462,7 @@ class VendorProvider with ChangeNotifier {
         title: 'Alibaug Seaside Private Villa',
         location: 'Alibaug, Maharashtra',
         description: 'Chic beachside villa wedding with speedboat arrival, private infinity pool mandap & lounge.',
-        imageUrl: 'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=800&q=80',
+        imageUrl: 'https://images.pexels.com/photos/39633363/pexels-photo-39633363.jpeg?auto=compress&cs=tinysrgb&w=800',
         startingPrice: 1950000.0,
         isPopular: true,
         packages: [
@@ -1516,7 +1498,7 @@ class VendorProvider with ChangeNotifier {
         title: 'Bengaluru Palace Grounds',
         location: 'Bengaluru, Karnataka',
         description: 'Tudor-style royal palace grounds with grand floral arches, vintage carriages & royal dining.',
-        imageUrl: 'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=800&q=80',
+        imageUrl: 'https://images.pexels.com/photos/33779657/pexels-photo-33779657.jpeg?auto=compress&cs=tinysrgb&w=800',
         startingPrice: 2400000.0,
         isPopular: true,
         packages: [
@@ -1534,7 +1516,7 @@ class VendorProvider with ChangeNotifier {
         title: 'Mahabalipuram Shore Beach',
         location: 'Mahabalipuram, Tamil Nadu',
         description: 'UNESCO granite temple backdrop with golden beach Mandap, Carnatic violin & ocean breeze.',
-        imageUrl: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80',
+        imageUrl: 'https://images.pexels.com/photos/10708652/pexels-photo-10708652.jpeg?auto=compress&cs=tinysrgb&w=800',
         startingPrice: 1800000.0,
         isPopular: false,
         packages: [
@@ -1552,7 +1534,7 @@ class VendorProvider with ChangeNotifier {
         title: 'Darjeeling Kanchenjunga Estate',
         location: 'Darjeeling, West Bengal',
         description: 'Panoramic views of Mt. Kanchenjunga with colonial tea estate luxury & flower decor.',
-        imageUrl: 'https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=800&q=80',
+        imageUrl: 'https://images.pexels.com/photos/40990516/pexels-photo-40990516.jpeg?auto=compress&cs=tinysrgb&w=800',
         startingPrice: 1600000.0,
         isPopular: false,
         packages: [
@@ -1573,14 +1555,14 @@ class VendorProvider with ChangeNotifier {
       BannerModel(
         id: 1,
         title: 'Plan Your Royal Wedding',
-        imageUrl: 'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=800&q=80',
+        imageUrl: 'https://images.pexels.com/photos/33417236/pexels-photo-33417236.jpeg?auto=compress&cs=tinysrgb&w=800',
         linkType: 'vendor',
         linkId: 1,
       ),
       BannerModel(
         id: 2,
         title: 'Destination Wedding Packages',
-        imageUrl: 'https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?auto=format&fit=crop&w=800&q=80',
+        imageUrl: 'https://images.pexels.com/photos/39797467/pexels-photo-39797467.jpeg?auto=compress&cs=tinysrgb&w=800',
         linkType: 'destination',
         linkId: 1,
       ),

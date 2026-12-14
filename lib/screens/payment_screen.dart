@@ -1,8 +1,10 @@
 // lib/screens/payment_screen.dart
 
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
 import 'package:intl/intl.dart';
+import 'package:qr_flutter/qr_flutter.dart';
 import '../config/theme.dart';
 import '../providers/booking_provider.dart';
 import 'main_navigation_screen.dart';
@@ -24,6 +26,10 @@ class PaymentScreen extends StatefulWidget {
 }
 
 class _PaymentScreenState extends State<PaymentScreen> {
+  // Merchant UPI details shown as a scannable QR code
+  static const String _merchantUpiId = 'jenildobariya47-1@oksbi';
+  static const String _merchantName = 'jenil dobariya';
+
   // Gateways
   String _selectedGateway = 'Razorpay';
 
@@ -167,6 +173,24 @@ class _PaymentScreenState extends State<PaymentScreen> {
       default:
         return 'Online Payment';
     }
+  }
+
+  // Builds a standard UPI deep link that any UPI app can scan & pay
+  String get _upiPayUri {
+    final amount = _finalAmount.toStringAsFixed(2);
+    return 'upi://pay'
+        '?pa=$_merchantUpiId'
+        '&pn=${Uri.encodeComponent(_merchantName)}'
+        '&am=$amount'
+        '&cu=INR'
+        '&tn=${Uri.encodeComponent('Wedding Booking Payment')}';
+  }
+
+  void _copyUpiId() {
+    Clipboard.setData(const ClipboardData(text: _merchantUpiId));
+    ScaffoldMessenger.of(context).showSnackBar(
+      const SnackBar(content: Text("UPI ID copied to clipboard"), backgroundColor: AppTheme.success),
+    );
   }
 
   void _handlePayment() async {
@@ -617,6 +641,82 @@ class _PaymentScreenState extends State<PaymentScreen> {
         return Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
+            // ── Scannable UPI QR Code ──────────────────────────────────────
+            Center(
+              child: Container(
+                padding: const EdgeInsets.all(18),
+                decoration: BoxDecoration(
+                  color: Colors.white,
+                  borderRadius: BorderRadius.circular(20),
+                  border: Border.all(color: AppTheme.primary.withValues(alpha: 0.15)),
+                  boxShadow: AppTheme.luxuryShadow,
+                ),
+                child: Column(
+                  children: [
+                    Row(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        CircleAvatar(
+                          radius: 18,
+                          backgroundColor: AppTheme.roseLight,
+                          child: const Icon(Icons.person, size: 20, color: AppTheme.primary),
+                        ),
+                        const SizedBox(width: 10),
+                        const Text(
+                          _merchantName,
+                          style: TextStyle(fontSize: 18, fontWeight: FontWeight.w600, color: AppTheme.textDark),
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 16),
+                    Container(
+                      padding: const EdgeInsets.all(10),
+                      decoration: BoxDecoration(
+                        color: Colors.white,
+                        borderRadius: BorderRadius.circular(14),
+                        border: Border.all(color: Colors.grey.shade200),
+                      ),
+                      child: QrImageView(
+                        data: _upiPayUri,
+                        version: QrVersions.auto,
+                        size: 210,
+                        gapless: true,
+                        backgroundColor: Colors.white,
+                        errorStateBuilder: (context, error) => const SizedBox(
+                          width: 210,
+                          height: 210,
+                          child: Center(child: Text("Unable to generate QR")),
+                        ),
+                      ),
+                    ),
+                    const SizedBox(height: 14),
+                    Text(
+                      "UPI ID: $_merchantUpiId",
+                      style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w600, color: AppTheme.textDark),
+                    ),
+                    const SizedBox(height: 8),
+                    OutlinedButton.icon(
+                      onPressed: _copyUpiId,
+                      icon: const Icon(Icons.copy_rounded, size: 15),
+                      label: const Text("Copy UPI ID", style: TextStyle(fontSize: 12)),
+                      style: OutlinedButton.styleFrom(
+                        padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 6),
+                        minimumSize: Size.zero,
+                      ),
+                    ),
+                    const SizedBox(height: 6),
+                    Text(
+                      "Scan to pay with any UPI app",
+                      style: TextStyle(fontSize: 11, color: Colors.grey.shade600),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+            const SizedBox(height: 20),
+            const Divider(),
+            const SizedBox(height: 14),
+
             const Text("Quick Pay via Installed UPI Apps",
                 style: TextStyle(fontSize: 13, fontWeight: FontWeight.bold, color: AppTheme.primary)),
             const SizedBox(height: 10),
