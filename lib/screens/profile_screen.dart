@@ -153,6 +153,13 @@ class ProfileScreen extends StatelessWidget {
                       );
                     },
                   ),
+                  const Divider(height: 1),
+                  ListTile(
+                    leading: const Icon(Icons.delete_forever_outlined, color: Colors.red),
+                    title: const Text("Delete Account", style: TextStyle(color: Colors.red)),
+                    trailing: const Icon(Icons.arrow_forward_ios, size: 16, color: Colors.red),
+                    onTap: () => _confirmDeleteAccount(context, authProvider),
+                  ),
                 ],
               ),
             ),
@@ -181,5 +188,52 @@ class ProfileScreen extends StatelessWidget {
         ),
       ),
     );
+  }
+
+  Future<void> _confirmDeleteAccount(
+      BuildContext context, AuthProvider authProvider) async {
+    final confirmed = await showDialog<bool>(
+      context: context,
+      builder: (dialogContext) => AlertDialog(
+        title: const Text("Delete Account?"),
+        content: const Text(
+          "This will permanently delete your account and all associated data "
+          "(bookings, favorites, messages, notifications and more).\n\n"
+          "This action cannot be undone.",
+        ),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.of(dialogContext).pop(false),
+            child: const Text("Cancel"),
+          ),
+          TextButton(
+            onPressed: () => Navigator.of(dialogContext).pop(true),
+            child: const Text(
+              "Delete",
+              style: TextStyle(color: Colors.red, fontWeight: FontWeight.bold),
+            ),
+          ),
+        ],
+      ),
+    );
+
+    if (confirmed != true) return;
+
+    final res = await authProvider.deleteAccount();
+    if (!context.mounted) return;
+
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(
+        content: Text(res['message'] ?? "Account deleted successfully."),
+        backgroundColor: res['success'] == true ? Colors.green : Colors.red,
+      ),
+    );
+
+    if (res['success'] == true) {
+      Navigator.of(context).pushAndRemoveUntil(
+        MaterialPageRoute(builder: (_) => const LoginScreen()),
+        (route) => false,
+      );
+    }
   }
 }

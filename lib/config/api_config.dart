@@ -22,10 +22,23 @@ class ApiConfig {
     return "172.20.10.7"; 
   }
 
+  // Production backend base, injected at build time, e.g.:
+  //   flutter build appbundle --dart-define=API_BASE=https://yoursite.rf.gd/wedding_api/
+  static const String _envBase = String.fromEnvironment('API_BASE');
+
+  // Deployment base that both the API and admin panel live under.
+  // Falls back to local dev (XAMPP) when no API_BASE is provided.
+  static String get _deployBase {
+    if (_envBase.isNotEmpty) {
+      return _envBase.endsWith('/') ? _envBase : '$_envBase/';
+    }
+    return "http://$host/wedding_api/";
+  }
+
   // If using XAMPP, this is usually "http://$host/wedding_api/api/"
   // If using 'php -S', this is usually "http://$host/api/"
-  static String get baseUrl => "http://$host/wedding_api/api/";
-  static String get adminUrl => "http://$host/wedding_api/admin/";
+  static String get baseUrl => "${_deployBase}api/";
+  static String get adminUrl => "${_deployBase}admin/";
 
   // Payment Gateway Keys
   static const String razorpayKeyId = "rzp_test_wedding_key_12345";
@@ -34,6 +47,7 @@ class ApiConfig {
   static String get register => "${baseUrl}auth/register.php";
   static String get login => "${baseUrl}auth/login.php";
   static String get profile => "${baseUrl}auth/profile.php";
+  static String get deleteAccount => "${baseUrl}auth/delete_account.php";
   
   static String get categories => "${baseUrl}categories/index.php";
   static String get vendors => "${baseUrl}vendors/index.php";

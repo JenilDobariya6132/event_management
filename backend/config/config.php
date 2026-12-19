@@ -2,7 +2,15 @@
 // backend/config/config.php
 
 define("SITE_NAME", "Royal Wedding Events");
-define("BASE_URL", "http://localhost/wedding_api/");
+
+// Auto-detect BASE_URL so it works on localhost, Cloudflare tunnels, and production hosts
+$__scheme = 'http';
+if ((!empty($_SERVER['HTTPS']) && strtolower($_SERVER['HTTPS']) !== 'off')
+    || (($_SERVER['HTTP_X_FORWARDED_PROTO'] ?? '') === 'https')) {
+    $__scheme = 'https';
+}
+$__host = $_SERVER['HTTP_HOST'] ?? 'localhost';
+define("BASE_URL", $__scheme . "://" . $__host . "/wedding_api/");
 define("UPLOAD_PATH", __DIR__ . "/../uploads/");
 define("UPLOAD_URL", BASE_URL . "uploads/");
 

@@ -2,7 +2,7 @@
     <!-- Required to reach the HTTP (non-HTTPS) PHP backend. -->
     <uses-permission android:name="android.permission.INTERNET"/>
     <application
-        android:label="event"
+        android:label="Royal Wedding Events"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher"
         android:usesCleartextTraffic="true">

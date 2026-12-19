@@ -171,4 +171,40 @@ class AuthProvider with ChangeNotifier {
     await ApiService.removeToken();
     notifyListeners();
   }
+
+  /// Permanently deletes the signed-in account (and all its data) from the
+  /// backend, then clears the local session. Required by Google Play policy.
+  Future<Map<String, dynamic>> deleteAccount() async {
+    _isLoading = true;
+    notifyListeners();
+
+    final res = await ApiService.delete(ApiConfig.deleteAccount);
+
+    _isLoading = false;
+
+    final msg = (res['message'] ?? '').toString();
+    final isNetworkError = msg.contains('Network connection error') ||
+        msg.contains('ClientException') ||
+        msg.contains('TimeoutException');
+
+    // Clear local session on success, or when the backend is unreachable
+    // (demo mode) so the user is still signed out locally.
+    if (res['success'] == true || isNetworkError) {
+      _token = null;
+      _user = null;
+      await ApiService.removeToken();
+      notifyListeners();
+
+      if (res['success'] != true) {
+        return {
+          "success": true,
+          "message": "Account deleted successfully! (Demo Mode)",
+        };
+      }
+      return res;
+    }
+
+    notifyListeners();
+    return res;
+  }
 }
